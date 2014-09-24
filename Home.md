@@ -13,7 +13,7 @@ Welcome to the COOLFluiD wiki!
 **COOLFluiD is** a modern platform, providing a powerful set of tools that can be used to:
 * run toy or complex applications with existing numerical solvers;
 * build totally new or customized models/solvers with arbitrary data-structures;
-* easily define reusable components (e.g. algorithms, models, boundary conditions, wrappers);
+* easily define reusable components (e.g. algorithms, models, BCs, wrappers);
 * build virtual prototypes and easily test new algorithms or models; 
-* interface and/or couple other libraries/solvers to tackle more and more complex applications.
+* interface and/or couple other libraries/solvers to tackle more complex applications.
 
