@@ -23,6 +23,8 @@ Welcome to the COOLFluiD wiki!
 * building virtual prototypes and easily test new algorithms or models; 
 * interfacing and/or couple other libraries/solvers to tackle more complex applications.
 
+***
+
 [Documentation](https://github.com/andrealani/COOLFluiD/wiki/Documentation)
 
 [Gallery of applications](https://github.com/andrealani/COOLFluiD/wiki/Gallery-of-applications)
