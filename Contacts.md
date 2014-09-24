@@ -1,1 +1,2 @@
-andrea.lani@gmail.com (Project leader)
+andrea.lani@gmail.com
+lani@vki.ac.be
