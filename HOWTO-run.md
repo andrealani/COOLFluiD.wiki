@@ -2,7 +2,7 @@ When the compilation is finished, the executable `coolfluid_solver` is created i
 
 `basebuild_dir/BUILD_MODE/src/Solver`
 
-In order to run, you need also have the file:
+In order to run, you also need to have the file:
 
 `basebuild_dir/BUILD_MODE/src/Solver/coolfluid_solver.xml`
 
