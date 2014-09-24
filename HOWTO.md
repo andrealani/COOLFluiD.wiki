@@ -1,1 +1,1 @@
-coming soon
+[How to compile COOLFluiD](https://github.com/andrealani/COOLFluiD/wiki/HOWTO-compile-COOLFluiD)
