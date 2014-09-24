@@ -16,7 +16,7 @@ Surface heat flux on double cone (NATO RTO AVT 136): computations vs experiments
 
 ***
 
-![Expanding flow inside VKI Inductively Coupled Plasmatron facility(ICP-LTE model)](https://github.com/andrealani/COOLFluiD/blob/master/pics/Lani1.jpg)
+![Expanding flow inside VKI Inductively Coupled Plasmatron facility(ICP-LTE model)](https://github.com/andrealani/COOLFluiD/blob/master/pics/Lani1.png)
 
 Expanding flow inside VKI Inductively Coupled Plasmatron facility (ICP-LTE model).
 
