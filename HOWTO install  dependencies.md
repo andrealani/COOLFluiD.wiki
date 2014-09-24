@@ -1,4 +1,4 @@
-# COOLFluiD depends on the following packages:
+### COOLFluiD depends on the following packages:
 
 [boost (versions: 1.42, 1.54)](http://www.boost.org/)
 
