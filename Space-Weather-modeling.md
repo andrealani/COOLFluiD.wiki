@@ -1,6 +1,6 @@
 ![Density variations over B field lines and contours on the z=-20 plane](https://github.com/andrealani/COOLFluiD/blob/master/pics/3DView.png)
 
-Density variations over B field lines/contours during solar wind/Earth magnetosphere interaction.
+Density variations over B field lines during solar wind/Earth magnetosphere interaction.
 
 ***
 
