@@ -1,4 +1,4 @@
-COOLFluiD depends on the following packages:
+# # COOLFluiD depends on the following packages:
 
 [boost (versions: 1.42, 1.54)](http://www.boost.org/)
 
@@ -13,7 +13,13 @@ MPI ([openmpi](http://www.open-mpi.org/), [mpich](http://www.mpich.org/),
 
 [petsc (versions: 3.3, 3.4.2)](http://www.mcs.anl.gov/petsc/)
 
-COOLFluiD can be certainly compiled 
+***
+
+If you don't want to install all or some of the dependencies, a script is available for automatically install them. Details coming ...
+
+***
+
+COOLFluiD can be compiled 
 * on Linux using GNU or Intel compilers;
 * on MAC OS X using GNU or Clang compilers.
-It used to compile on Windows too, but needs to be verified...
+It used to compile on Windows too, but needs to be verified ...
