@@ -12,7 +12,7 @@ Welcome to the COOLFluiD wiki!
 
 **COOLFluiD is not**:
 * "just" a CFD solver;
-* a super-fancy infrastructure promising multi-phyisics but only tested on toy problems;
+* a fancy infrastructure promising multi-physics but only tested on toy problems;
 * a commercial code that will always give you an answer (right or not);
 * a monolithic piece of code with limited possibilities of evolution;
 * a free lunch for anybody (users or developers);
@@ -25,7 +25,7 @@ Welcome to the COOLFluiD wiki!
 * building totally new or customized models/solvers with arbitrary data-structures;
 * easily defining reusable components (e.g. algorithms, models, BCs, wrappers);
 * building virtual prototypes and easily test new algorithms or models; 
-* interfacing and/or couple other libraries/solvers to tackle more complex applications.
+* interfacing and/or couple other libraries/solvers to tackle more complex applications;
 
 ***
 
