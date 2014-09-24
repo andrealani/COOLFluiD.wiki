@@ -6,7 +6,7 @@ In this example, you will download the full sources into a directory named MYCOO
 
 Note: we normally work only inside `trunk`, but an experienced developer might decide to create his own branch or contribute to an existing one, instead. 
 
-Another option is to download the daily tarball available [here](http://andrealani.github.io/COOLFluiD/).
+Another option is to download the daily tar ball available [here](http://andrealani.github.io/COOLFluiD/).
 
 
 
