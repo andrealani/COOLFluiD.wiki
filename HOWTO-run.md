@@ -17,7 +17,7 @@ In order to run a testcase named `file.CFcase`, located in `TESTPATH` (full path
 
 `./coolfluid_solver --scase TESTPATH/file.CFcase`  (serial)
 
-`mpirun -np NP ./coolfluid_solver --scase TESTPATH/file.CFcase` (parallel on `NP` cores)
+`mpirun -np NP ./coolfluid_solver --scase TESTPATH/file.CFcase` (parallel).
 
 Note: `TESTPATH `must be `"./"` if the .CFcase file is in the current directory, for example:
 
