@@ -3,3 +3,5 @@
 [HOWTO download COOLFluiD](https://github.com/andrealani/COOLFluiD/wiki/HOWTO-download-COOLFluiD)
 
 [HOWTO compile](https://github.com/andrealani/COOLFluiD/wiki/HOWTO-compile)
+
+[HOWTO run](https://github.com/andrealani/COOLFluiD/wiki/HOWTO-run)
