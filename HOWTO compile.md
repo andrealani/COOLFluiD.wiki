@@ -4,7 +4,11 @@ go into your COOLFluiD base directory. You will have one of the following two op
 * `basebuild_dir = YOUR_COOLFluiD/trunk`                (if you work in the trunk)
 * `basebuild_dir = YOUR_COOLFluiD/branches/YOUR_BRANCH` (if you work in a branch)
 
+Go to your directory:
+
 `cd basebuild_dir`
+
+
 
 Then create the Makefiles needed by the compilation by running: 
 
