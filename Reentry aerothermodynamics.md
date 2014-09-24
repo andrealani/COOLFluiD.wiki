@@ -10,7 +10,13 @@ Mach and vibrational temperature fields for ESA EXPERT simulation (M=13.5).
 
 ***
 
-![Surface heat flux for double cone (NATO RTO AVT 136): computations vs experiments](https://github.com/andrealani/COOLFluiD/blob/master/pics/dconeh.png)
+![Surface heat flux on double cone (NATO RTO AVT 136): computations vs experiments](https://github.com/andrealani/COOLFluiD/blob/master/pics/dconeh.png)
 
-Surface heat flux for double cone (NATO RTO AVT 136): computations vs experiments.
+Surface heat flux on double cone (NATO RTO AVT 136): computations vs experiments.
+
+***
+
+![Expanding flow inside VKI Inductively Coupled Plasmatron facility(ICP-LTE model)](https://github.com/andrealani/COOLFluiD/blob/master/pics/Lani1.jpg)
+
+Expanding flow inside VKI Inductively Coupled Plasmatron facility (ICP-LTE model).
 
