@@ -1,1 +1,1 @@
-[Presentation at Applied Modeling & Simulation seminar @NASA Advance Supercomputing Division](http://www.nas.nasa.gov/publications/ams/2014/07-17-14.html)
+[Contact](https://www.vki.ac.be/index.php/departments/ar-department-other-menu-100/people-other-menu-99/265-research-engineers-and-engineers/388-andrea-lani)
