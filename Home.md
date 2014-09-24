@@ -14,7 +14,7 @@ Welcome to the COOLFluiD wiki!
  
 ***
 
-**COOLFluiD is** a open end collaborative platform, providing a powerful set of tools for:
+**COOLFluiD is** a open end collaborative platform providing a powerful set of tools for:
 * running toy or complex applications with existing numerical solvers;
 * building totally new or customized models/solvers with arbitrary data-structures;
 * easily defining reusable components (e.g. algorithms, models, BCs, wrappers);
