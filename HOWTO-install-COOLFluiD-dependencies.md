@@ -6,7 +6,7 @@ COOLFluiD depends on the following packages:
 
 [curl (optional)](http://curl.haxx.se/)
 
-mpi (e.g. [openmpi](http://www.open-mpi.org/), [mpich](http://www.mpich.org/), 
+mpi ([openmpi](http://www.open-mpi.org/), [mpich](http://www.mpich.org/), 
 [mvapich](http://mvapich.cse.ohio-state.edu/))
 
 [parmetis (versions: 3.1, 4.0.2)](http://glaros.dtc.umn.edu/gkhome/metis/parmetis/overview)
