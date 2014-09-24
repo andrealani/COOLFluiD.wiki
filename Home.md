@@ -1,7 +1,5 @@
 Welcome to the COOLFluiD wiki!
 
-![](http://en.wikipedia.org/wiki/Coolfluid#mediaviewer/File:Coolfluid_logo.png)
-
 **COOLFluiD** (Computational Object-Oriented Libraries for Fluid Dynamics) is a component-based computational framework for scientific high-performance computing, CFD and multi-physics applications.
 
 ***
