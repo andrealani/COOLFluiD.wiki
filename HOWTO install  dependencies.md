@@ -15,7 +15,7 @@ MPI ([openmpi](http://www.open-mpi.org/), [mpich](http://www.mpich.org/),
 
 ***
 
-If you don't want to install all or some of the dependencies, a script is available for automatically install them. Details coming ...
+Note: if you don't want to install all or some of the dependencies, a script is available for automatically install them. Details coming ...
 
 ***
 
