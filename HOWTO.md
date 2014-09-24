@@ -1,4 +1,4 @@
-The logical sequence you should follow to get COOLFluiD to run is the following:
+In order to get COOLFluiD to run you should look at the following (in sequence): 
 
 [HOWTO install dependencies](https://github.com/andrealani/COOLFluiD/wiki/HOWTO-install--dependencies)
 
