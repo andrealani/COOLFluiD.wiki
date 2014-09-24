@@ -6,4 +6,3 @@ Pedro Duarte Santos
 
 [Marco Panesi](http://aerospace.illinois.edu/directory/profile/mpanesi)
 
-andrea.lani@gmail.com
