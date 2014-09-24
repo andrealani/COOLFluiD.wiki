@@ -29,3 +29,4 @@ Welcome to the COOLFluiD wiki!
 
 [HOWTO](https://github.com/andrealani/COOLFluiD/wiki/HOWTO)
 
+[Development team](https://github.com/andrealani/COOLFluiD/wiki/Development-team)
