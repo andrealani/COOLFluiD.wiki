@@ -1,8 +1,8 @@
 If you are a svn user, you can simply run:
 
-`svn co https://github.com/andrealani/COOLFluiD MYCOOLFluiD`
+`svn co https://github.com/andrealani/COOLFluiD MY_COOLFluiD`
 
-In this example, you will download the full sources into a directory named MYCOOLFluiD. This includes two other directories `trunk` and `branches`. 
+In this example, you will download the full sources into a directory named MY_COOLFluiD. This includes two other directories `trunk` and `branches`. 
 
 Note: we normally work only inside `trunk`, but an experienced developer might decide to create his own branch or contribute to an existing one, instead. 
 
