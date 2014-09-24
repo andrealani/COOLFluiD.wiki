@@ -20,7 +20,7 @@ Then build the Makefiles needed by the compilation by running:
 
 `./prepare.pl --config-file=CONF_FILE --build=optim`
 
-Note: if `CONF_FILE` is `"coolfluid.conf"` (default) you can skip `"--config-file=CONF_FILE"`.
+Note: if `CONF_FILE` is `"coolfluid.conf"` you can skip `"--config-file=CONF_FILE"`.
 
 If you don't have errors, you should be ready to compile now:
 
