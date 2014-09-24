@@ -1,4 +1,5 @@
 ![COOLFluiD logo](https://github.com/andrealani/COOLFluiD/blob/master/pics/coolbanner.png)
+
 Welcome to the COOLFluiD wiki!
 
 ***
