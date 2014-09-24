@@ -1,3 +1,27 @@
 `./prepare.pl --config-file=CONF_FILE --build=optim`
 
-Note: if `CONF_FILE` is `coolfluid.conf`, then `--config-file=CONF_FILE` can be skipped. 
+Note that if `CONF_FILE` is `"coolfluid.conf"` (default) you can skip `"--config-file=CONF_FILE"`.
+
+If you don't have errors, you should be ready to compile now:
+
+`cd basebuild_dir/BUILD_MODE` (see what you specified in `CONF_FILE` for `"basebuild_dir"`)
+
+`make -jN`
+
+When the compilation is finished, your executable is:
+
+`basebuild_dir/BUILD_MODE/src/Solver/coolfluid_solver`
+
+In order to run, you need to have also the
+
+`basebuild_dir/BUILD_MODE/src/Solver/coolfluid_solver.xml`
+
+inside the same directory. It is convenient to just create soft links to `coolfluid_solver* `in the directory `TESTDIR` where COOLFluiD needs to be run :
+
+`cd TESTDIR ln -sf basebuild_dir/BUILD_MODE/src/Solver/coolfluid_solver* .`
+
+To run:
+
+`mpirun -np NPROC ./coolfluid_solver --scase TESTCASE_PATH/testcase.CFcase`
+
+`TESTCASE_PATH` must be `"./"` if the .CFcase file is in the current directory.
