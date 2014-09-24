@@ -1,4 +1,4 @@
-After having installed all dependencies as indicated [here](https://github.com/andrealani/COOLFluiD/wiki/HOWTO-install--dependencies), and after having dowloaded the source code, for instance using svn as explained [here](https://github.com/andrealani/COOLFluiD/wiki/HOWTO-install--dependencies), 
+After having installed all dependencies as indicated [here](https://github.com/andrealani/COOLFluiD/wiki/HOWTO-install--dependencies), and after having dowloaded the source code, for instance using svn as explained [here](https://github.com/andrealani/COOLFluiD/wiki/HOWTO-download-COOLFluiD),
 go into your COOLFluiD base directory (COOLFluiD/trunk or COOLFluiD/branches/YOUR_BRANCH):
 
 `cd basebuild_dir`
