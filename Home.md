@@ -1,1 +1,25 @@
 Welcome to the COOLFluiD wiki!
+
+**COOLFluiD** (Computational Object-Oriented Libraries for Fluid Dynamics) is a component-based computational framework for scientific high-performance computing, CFD and multi-physics applications.
+
+**COOLFluiD is not**:
+* "just" a CFD solver;
+* a super-fancy infrastructure promising multi-phyisics but only tested on toy problems;
+* a commercial code that will always give you an answer (right or not);
+* a monolithic piece of code with limited possibilities of evolution;
+* a free lunch for anybody (users or developers);
+* perfect, well documented and fully accomplished ... but we are working on it :)
+ 
+**COOLFluiD is** a open end collaborative platform, providing a powerful set of tools for:
+* running toy or complex applications with existing numerical solvers;
+* building totally new or customized models/solvers with arbitrary data-structures;
+* easily defining reusable components (e.g. algorithms, models, BCs, wrappers);
+* building virtual prototypes and easily test new algorithms or models; 
+* interfacing and/or couple other libraries/solvers to tackle more complex applications.
+
+[Documentation](https://github.com/andrealani/COOLFluiD/wiki/Documentation)
+
+[Gallery of applications](https://github.com/andrealani/COOLFluiD/wiki/Gallery-of-applications)
+
+[HOWTO](https://github.com/andrealani/COOLFluiD/wiki/HOWTO)
+
