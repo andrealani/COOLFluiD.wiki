@@ -1,3 +1,10 @@
+After having installed all dependencies as indicated [here](https://github.com/andrealani/COOLFluiD/wiki/HOWTO-install--dependencies), and after having dowloaded the source code, for instance using svn as explained [here](https://github.com/andrealani/COOLFluiD/wiki/HOWTO-install--dependencies), 
+go into your COOLFluiD base directory (COOLFluiD/trunk or COOLFluiD/branches/YOUR_BRANCH):
+
+`cd basebuild_dir`
+
+Then create the Makefiles needed by the compilation by running: 
+
 `./prepare.pl --config-file=CONF_FILE --build=optim`
 
 Note that if `CONF_FILE` is `"coolfluid.conf"` (default) you can skip `"--config-file=CONF_FILE"`.
