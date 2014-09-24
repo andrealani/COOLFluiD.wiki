@@ -18,4 +18,5 @@ Welcome to the COOLFluiD wiki!
 * interfacing and/or couple other libraries/solvers to tackle more complex applications.
 
 [Gallery of applications](https://github.com/andrealani/COOLFluiD/wiki/Gallery-of-applications)
+
 [HOWTO](https://github.com/andrealani/COOLFluiD/wiki/HOWTO)
