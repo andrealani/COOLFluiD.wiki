@@ -23,4 +23,4 @@ In order to run a testcase named `file.CFcase`, located in `TESTPATH` (full path
 
 Note: `TESTPATH `must be `"./"` if the case file is in the current directory, for example:
 
-`./coolfluid_solver --scase ./file.CFcase`  (serial).
+`./coolfluid_solver --scase ./file.CFcase`
