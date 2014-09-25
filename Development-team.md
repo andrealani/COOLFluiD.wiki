@@ -12,7 +12,7 @@ Khalil Bensassi
 
 Jesus Garicano Mena
 
-Martin Vymazal 
+[Martin Vymazal](https://www.vki.ac.be/index.php/departments/ar-department-other-menu-100/people-other-menu-99/266-phd-candidates/407-martin-vymazal)
 
 
 
