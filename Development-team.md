@@ -10,7 +10,7 @@ Pedro Duarte Santos
 
 Khalil Bensassi
 
-Jesus Garicano Mena
+[Jesus Garicano Mena](https://www.linkedin.com/pub/jes%C3%BAs-garicano-mena/23/109/843)
 
 [Martin Vymazal](https://www.vki.ac.be/index.php/departments/ar-department-other-menu-100/people-other-menu-99/266-phd-candidates/407-martin-vymazal)
 
