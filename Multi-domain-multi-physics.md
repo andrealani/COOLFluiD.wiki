@@ -1,1 +1,1 @@
-[Aerothermoelastic simulation (T. Wuilbaut)](https://github.com/andrealani/COOLFluiD/blob/master/pics/multiphysics_kheopsdiagram.png) 
+[Coupled FVM-FEM aerothermoelastic simulation (T. Wuilbaut)](https://github.com/andrealani/COOLFluiD/blob/master/pics/multiphysics_kheopsdiagram.png) 
