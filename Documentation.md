@@ -2,4 +2,6 @@
 
 [Design techniques for HPC multi-physics simulations (2009)](http://dl.dropbox.com/u/10574347/Publications_Lani/VKILS_2009.pdf)
 
+[User manuals](https://github.com/andrealani/COOLFluiD/wiki/User-manuals)
+
 More to come soon ...
