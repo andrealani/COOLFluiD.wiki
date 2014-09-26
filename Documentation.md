@@ -1,1 +1,2 @@
-Coming soon
+[Andrea Lani's thesis](http://dl.dropbox.com/u/10574347/Publications_Lani/thesis.pdf)
+[Design techniques for HPC multi-physics simulations](http://dl.dropbox.com/u/10574347/Publications_Lani/VKILS_2009.pdf)
