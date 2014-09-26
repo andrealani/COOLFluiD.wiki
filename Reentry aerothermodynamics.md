@@ -10,7 +10,7 @@ Mach and vibrational temperature fields for ESA EXPERT simulation (M=13.5) by A.
 
 ***
 
-![Surface heat flux on double cone (NATO RTO AVT 136): computations vs experiments](https://github.com/andrealani/COOLFluiD/blob/master/pics/dconeh.png)
+![Heat flux on double cone (NATO RTO AVT 136): computations vs experiments](https://github.com/andrealani/COOLFluiD/blob/master/pics/dconeh.png)
 
 Surface heat flux on double cone (NATO RTO AVT 136): computations vs experiments by A. Lani.
 
