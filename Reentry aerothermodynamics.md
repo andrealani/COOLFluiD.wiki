@@ -18,5 +18,5 @@ Heat flux on double cone (NATO RTO AVT 136): computations vs experiments by A. L
 
 ![Expanding flow inside VKI Inductively Coupled Plasmatron facility(ICP-LTE model)](https://github.com/andrealani/COOLFluiD/blob/master/pics/Lani1.png)
 
-Flow inside VKI Inductively Coupled Plasmatron (ICP-LTE model) by V. Van der Haeger.
+Flow inside VKI Inductively Coupled Plasmatron (ICP-LTE model) by V. Van der Haegen.
 
