@@ -13,6 +13,7 @@ Mach and vibrational temperature fields for ESA EXPERT simulation (M=13.5) by A.
 ![Heat flux on double cone (NATO RTO AVT 136): computations vs experiments](https://github.com/andrealani/COOLFluiD/blob/master/pics/dconeh.png)
 
 Heat flux on double cone (NATO RTO AVT 136): computations vs experiments by A. Lani.
+Details on the CRD solver can be found in the CiCP article [here](http://www.global-sci.com/issue/abstract/readabs.php?vol=13&page=479&issue=2&ppage=501&year=2013).
 
 ***
 
