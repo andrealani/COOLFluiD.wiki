@@ -5,6 +5,6 @@ Analysis of ESA EXPERT vehicle (M=13.5) by T. Wuilbaut considering:
 (2) conjugate heat transfer (FEM),
 (3) thermal expansion of TPS (FEM),
 (4) mesh deformation (FEM),
-with non-matching interfaces between flow and material.  
+non-matching interfaces between flow and material.  
 
 ***
