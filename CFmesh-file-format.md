@@ -109,7 +109,7 @@ Coordinates of mesh vertices.
 
 ***
 
-Values of the state vector entries (solution unknowns).
+Values of the state entries, i.e. solution unknowns from which a simulation can be restarted.
 
 `!LIST_STATE 0` (list of the states followed by an integer: 0 means without solution, 1 means with solution)
 
