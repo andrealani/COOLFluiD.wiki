@@ -1,7 +1,7 @@
 ![Density variations over B field lines and contours on the z=-20 plane](https://github.com/andrealani/COOLFluiD/blob/master/pics/3DView.png)
 
 Density variations over B field lines during solar wind/Earth magnetosphere interaction (M.S. Yalim).
-For details on the numerical solver see the JCP article [here] (http://www.sciencedirect.com/science/article/pii/S0021999111002592)
+For details on the MHD numerical solver see the JCP article [here] (http://www.sciencedirect.com/science/article/pii/S0021999111002592)
 
 ***
 
