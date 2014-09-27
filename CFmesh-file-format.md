@@ -36,8 +36,7 @@ Note: in a mesh for cell-centered FVM `!NB_STATES` = `!NB_ELEM 3178`.
 
 `!NB_STATES_PER_TYPE 1` (list of numbers of state vectors per element type)
 
-`!LIST_ELEM` (list of elements) 
-
+`!LIST_ELEM` (list of element-node and element-state connectivities)                                       
 `38 39 40 0` (node IDs followed by state IDs in each line, 3 + 1 in this FVM example)                      
 `0 158 159 1` (node IDs followed by state IDs in each line, 3 + 1 in this FVM example)  
 
