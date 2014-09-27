@@ -12,9 +12,11 @@ Parallel HPC computing
 
 ***
 
-![Numerical Schlieren of turbulent flow on wing computed with RDS-LES](https://github.com/andrealani/COOLFluiD/blob/master/pics/Schlieren.png)
+![Scalability in large scale simulation](https://github.com/andrealani/COOLFluiD/blob/master/pics/COOLFluiD_scaling.png)
 
-Complex flow simulations
+Scalability in large scale simulations
+
+***
 
 ![Modeling of high-speed reacting flows and plasma](https://github.com/andrealani/COOLFluiD/blob/master/pics/blastM15_aoa25_T.png)
 
@@ -22,6 +24,8 @@ Hypersonic reacting flows and plasma
 
 ***
 
-![Scalability in large scale simulation](https://github.com/andrealani/COOLFluiD/blob/master/pics/COOLFluiD_scaling.png)
+![Numerical Schlieren of turbulent flow on wing computed with RDS-LES](https://github.com/andrealani/COOLFluiD/blob/master/pics/Schlieren.png)
 
-Scalability in large scale simulations
+Complex flow simulations
+
+***
