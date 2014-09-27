@@ -75,11 +75,37 @@ Then, data for Topological Region Sets (TRS) and Topological Regions (TR) are pr
 
 `!GEOM_TYPE Face`
 
-`!LIST_GEOM_ENT`                                                                                           `...`              
+`!LIST_GEOM_ENT`
+                                                                                           `...`              
 
 **Note:** in the case of a FVM mesh, the single state ID which is provided for boundary faces is the neighboring cell ID.
 
- 
+***
 
+Coordinates of mesh vertices.
 
+`!LIST_NODE` (list of the node coordinates: NB_DIM entries per line)
 
+`2.50000000000000e-02 0.00000000000000e+00` (x,y for nodeID 0)
+
+`5.00000000000000e-02 0.00000000000000e+00` (x,y for nodeID 1)
+
+`... `
+
+***
+
+Values of the state vector entries (solution unknowns).
+
+`!LIST_STATE 0` (list of the states followed by an integer: 0 means without solution, 1 means with solution)
+
+Only if "!LIST_STATE 1" is given in the previous, the solution follows (NB_EQ entries per line):
+
+`3.50000000000000e-01 5.00000000000000e+02 0.00000000000000e+00 1.00000000000000e-03 `
+
+`3.80000000000000e-01 5.10000000000000e+02 0.00000000000000e+00 1.00000000000000e-03 `
+
+`...`
+
+***
+
+The files ends with the `!END` keyword.
