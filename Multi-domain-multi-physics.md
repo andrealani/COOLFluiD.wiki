@@ -3,7 +3,7 @@
 Aerothermoelastic analysis of ESA EXPERT vehicle (M=13.5) by T. Wuilbaut considering: 
 * chemically reactive flow (FVM)
 * conjugate heat transfer (FEM)
-* thermal expansion of TPS (FEM)
+* thermal expansion of Thermal Protection System (FEM)
 * mesh deformation (FEM)
 * non-matching interfaces between flow and material.  
 
