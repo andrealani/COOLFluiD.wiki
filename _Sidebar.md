@@ -7,3 +7,7 @@
 ***
 
 ![parallel computations of complex problems](https://github.com/andrealani/COOLFluiD/blob/master/pics/expert_mesh_parts.png)
+
+***
+
+![Numerical Schlieren of turbulent flow on wing computed with RDS-LES](https://github.com/andrealani/COOLFluiD/blob/master/pics/Schlieren.png)
