@@ -85,7 +85,7 @@ Then, data for Topological Region Sets (TRS) and Topological Regions (TR) are pr
 
 `!GEOM_TYPE Face`
 
-`!LIST_GEOM_ENT`                                                                                           `...`              
+`!LIST_GEOM_ENT`                                                                                                                                                                                                     `...`              
 
 **Note:** in the case of a FVM mesh, the single state ID which is provided for boundary faces is the neighboring cell ID.
 
