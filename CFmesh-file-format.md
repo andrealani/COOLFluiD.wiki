@@ -10,13 +10,17 @@ Here follows a detailed description of the ASCII format. The file works with key
 
 ***
 
-The header includes some versioning info and some global counts.
+The header includes some versioning info. 
 
 `!COOLFLUID_VERSION 2013.9` (COOLFluiD version)
 
 `!COOLFLUID_SVNVERSION 15166M` (SVN revision number)
 
 `!CFMESH_FORMAT_VERSION 1.3` (CFmesh format version)
+
+***
+
+Then, some global counts follow.
 
 `!NB_DIM 2` (spatial dimension of the problem: can be 1,2 or 3)
 
