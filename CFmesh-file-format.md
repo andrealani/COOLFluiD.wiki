@@ -1,6 +1,16 @@
-COOLFluiD has its own file format, named "CFmesh", for parallel I/O of mesh and solution. It is available in two versions: ASCII and binary. Here is a description of the ASCII format. 
+COOLFluiD has its own file format, named "CFmesh", for parallel I/O of mesh and solution. Only one CFesh file is needed to start a simulation and only one CFmesh file will be created as output. This means that all info appearing in the file (e.g. counts, IDs) are global. In order to start a simulation from a different format (e.g. CGNS, TECPLOT), suitable converters to the CFmesh format must be implemented (if not available yet).
 
-The file works with keywords, all starting with a "!": 
+***
+
+The CFmesh format is available in two versions: ASCII and binary (recent addition). The latter is highly recommended for 3D simulations, since the corresponding I/O algorithms can be up to 3 orders of magnitude faster in parallel.
+
+***
+
+Here follows a detailed description of the ASCII format. The file works with keywords, all starting with a "!". The same string keywords and file structure is kept also in the binary format (but integer and flops are replaced by binary entries, instead). 
+
+***
+
+The header includes some versioning info and some global counts.
 
 `!COOLFLUID_VERSION 2013.9` (COOLFluiD version)
 
@@ -16,11 +26,11 @@ The file works with keywords, all starting with a "!":
 
 `!NB_STATES 3178 0` (number of state vectors and a "0" kept for backward compatibility)
 
-Note: in a mesh with isoparametric elements (e.g. P1-P1 FEM), `!NB_NODES` = `!NB_STATES`, otherwise (e.g. in cell-centered FVM), `!NB_NODES` is different from `!NB_STATES`.
-
 `!NB_ELEM 3178` (number of elements, i.e. cells)
 
-Note: in a mesh for cell-centered FVM `!NB_STATES` = `!NB_ELEM 3178`.
+**Note 1:** in a mesh with isoparametric elements (e.g. P1-P1 FEM), `!NB_NODES` = `!NB_STATES`, otherwise (e.g. in cell-centered FVM), `!NB_NODES` is different from `!NB_STATES`.
+
+**Note 2:** In a mesh for cell-centered FVM `!NB_STATES` = `!NB_ELEM 3178`.
 
 `!NB_ELEM_TYPES 1` (number of element types:  it is >1 for hybrid 2D and 3D meshes)
 
@@ -36,10 +46,28 @@ Note: in a mesh for cell-centered FVM `!NB_STATES` = `!NB_ELEM 3178`.
 
 `!NB_STATES_PER_TYPE 1` (list of numbers of state vectors per element type)
 
+***
+
+Connectivity data for elements follow.
+
 `!LIST_ELEM` (list of element-node and element-state connectivities)                                       
 `38 39 40 0`  (node IDs followed by state IDs in each line, 3 + 1 in this FVM example)                      
-`0 158 159 1` (node IDs followed by state IDs in each line, 3 + 1 in this FVM example)  
-
+`0 158 159 1` (node IDs followed by state IDs in each line, 3 + 1 in this FVM example)                     
 `...`
 
+***
+
+Then, data for Topological Region Sets (TRS) and Topological Regions (TR) are provided.
+
+`!NB_TRSs 2` (number of boundary super patches, a.k.a. TRSs, in the mesh)
+`!TRS_NAME SuperOutlet` (name of the first TRS coming from the original mesh generator file) 
+`!NB_TRs 3` (number of boundary patches, a.k.a. TRs, in which current TRS is divided)
+`!NB_GEOM_ENTS` 40 40 40 (list of numbers of geometric entities per TR) 
+`!GEOM_TYPE Face` (type of the geometric entity)
+`!LIST_GEOM_ENT`  (list of geometric entity connectivities)                                             `2 1 0 159 1` (number of nodes -2- and number of states -1- for this face, node IDs followed by state IDs in each line)
+`2 1 1 0 7` (number of nodes -2- and number of states -1- for this face, node IDs followed by state IDs in each line)                                                                                         `...`
+
+Note: in the case of a FVM mesh, the single state ID which is provided for boundary faces is the neighboring cell ID.
+
+ 
 
