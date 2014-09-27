@@ -28,7 +28,7 @@ The header includes some versioning info and some global counts.
 
 `!NB_ELEM 3178` (number of elements, i.e. cells)
 
-**Note 1:** in a mesh with isoparametric elements (e.g. P1-P1 FEM), `!NB_NODES` = `!NB_STATES`, otherwise (e.g. in cell-centered FVM), `!NB_NODES` differs from `!NB_STATES`.
+**Note 1:** in a mesh with isoparametric elements (e.g. P1-P1 FEM), `!NB_NODES` = `!NB_STATES`, otherwise (e.g. in FVM), `!NB_NODES` differs from `!NB_STATES`.
 
 **Note 2:** In a mesh for cell-centered FVM `!NB_STATES` = `!NB_ELEM 3178`.
 
