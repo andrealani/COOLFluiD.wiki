@@ -1,10 +1,10 @@
 Multiple 1D/2D/3D parallel solvers for unstructured grids:
-* Time Steppers: RK-n, 1- \& 3-point Backward Euler, CN, Limited
+* Time Steppers: RK-n, 1- & 3-point Backward Euler, CN, Limited
 * Multiple Space Discretizations: FV, FE, RD, DG, Spectral FV/FD
 * Multiple Linear System Solvers: PETSc, Trilinos, Pardiso, SAMG
   
 Multiple physical models:
-* Steady/unsteady {\bf compressible and incompressible flows}
+* Steady/unsteady compressible and incompressible flows
 * Reactive flows: LTE, thermo-chemical nonequilibrium, ICP
 * Magnetohydrodynamics (MHD), Maxwell, aeroacoustics, RANS, LES
 * Heat transfer, structural analysis, electro-chemistry
