@@ -60,12 +60,22 @@ Connectivity data for elements follow.
 Then, data for Topological Region Sets (TRS) and Topological Regions (TR) are provided.
 
 `!NB_TRSs 2` (number of boundary super patches, a.k.a. TRSs, in the mesh)
+
 `!TRS_NAME SuperOutlet` (name of the first TRS coming from the original mesh generator file) 
+
 `!NB_TRs 3` (number of boundary patches, a.k.a. TRs, in which current TRS is divided)
+
 `!NB_GEOM_ENTS` 40 40 40 (list of numbers of geometric entities per TR) 
+
 `!GEOM_TYPE Face` (type of the geometric entity)
-`!LIST_GEOM_ENT`  (list of geometric entity connectivities)                                             `2 1 0 159 1` (number of nodes -2- and number of states -1- for this face, node IDs followed by state IDs in each line)
-`2 1 1 0 7` (number of nodes -2- and number of states -1- for this face, node IDs followed by state IDs in each line)                                                                                         `...`
+
+`!LIST_GEOM_ENT`  (list of geometric entity connectivities)                                             
+
+`2 1 0 159 1` (number of nodes -2- and number of states -1- for this face, node IDs followed by state IDs in each line)
+
+`2 1 1 0 7` (number of nodes -2- and number of states -1- for this face, node IDs followed by state IDs in each line)
+
+`...`
 
 `!TRS_NAME SuperInlet` (second TRS coming from the original mesh generator file)
                                                                                                      
