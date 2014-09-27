@@ -6,7 +6,7 @@ The CFmesh format is available in two versions: **ASCII and binary** (recent add
 
 ***
 
-Here follows a detailed description of the ASCII format. The file works with keywords, all starting with a "!". The same string keywords and file structure, including spaces after keywords, is kept also in the binary format, while integer and flops are replaced by corresponding binary entries, instead. 
+Here follows a detailed description of the ASCII format. The file works with keywords, all starting with a "!". The same string keywords and file structure (including spaces after keywords) is kept also in the binary format, while integer and flops are replaced by corresponding binary entries, instead. 
 
 ***
 
