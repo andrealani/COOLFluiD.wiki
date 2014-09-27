@@ -14,7 +14,7 @@ Parallel mesh decomposition
 
 ![Scalability in large scale simulation](https://github.com/andrealani/COOLFluiD/blob/master/pics/COOLFluiD_scaling.png)
 
-Designed for HPC computing
+High-performance computing
 
 ***
 
