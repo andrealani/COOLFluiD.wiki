@@ -26,6 +26,6 @@ Hypersonic reacting flows and plasma
 
 ![Numerical Schlieren of turbulent flow on wing computed with RDS-LES](https://github.com/andrealani/COOLFluiD/blob/master/pics/Schlieren.png)
 
-Complex flow simulations
+Complex all-speed flow simulations
 
 ***
