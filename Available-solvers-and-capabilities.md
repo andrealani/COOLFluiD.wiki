@@ -9,7 +9,7 @@
 * Magnetohydrodynamics (MHD), Maxwell, aeroacoustics, RANS, LES
 * Heat transfer, structural analysis, electro-chemistry
  
-**Multi-domain coupling amongst different models/algorithms**
+**Multi-domain coupling amongst different models/algorithms:**
 * Arbitrary Lagrangian Eulerian (ALE) with moving meshes
 * Conjugate heat transfer, flow-radiation coupling (Monte Carlo)
 * Aeroelasticity and aerothermoelasticity
