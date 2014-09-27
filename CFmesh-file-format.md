@@ -108,4 +108,4 @@ Only if "!LIST_STATE 1" is given in the previous, the solution follows (NB_EQ en
 
 ***
 
-The files ends with the `!END` keyword.
+The files always ends with the `!END` keyword.
