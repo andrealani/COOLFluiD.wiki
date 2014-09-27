@@ -1,8 +1,8 @@
-COOLFluiD has its own file format, named "CFmesh", for parallel I/O of mesh and solution. Only one CFesh file is needed to start a simulation and only one CFmesh file will be created as output. This means that all info appearing in the file (e.g. counts, IDs) are global. In order to start a simulation from a different format (e.g. CGNS, TECPLOT), suitable converters to the CFmesh format must be implemented (if not available yet).
+COOLFluiD has its own file format, named "**CFmesh**", for **parallel I/O** of mesh and solution. Only one CFesh file is needed to start a simulation and only one CFmesh file will be created as output. This means that all info appearing in the file (e.g. counts, IDs) are global. In order to start a simulation from a different format (e.g. CGNS, TECPLOT), suitable converters to the CFmesh format must be implemented (if not available yet).
 
 ***
 
-The CFmesh format is available in two versions: ASCII and binary (recent addition). The latter is highly recommended for 3D simulations, since the corresponding I/O algorithms can be up to 3 orders of magnitude faster in parallel.
+The CFmesh format is available in two versions: **ASCII and binary** (recent addition). The latter is highly recommended for 3D simulations, since the corresponding I/O algorithms can be up to 3 orders of magnitude faster in parallel.
 
 ***
 
@@ -67,7 +67,11 @@ Then, data for Topological Region Sets (TRS) and Topological Regions (TR) are pr
 `!LIST_GEOM_ENT`  (list of geometric entity connectivities)                                             `2 1 0 159 1` (number of nodes -2- and number of states -1- for this face, node IDs followed by state IDs in each line)
 `2 1 1 0 7` (number of nodes -2- and number of states -1- for this face, node IDs followed by state IDs in each line)                                                                                         `...`
 
-Note: in the case of a FVM mesh, the single state ID which is provided for boundary faces is the neighboring cell ID.
+`!TRS_NAME SuperInlet` (name of the first TRS coming from the original mesh generator file)        `!NB_TRs 1`                                                                                                `!NB_GEOM_ENTS 40`                                                                                        `!GEOM_TYPE Face`                                                                                          `!LIST_GEOM_ENT`                                                                                      `...`
+
+**Note:** in the case of a FVM mesh, the single state ID which is provided for boundary faces is the neighboring cell ID.
 
  
+
+
 
