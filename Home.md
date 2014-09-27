@@ -24,7 +24,7 @@ Welcome to the COOLFluiD wiki!
 * **solving** toy or complex applications with existing numerical solvers;
 * building totally new or **customized models/solvers with arbitrary data-structures**;
 * easily defining **reusable components** (e.g. algorithms, models, BCs, wrappers);
-* building virtual prototypes and easily test new algorithms or models; 
+* building virtual prototypes and **easily test new algorithms or models**; 
 * **interfacing or coupling other libraries/solvers** to tackle more complex problems;
 * **large scale simulations**.
 
