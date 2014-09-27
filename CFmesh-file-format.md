@@ -113,7 +113,7 @@ Values of the state entries, i.e. solution unknowns from which a simulation can 
 
 `!LIST_STATE 0` (list of the states followed by an integer: 0 means without solution, 1 means with solution)
 
-Only if "!LIST_STATE 1" is given, the solution follows (`!NB_EQ` entries per line):
+Only if `!LIST_STATE 1` is given, the solution follows (`!NB_EQ` entries per line):
 
 `3.50000000000e-01 5.00000000000e+02 0.00000000000e+00 1.00000000000e-03 `
 
