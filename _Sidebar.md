@@ -18,4 +18,4 @@ Complex flow simulations
 
 ![Modeling of high-speed reacting flows and plasma](https://github.com/andrealani/COOLFluiD/blob/master/pics/blastM15_aoa25_T.png)
 
-Modeling of high-speed reacting flows and plasma
+Hypersonic reacting flows and plasma
