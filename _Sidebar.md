@@ -8,13 +8,13 @@
 
 ![parallel computations of complex problems](https://github.com/andrealani/COOLFluiD/blob/master/pics/expert_mesh_parts.png)
 
-Parallel HPC computing
+Parallel mesh decomposition
 
 ***
 
 ![Scalability in large scale simulation](https://github.com/andrealani/COOLFluiD/blob/master/pics/COOLFluiD_scaling.png)
 
-Good speedup in large simulations
+Designed for HPC computing
 
 ***
 
