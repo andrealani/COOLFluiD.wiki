@@ -14,7 +14,7 @@ Parallel HPC computing
 
 ![Scalability in large scale simulation](https://github.com/andrealani/COOLFluiD/blob/master/pics/COOLFluiD_scaling.png)
 
-Good speedup in large scale simulations
+Good speedup in large simulations
 
 ***
 
