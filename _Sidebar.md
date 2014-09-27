@@ -20,7 +20,7 @@ High-performance computing
 
 ![Modeling of high-speed reacting flows and plasma](https://github.com/andrealani/COOLFluiD/blob/master/pics/blastM15_aoa25_T.png)
 
-Hypersonic reacting flows and plasma
+Chemically reacting flows and plasma
 
 ***
 
