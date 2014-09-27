@@ -4,4 +4,6 @@
 
 [User manuals](https://github.com/andrealani/COOLFluiD/wiki/User-manuals)
 
+[CFmesh format](https://github.com/andrealani/COOLFluiD/wiki/CFmesh-file-format)
+
 More to come soon ...
