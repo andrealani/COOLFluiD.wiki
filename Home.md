@@ -30,6 +30,8 @@ Welcome to the COOLFluiD wiki!
 
 ***
 
+[Available solvers & capabilities] (https://github.com/andrealani/COOLFluiD/wiki/Available-solvers-and-capabilities)
+
 [Documentation](https://github.com/andrealani/COOLFluiD/wiki/Documentation)
 
 [Gallery of applications](https://github.com/andrealani/COOLFluiD/wiki/Gallery-of-applications)
