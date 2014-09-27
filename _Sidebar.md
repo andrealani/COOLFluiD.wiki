@@ -4,3 +4,4 @@
 
 [Von Karman Institute](https://www.vki.ac.be)
 
+![paralel computations of complex problems](https://github.com/andrealani/COOLFluiD/blob/master/pics/expert_mesh_parts.png)
