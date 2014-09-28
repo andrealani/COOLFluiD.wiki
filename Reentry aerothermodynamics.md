@@ -10,7 +10,7 @@ Mach and vibrational temperature fields for ESA EXPERT simulation (M=13.5) by A.
 
 ***
 
-[**WATCH VIDEO:** Hypersonic flow establishment during experiment at total enthalpy 2MJ/Kg over double wedge configuration (NATO STO AVT 205) by Olga Diaz.]
+[**WATCH VIDEO:** Hypersonic air flow establishment during experiment at UIUC with total enthalpy 2MJ/Kg over double wedge configuration (NATO STO AVT 205) by Olga Diaz.]
 (https://raw.githubusercontent.com/andrealani/COOLFluiD/master/videos/FineMesh_time_animation_PG_air.mp4)
 
 ***
