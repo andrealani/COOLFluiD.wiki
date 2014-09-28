@@ -2,10 +2,10 @@
 
 Evolution of current sheet during magnetic reconnection simulated with chemically reacting two-fluid (plasma+neutrals) coupled with Maxwell model by A. Alvarez Laguna.
 
-[Video: ionic x-velocity superposed to magnetic field lines during magnetic reconnection](https://raw.githubusercontent.com/andrealani/COOLFluiD/master/videos/UionsVideo.mp4)
+[Video: ionic x-velocity superposed to magnetic field lines during magnetic reconnection.](https://raw.githubusercontent.com/andrealani/COOLFluiD/master/videos/UionsVideo.mp4)
 
-[Video: ionic y-velocity superposed to magnetic field lines during magnetic reconnection]
+[Video: ionic y-velocity superposed to magnetic field lines during magnetic reconnection.]
 (https://raw.githubusercontent.com/andrealani/COOLFluiD/master/videos/VionsVideo.mp4)
 
-[Video: streamlines of neutrals during magnetic reconnection]
+[Video: streamlines of neutrals during magnetic reconnection.]
 (https://raw.githubusercontent.com/andrealani/COOLFluiD/master/videos/NetralsStreamsVideo.mp4)
