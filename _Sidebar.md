@@ -4,6 +4,8 @@
 
 [Von Karman Institute](https://www.vki.ac.be)
 
+[2014 presentation at NASA Ames](http://www.nas.nasa.gov/publications/ams/2014/07-17-14.html)
+
 ***
 
 ![parallel computations of complex problems](https://github.com/andrealani/COOLFluiD/blob/master/pics/expert_mesh_parts.png)
