@@ -12,5 +12,5 @@ This simulation uses real data from ACE satellite and also runs on multiple GPUs
 
 ***
 
-[**VIDEO:** plasma number density contours during magnetic during the 04/06/2000 geomagnetic storm.] (https://raw.githubusercontent.com/andrealani/COOLFluiD/master/videos/n.mp4)
+[**WATCH VIDEO:** plasma number density contours during magnetic during the 04/06/2000 geomagnetic storm.] (https://raw.githubusercontent.com/andrealani/COOLFluiD/master/videos/n.mp4)
 
