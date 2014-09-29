@@ -5,6 +5,11 @@ Details on the solver can be found in the CiCP article [here](http://www.global-
 
 ***
 
+[**WATCH VIDEO:** Hypersonic air flow establishment during experiment at UIUC with total enthalpy 2MJ/Kg over double wedge (NATO STO AVT 205) by O. Diaz Lopez.]
+(https://raw.githubusercontent.com/andrealani/COOLFluiD/master/videos/FineMesh_time_animation_PG_air.mp4)
+
+***
+
 ![Expanding flow inside VKI Inductively Coupled Plasmatron facility(ICP-LTE model)](https://github.com/andrealani/COOLFluiD/blob/master/pics/Lani1.png)
 
 Flow inside VKI Inductively Coupled Plasmatron (ICP-LTE model) by V. Van der Haegen.
