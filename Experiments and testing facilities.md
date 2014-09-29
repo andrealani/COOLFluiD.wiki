@@ -9,7 +9,8 @@ Details on the solver can be found in the CiCP article [here](http://www.global-
 (https://raw.githubusercontent.com/andrealani/COOLFluiD/master/videos/FineMesh_time_animation_PG_air.mp4)
 
 ***
+
 ![Supersonic jet in VKI Inductively Coupled Plasmatron facility](https://github.com/andrealani/COOLFluiD/blob/master/pics/picture_jets_lowP.jpg)
 ![Expanding flow inside VKI Inductively Coupled Plasmatron facility(ICP-LTE model)](https://github.com/andrealani/COOLFluiD/blob/master/pics/Lani1.png)
 
-Flow inside VKI Inductively Coupled Plasmatron (ICP-LTE model) by V. Van der Haegen.
+Supersonic plasma jet inside VKI Inductively Coupled Plasmatron: picture of real experiment (top) and simulated flow inside the whole facility with ICP-LTE model (bottom) by V. Van der Haegen.
