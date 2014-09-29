@@ -1,5 +1,7 @@
 [Experiments and testing facilities] (https://github.com/andrealani/COOLFluiD/wiki/Experiments-and-testing-facilities)
 
+[High-order methods for aeronautics & aeroacoustics](https://github.com/andrealani/COOLFluiD/wiki/High-order-methods-for-aeronautics-&-aeroacoustics)
+
 [Magnetic reconnection] (https://github.com/andrealani/COOLFluiD/wiki/Magnetic-reconnection)
 
 [Multi-domain multi-physics](https://github.com/andrealani/COOLFluiD/wiki/Multi-domain-multi-physics)
