@@ -8,4 +8,4 @@
 
 [Space Weather modeling](https://github.com/andrealani/COOLFluiD/wiki/Space-Weather-modeling)
 
-[FEWM analysis for industrial problems] (https://github.com/andrealani/COOLFluiD/wiki/FEM-analysis-for-industrial-problems)
+[FEM analysis for industrial problems] (https://github.com/andrealani/COOLFluiD/wiki/FEM-analysis-for-industrial-problems)
