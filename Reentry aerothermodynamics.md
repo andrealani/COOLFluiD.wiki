@@ -26,3 +26,8 @@ Details on the solver can be found in the CiCP article [here](http://www.global-
 
 Flow inside VKI Inductively Coupled Plasmatron (ICP-LTE model) by V. Van der Haegen.
 
+***
+
+![Collisional radiative models](https://github.com/andrealani/COOLFluiD/blob/master/pics/SIMPCR2D.png)
+
+Electronic energy populations for atomic nitrogen at 1.0 cm from the shock front in Fire II case at 1634 s. More details in Physics of Fluids journal [here](http://scitation.aip.org/content/aip/journal/pof2/25/5/10.1063/1.4804388).
