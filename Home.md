@@ -30,6 +30,12 @@ Welcome to the new COOLFluiD wiki!
 
 ***
 
+COOLFluiD is now developed as open-source, requests and contributions are welcome.
+ 
+Training sessions and consulting services can also be provided.  
+
+***
+
 [Available solvers & capabilities] (https://github.com/andrealani/COOLFluiD/wiki/Available-solvers-and-capabilities)
 
 [Citing COOLFluiD] (https://github.com/andrealani/COOLFluiD/wiki/Citing-COOLFluiD)
