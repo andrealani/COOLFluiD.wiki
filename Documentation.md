@@ -4,6 +4,4 @@
 
 [User manuals](https://github.com/andrealani/COOLFluiD/wiki/User-manuals)
 
-[CFmesh format for parallel I/O](https://github.com/andrealani/COOLFluiD/wiki/CFmesh-format-for-parallel-I-O)
-
-More to come soon ...
+[Testcases selection] (https://github.com/andrealani/COOLFluiD/wiki/Testcases-selection)
