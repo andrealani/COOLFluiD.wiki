@@ -1,8 +1,8 @@
 COOLFluiD comes with a whole bunch of testcases which can be found inside plugins folders, typically inside physical models (e.g. LinearAdv,  Burgers, NavierStokes, MHD). Each testcase is defined by a few input files. 
 
-* **CFcase files**: conventionally have extension "`.CFcase`", provide all user-defined settings and parameters for configuring a simulation. 
+* **CFcase file**: conventionally have extension "`.CFcase`", provide all user-defined settings and parameters for configuring a simulation. 
 
-* **Interactive files**: conventionally with extension "`.inter`", contain a few parameters (in the same format as in CFcase files) which can be modified on-the-fly by the end-users while the simulation is running. 
+* **Interactive file**: conventionally with extension "`.inter`", contain a few parameters (in the same format as in CFcase files) which can be modified on-the-fly by the end-users while the simulation is running. 
 
-* **[CFmesh files](https://github.com/andrealani/COOLFluiD/wiki/CFmesh-format-for-parallel-I-O)**: conventionally with extension ".CFmesh", provide mesh with or w/o solution in a native COOLFluiD format which supports parallel I/O. Those files can be ASCII or binary. 
+* **[CFmesh file](https://github.com/andrealani/COOLFluiD/wiki/CFmesh-format-for-parallel-I-O)**: conventionally with extension ".CFmesh", provide mesh with or w/o solution in a native COOLFluiD format which supports parallel I/O. Those files can be used to start a simulation from scratch or to restart from a previous solution.
 
