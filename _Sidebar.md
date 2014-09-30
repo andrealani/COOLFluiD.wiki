@@ -32,5 +32,4 @@ Complex all-speed flow simulations
 
 ***
 
-Citing COOLFluiD
 
