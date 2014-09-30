@@ -31,11 +31,12 @@ Welcome to the new COOLFluiD wiki!
 ***
 
 COOLFluiD is developed as open-source. Requests, collaborations and contributions are all welcome.
+The COOLFluiD team is actively involved and open to new collaborations in NATO STO, ESA and Horizon2020 projects.   
  
 ***
 
-Training sessions and consulting services can be provided on demand.  
-
+Training sessions and consulting services can also be provided on demand. 
+ 
 ***
 
 [Available solvers & capabilities] (https://github.com/andrealani/COOLFluiD/wiki/Available-solvers-and-capabilities)
