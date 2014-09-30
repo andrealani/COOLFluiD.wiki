@@ -6,3 +6,5 @@ COOLFluiD comes with a whole bunch of testcases which can be found inside plugin
 
 * **[CFmesh file](https://github.com/andrealani/COOLFluiD/wiki/CFmesh-format-for-parallel-I-O)**: conventionally with extension "`.CFmesh`", provide mesh with or w/o solution in a native COOLFluiD format which supports parallel I/O. Those files can be used to start a simulation from scratch or to restart from a previous solution.
 
+When meshes are generated in formats different from CFmesh, COOLFluiD relies on converter plugins to translate them into the desired format. For the moment, COOLFluiD can import meshes in **Gmsh**, **TECPLOT** (only 3D), **ANSYS Gambit neutral** (.neu), **CGNS** formats, plus a few minor ones.
+
