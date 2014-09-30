@@ -30,7 +30,7 @@ Welcome to the new COOLFluiD wiki!
 
 ***
 
-COOLFluiD is developed as open-source. Requests, collaborations and contributions are all welcome.
+COOLFluiD is developed as open-source. Requests, contributions or donations are welcome.
 
 ***
 
