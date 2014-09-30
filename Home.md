@@ -30,9 +30,11 @@ Welcome to the new COOLFluiD wiki!
 
 ***
 
-COOLFluiD is now developed as open-source, requests and contributions are welcome.
+COOLFluiD is developed as open-source, requests and contributions are welcome.
  
-Training sessions and consulting services can also be provided.  
+***
+
+Training sessions and consulting services can be provided on demand.  
 
 ***
 
