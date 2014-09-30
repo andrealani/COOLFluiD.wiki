@@ -1,0 +1,1 @@
+COOLFluiD comes with a whole bunch of testcases. For the moment (it might change soon), testcases can be found inside plugins folders, typically inside physical models (e.g. NavierStokes, MHD, Burgers)  
