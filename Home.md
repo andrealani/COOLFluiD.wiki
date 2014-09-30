@@ -34,7 +34,7 @@ COOLFluiD is developed as open-source. Requests and contributions are welcome.
 
 ***
 
-The COOLFluiD team is actively involved and open to new collaborations in ESA, Horizon2020 and other research projects dealing with complex multi-disciplinary problems and computational challenges.
+The COOLFluiD team is actively involved and open to new collaborations in Horizon2020, ESA and other research projects dealing with complex multi-disciplinary problems and computational challenges.
 
 ***
 Training sessions and consulting services can also be provided on demand. 
