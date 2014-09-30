@@ -30,11 +30,14 @@ Welcome to the new COOLFluiD wiki!
 
 ***
 
-COOLFluiD is developed as open-source. Requests, contributions or donations are welcome.
+COOLFluiD is developed as open-source. Requests and contributions are welcome.
 
 ***
 
-The COOLFluiD team is actively involved and open to new collaborations in ESA and Horizon2020 projects. Training sessions and consulting services can also be provided on demand. 
+The COOLFluiD team is actively involved and open to new collaborations in ESA and Horizon2020 projects. ***
+
+***
+Training sessions and consulting services can also be provided on demand. 
  
 ***
 
