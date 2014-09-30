@@ -6,4 +6,4 @@ The COOLFluiD team is **involved and open to new collaborations in Horizon2020, 
  
 ***
 
-For any questions or suggestions please contact andrea.lani@gmail.com
+For any request or suggestions please contact andrea.lani@gmail.com
