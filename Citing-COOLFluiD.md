@@ -1,4 +1,4 @@
-COOLFluiD is the result of many years of hard work and international cross-disciplinary collaborations. When referring to COOLFluiD inside your publications, please cite the following:
+COOLFluiD is the result of many years of hard work and international cross-disciplinary collaborations. When referring to COOLFluiD inside your publications, please cite the following two papers:
 
 * A. Lani, N. Villedieu, K. Bensassi, L. Kapa, M. Panesi, M. S. Yalim, “_COOLFluiD: an open computational platform for multi-physics simulation_”, 21st AIAA CFD Conference, AIAA 2013-2589, San Diego, Jun 2013, http://arc.aiaa.org/doi/abs/10.2514/6.2013-2589.
 
