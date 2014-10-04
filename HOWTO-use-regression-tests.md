@@ -22,7 +22,7 @@ You can look at the following example taken from [CMakeLists.txt](https://github
 
 ***
 
-In order to apply regression testing on all cases declared inside the corresponding `CMakeLists.txt` files, `make test` must be executed from inside the `basebuild_dir/BUILD_MODE` directory (see [here]
+In order to apply regression testing on all cases declared inside the corresponding `CMakeLists.txt` files, one must execute `make test` from inside the `basebuild_dir/BUILD_MODE` directory (see [here]
 (https://github.com/andrealani/COOLFluiD/wiki/HOWTO-compile)). 
 
 When running the tests, a screen shot similar to the following will appear:
