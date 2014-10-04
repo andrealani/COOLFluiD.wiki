@@ -6,6 +6,8 @@
 
 Alejandro Alvarez Laguna
 
+Tamas Banyai
+
 Pedro Duarte Santos
 
 Khalil Bensassi
