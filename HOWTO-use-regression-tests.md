@@ -16,7 +16,7 @@ You can look at the following example taken from [CMakeLists.txt](https://github
 
 `cf_add_case( MPI default CASEDIR Jets2D PCASE jets2DFluctSplit.CFcase CASEFILES jets2D.thor jets2D.SP )`
 
-In order to apply regression testing on all cases declared inside the corresponding `CMakeLists.txt` files, `make test` must be executed from inside the basebuild_dir/
-
+In order to apply regression testing on all cases declared inside the corresponding `CMakeLists.txt` files, `make test` must be executed from inside the `basebuild_dir/BUILD_MODE` directory (see [here]
+(https://github.com/andrealani/COOLFluiD/wiki/HOWTO-compile)). 
 
 
