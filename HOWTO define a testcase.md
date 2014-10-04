@@ -12,20 +12,4 @@ The interactive file is optional.
 When meshes are generated in formats different from CFmesh, COOLFluiD relies on converter plugins to translate them into the desired format. For the moment, converters from **Gmsh**, **TECPLOT** (only 3D), **ANSYS GAMBIT neutral** (.neu), **CGNS** formats, plus a few legacy ones (THOR, DPL, FAST) are available.
 Implementing new converters while looking at existing examples is rather straightforward and other formats can therefore be easily supported.
 
-***
-
-Newcomers to the project can start by looking at and running some cases from the regression test-suite, for example the following inviscid (Euler) cases taken from `plugins/NavierStokes/testcases`:
-
-* `Jets2D/jets2DFluctSplit.CFcase (2D, RDS, explicit)`
-* `Jets2D/jets2DFluctSplitImpl.CFcase (2D, RDS, implicit)`
-* `Jets2D/jets2DFVMImpl.CFcase (2D, FVM, implicit)`
-* `Jets3D/jets3DFVMImpl.CFcase (3D, FVM, implicit)`
-* `Wedge/wedgeFluctSplitHOCRD_Bx_imp.CFcase (2D, 3rd-order CRD, implicit)`
-* `Wedge/wedgeFVM_MeFiAlgo.CFcase (2D, FVM, shock-mesh fitting algorithm)`
-* `Wedge/wedgeFS_SpaceTime.CFcase (2D, space-time RDS, implicit)`.
-   
-
-
-	
-
 
