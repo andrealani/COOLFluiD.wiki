@@ -6,8 +6,8 @@ In order to get COOLFluiD to run you should look at the following (in sequence):
 
 [HOWTO compile](https://github.com/andrealani/COOLFluiD/wiki/HOWTO-compile)
 
-[HOWTO run a testcase](https://github.com/andrealani/COOLFluiD/wiki/HOWTO-run-a-testcase)
-
 [HOWTO define a testcase](https://github.com/andrealani/COOLFluiD/wiki/HOWTO-define-a-testcase)
+
+[HOWTO run a testcase](https://github.com/andrealani/COOLFluiD/wiki/HOWTO-run-a-testcase)
 
 [HOWTO define and run regression tests](https://github.com/andrealani/COOLFluiD/wiki/HOWTO-define-and-run-regression-tests)
