@@ -27,8 +27,8 @@ In order to apply regression testing on all cases declared inside the correspond
 
 When running the test, a output similar to the following will appear on the screen:
 
-# Start  6: case-perf-plugins-NavierStokes-testcases-Jets2D-jets2DFluctSplit_dprocs
-# 6/20 Test  #6: case-perf-plugins-NavierStokes-testcases-Jets2D-jets2DFluctSplit_dprocs .............   Passed   12.06 sec
+## Start  6: case-perf-plugins-NavierStokes-testcases-Jets2D-jets2DFluctSplit_dprocs
+## 6/20 Test  #6: case-perf-plugins-NavierStokes-testcases-Jets2D-jets2DFluctSplit_dprocs .............   Passed   12.06 sec
 
 The files `CTestCostData.txt`, `LastTest.log` and, if at least one testcase fails, `LastTestFailed.log` are created inside the `Testing/Temporary` directory for further inspection.
 
