@@ -12,7 +12,7 @@ where each keyword is followed by:
 * `CASEDIR`: folder where the input files are found (relative path assuming to be inside `testcases`); 
 * `PCASE`: input file name (conventionally with extension .CFcase) for performance test;
 * `UCASE`: input file name (conventionally with extension .CFcase) for unit test;
-* `CASEFILES`: list of additional files (e.g. .CFmesh, .inter) to be copied to `CASEDIR` for performing the test.
+* `CASEFILES`: list of additional files (`.CFmesh`, `.inter`, etc.) to be copied to `CASEDIR` for performing the test.
 
 ***
 
