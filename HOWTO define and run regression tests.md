@@ -1,4 +1,8 @@
-COOLFluiD uses the `ctest` tool from `cmake` to enable regression testing. COOLFluiD users strongly encouraged to make maximum use of this capability to keep the code reliable and _bug-free_ (if this is ever possible ...) by defining appropriate testcases to verify specific features, especially is newly implemented. Each case file should also contain a **comprehensive description of what features are tested** by the testcase in question.
+COOLFluiD uses the `ctest` tool from `cmake` to enable regression testing. COOLFluiD users are strongly encouraged to make maximum use of this capability to keep the code reliable and _bug-free_ (if this is ever possible ...) by defining appropriate testcases to verify specific features, especially if newly implemented. 
+
+Each case file should start with a **comprehensive description of what features are tested** by the testcase in question. Then, they should include a line starting with `### Residual =` which is a keyword to tell `cmake` to use the residual reached at the end of the simulation as criterion for testing. For example: 
+
+`### Residual = -10.0011`
 
 ***
 
