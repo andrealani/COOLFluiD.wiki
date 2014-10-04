@@ -28,6 +28,8 @@ In order to apply regression testing on all cases declared inside the correspond
 
 from inside the `basebuild_dir/BUILD_MODE` directory (see [here](https://github.com/andrealani/COOLFluiD/wiki/HOWTO-compile)). 
 
+***
+
 When running the tests, a screen shot similar to the following will appear:
 
 ![Screen shot of testing](https://github.com/andrealani/COOLFluiD/blob/master/pics/example_test_screenshot.png)
