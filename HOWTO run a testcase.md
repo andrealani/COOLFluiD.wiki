@@ -35,4 +35,4 @@ Newcomers to the project can **start by looking at and running some existing cas
 * [Jets3D/jets3DFVMImpl.CFcase (3D, FVM, implicit)](https://github.com/andrealani/COOLFluiD/blob/master/plugins/NavierStokes/testcases/Jets3D/jets3DFVMImpl.CFcase)
 * [Wedge/wedgeFluctSplitHOCRD_Bx_imp.CFcase (2D, 3rd-order CRD, implicit)](https://github.com/andrealani/COOLFluiD/blob/master/plugins/NavierStokes/testcases/Wedge/wedgeFluctSplitHOCRD_Bx_imp.CFcase)
 * [Wedge/wedgeFVM_MeFiAlgo.CFcase (2D, FVM, shock-mesh fitting algorithm)](https://github.com/andrealani/COOLFluiD/blob/master/plugins/NavierStokes/testcases/Wedge/wedgeFVM_MeFiAlgo.CFcase)
-* [Wedge/wedgeFS_SpaceTime.CFcase` (2D, space-time RDS, implicit).](https://github.com/andrealani/COOLFluiD/blob/master/plugins/NavierStokes/testcases/Wedge/wedgeFS_SpaceTime.CFcase)
+* [Wedge/wedgeFS_SpaceTime.CFcase (2D, space-time RDS, implicit).](https://github.com/andrealani/COOLFluiD/blob/master/plugins/NavierStokes/testcases/Wedge/wedgeFS_SpaceTime.CFcase)
