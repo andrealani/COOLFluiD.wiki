@@ -22,7 +22,7 @@ You can look at the following example taken from [CMakeLists.txt](https://github
 
 ***
 
-In order to apply regression testing on all cases declared inside the corresponding `CMakeLists.txt` files, one must execute 
+In order to apply regression testing on all cases declared inside the corresponding `CMakeLists.txt` files, one must execute: 
 
 `make test` 
 
