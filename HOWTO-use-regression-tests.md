@@ -29,5 +29,5 @@ When running the test, a screen shot similar to the following will appear:
 
 ![Screen shot of testing](https://github.com/andrealani/COOLFluiD/blob/master/pics/example_test_screenshot.png)
 
-The files `CTestCostData.txt`, `LastTest.log` and, if at least one testcase fails, `LastTestFailed.log` are created inside the `Testing/Temporary` directory for further inspection.
+The files `CTestCostData.txt` and `LastTest.log` are always created inside the `Testing/Temporary` directory. If at least one testcase fails, `LastTestFailed.log` is also created inside the same folder. 
 
