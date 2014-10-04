@@ -1,4 +1,4 @@
-COOLFluiD uses the `ctest` tool from `cmake` to enable regression testing. COOLFluiD users strongly encouraged to make maximum use of this capability to keep the code reliable and _bug-free_ (if this is ever possible ...) by defining appropriate testcases to verify specific features, especially is newly implemented. Each case file should also contain a **comprehensive description of what features are tested **by the testcase in question.
+COOLFluiD uses the `ctest` tool from `cmake` to enable regression testing. COOLFluiD users strongly encouraged to make maximum use of this capability to keep the code reliable and _bug-free_ (if this is ever possible ...) by defining appropriate testcases to verify specific features, especially is newly implemented. Each case file should also contain a **comprehensive description of what features are tested** by the testcase in question.
 
 ***
 
