@@ -18,10 +18,10 @@ Newcomers to the project can start by looking at and running some cases from the
 
 * `Jets2D/jets2DFluctSplit.CFcase (Euler 2D, RDS, explicit)`
 * `Jets2D/jets2DFluctSplitImpl.CFcase (Euler 2D, RDS, implicit)`
-* `Jets2D/jets2DFVMImpl.CFcase (Euler 2D, Finite Volume, implicit)`
-* `Jets3D/jets3DFVMImpl.CFcase (Euler 3D, Finite Volume, implicit)`
-* `Wedge/wedgeFluctSplitHOCRD_Bx_imp.CFcase (Euler 2D, third-order CRD, implicit)`
-* `Wedge/wedgeFVM_MeFiAlgo.CFcase (Euler 2D, Finite Volume, shock-mesh fitting algorithm)`
+* `Jets2D/jets2DFVMImpl.CFcase (Euler 2D, FVM, implicit)`
+* `Jets3D/jets3DFVMImpl.CFcase (Euler 3D, FVM, implicit)`
+* `Wedge/wedgeFluctSplitHOCRD_Bx_imp.CFcase (Euler 2D, 3rd-order CRD, implicit)`
+* `Wedge/wedgeFVM_MeFiAlgo.CFcase (Euler 2D, FVM, shock-mesh fitting algorithm)`
 * `Wedge/wedgeFS_SpaceTime.CFcase (Euler 2D, space-time RDS, implicit)`
    
 
