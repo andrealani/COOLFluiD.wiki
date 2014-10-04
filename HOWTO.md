@@ -7,3 +7,5 @@ In order to get COOLFluiD to run you should look at the following (in sequence):
 [HOWTO compile](https://github.com/andrealani/COOLFluiD/wiki/HOWTO-compile)
 
 [HOWTO run](https://github.com/andrealani/COOLFluiD/wiki/HOWTO-run)
+
+[HOWTO define a testcase](https://github.com/andrealani/COOLFluiD/wiki/HOWTO-define-a-testcase)
