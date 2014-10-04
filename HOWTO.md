@@ -10,4 +10,4 @@ In order to get COOLFluiD to run you should look at the following (in sequence):
 
 [HOWTO define a testcase](https://github.com/andrealani/COOLFluiD/wiki/HOWTO-define-a-testcase)
 
-[HOWTO use regression tests](https://github.com/andrealani/COOLFluiD/wiki/HOWTO-use-regression-tests)
+[HOWTO define and run regression tests](https://github.com/andrealani/COOLFluiD/wiki/HOWTO-define-and-run-regression-tests)
