@@ -22,7 +22,7 @@ Newcomers to the project can start by looking at and running some cases from the
 * `Jets3D/jets3DFVMImpl.CFcase (3D, FVM, implicit)`
 * `Wedge/wedgeFluctSplitHOCRD_Bx_imp.CFcase (2D, 3rd-order CRD, implicit)`
 * `Wedge/wedgeFVM_MeFiAlgo.CFcase (2D, FVM, shock-mesh fitting algorithm)`
-* `Wedge/wedgeFS_SpaceTime.CFcase (2D, space-time RDS, implicit)`
+* `Wedge/wedgeFS_SpaceTime.CFcase (2D, space-time RDS, implicit)`.
    
 
 
