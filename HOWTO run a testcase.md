@@ -27,7 +27,7 @@ Note: `TESTPATH `must be `"./"` if the case file is in the current directory, fo
 
 ***
 
-Newcomers to the project can start by looking at and running some cases from the regression test-suite, for example the following inviscid (Euler) cases taken from `plugins/NavierStokes/testcases`:
+Newcomers to the project can **start by looking at and running some existing cases** from the regression test-suite, for example the following inviscid (Euler) cases taken from `plugins/NavierStokes/testcases`:
 
 * `Jets2D/jets2DFluctSplit.CFcase (2D, RDS, explicit)`
 * `Jets2D/jets2DFluctSplitImpl.CFcase (2D, RDS, implicit)`
