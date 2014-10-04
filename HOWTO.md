@@ -9,3 +9,5 @@ In order to get COOLFluiD to run you should look at the following (in sequence):
 [HOWTO run](https://github.com/andrealani/COOLFluiD/wiki/HOWTO-run)
 
 [HOWTO define a testcase](https://github.com/andrealani/COOLFluiD/wiki/HOWTO-define-a-testcase)
+
+[HOWTO use regression tests](https://github.com/andrealani/COOLFluiD/wiki/HOWTO-use-regression-tests)
