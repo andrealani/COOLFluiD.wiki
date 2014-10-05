@@ -16,7 +16,7 @@ In order to add a testcase to the regression test-bed, one has to edit the file 
 
 where each keyword is followed by: 
 
-* `MPI`: list of number of processes (e.g. 1 2 4) separated by spaces or the `default` keyword;
+* `MPI`: list of number of processes (e.g. 1 2 4) separated by spaces or the `default` keyword (=2);
 * `CASEDIR`: folder where the input files are found (relative path assuming to be inside `testcases`); 
 * `PCASE`: input file name (conventionally with extension .CFcase) for performance test;
 * `UCASE`: input file name (conventionally with extension .CFcase) for unit test;
