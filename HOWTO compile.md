@@ -26,7 +26,11 @@ Edit the `CONF_FILE` and set the appropriate values for the COOLFluiD folders (`
 
 ***
 
-COOLFluiD contains more than 100 libraries, you do not need to compile them all (in case you do, be sure to have at least 15Gb of disk space free). Libraries to be compiled can be specified in the `CONF_FILE`.
+COOLFluiD contains more than 100 libraries. If you want to compile them all (and you have at least 15GB of disk space), you can just specify :
+
+`allactive = 1`
+
+inside your `CONF_FILE`. Otherwise, only the libraries to be compiled can be specified in the `CONF_FILE`, after having set `allactive = 0`.
 
 There are two kind of libraries, _kernel_ or _plugin_, and their actual names are declared into the `CMakeList.txt` file inside the corresponding folder, respectively `src` or `plugins`, as the argument of the macros `CF_ADD_KERNEL_LIBRARY` or `CF_ADD_PLUGIN_LIBRARY`. For example, you can look at how `CF_ADD_KERNEL_LIBRARY ( MathTools )` is used [here] (https://github.com/andrealani/COOLFluiD/blob/master/src/MathTools/CMakeLists.txt) or at `CF_ADD_PLUGIN_LIBRARY ( NavierStokes )`[here]
 (https://github.com/andrealani/COOLFluiD/blob/master/plugins/NavierStokes/CMakeLists.txt).
@@ -36,9 +40,7 @@ The example [coolfluid.conf.minimal]
 
 `lib_LIBRARYNAME = on`
 
-where `LIBRARYNAME` is the actual name of the COOLFluiD library to be activated (`off` is the default). Alternatively, one can choose to activate all libraries by setting: 
-
-`allactive = 1`
+where `LIBRARYNAME` is the actual name of the COOLFluiD library to be activated (`off` is the default). 
 
 ***
 
