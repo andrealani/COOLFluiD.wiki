@@ -12,6 +12,13 @@ Before running a testcase from a generic `TESTDIR` folder, you can create soft l
 
 `ln -sf basebuild_dir/BUILD_MODE/src/Solver/coolfluid_solver* .`
 
+
+**NOTE:** **if you are a VKI end-user and not a developer** you can use a preinstalled version of `coolfluid-solver`. For doing this, you first need to type:
+
+`module load cf2-2013.9/solver-openmpi`
+
+and then run `cflink.sh` inside the folder where your testcase is.
+
 ***
 
 In order to run a testcase named `file.CFcase`, located in `TESTPATH` (full path or relative to 
