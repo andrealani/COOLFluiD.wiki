@@ -1,6 +1,6 @@
 Before compiling users need to have installed all dependencies as indicated [here](https://github.com/andrealani/COOLFluiD/wiki/HOWTO-install--dependencies). Please **stick to the exact package versions** we recommend not to have compilation problems with some library whose API can change, in some case considerably, from  one version to another. 
 
-Note: **if you are a VKI user, you do not need to install dependencies**. You can simply [load preinstalled dependencies] (https://github.com/andrealani/COOLFluiD/wiki/HOWTO-load-dependencies).
+Note: **if you are a VKI user, you don't need to install dependencies**. You can simply [load preinstalled dependencies] (https://github.com/andrealani/COOLFluiD/wiki/HOWTO-load-dependencies).
 
 ***
 
