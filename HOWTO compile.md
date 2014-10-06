@@ -60,9 +60,11 @@ If you have specified a valid `install_dir` inside your `CONF_FILE`, you can ins
 
 `make install`
 
-In this case, API of the plugins (i.e. header files) can be installed by specifying a comma-separated list of COOLFluiD libraries inside the `CONF_FILE` following the keyword `install_api`. For example:
+In this case, API of the plugins (i.e. header files) can be installed by specifying a comma-separated list of COOLFluiD libraries inside the `CONF_FILE` following the keyword `install_api` (no spaces allowed). For example:
 
 `install_api = NavierStokes,FiniteVolume,FiniteVolumeNavierStokes,Tecplot`
+
+***
 
 
 
