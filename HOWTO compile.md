@@ -31,7 +31,7 @@ COOLFluiD contains more than 100 libraries. If you want to compile them all, ple
 
 `allactive = 1`
 
-inside your `CONF_FILE`. Alternatively, you can explicitly specify the libraries that you want to compile inside the `CONF_FILE`, after having set: 
+inside your `CONF_FILE`. Alternatively, you can explicitly specify the libraries that you want to compile, after having set:
 
 `allactive = 0`.
 
