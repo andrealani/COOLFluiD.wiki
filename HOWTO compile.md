@@ -1,6 +1,6 @@
 Before compiling, users need to have installed all dependencies as indicated [here](https://github.com/andrealani/COOLFluiD/wiki/HOWTO-install--dependencies). Please **stick to the exact package versions** we recommend in order to avoid compilation issues with those libraries whose API can change from one version to another. 
 
-Note: **if you are a VKI user, you don't need to install dependencies**. You can simply [load preinstalled dependencies] (https://github.com/andrealani/COOLFluiD/wiki/HOWTO-load-dependencies).
+**NOTE:** if you are a VKI user, you don't need to install dependencies. You can simply [load preinstalled dependencies] (https://github.com/andrealani/COOLFluiD/wiki/HOWTO-load-dependencies).
 
 ***
 
@@ -9,7 +9,7 @@ After having dowloaded the source code, for instance using svn as explained [her
 * `coolfluid_dir = YOUR_COOLFluiD/trunk`                (if you work in the trunk)
 * `coolfluid_dir = YOUR_COOLFluiD/branches/YOUR_BRANCH` (if you work in a branch).
 
-Note: we strongly recommend the first option.
+**Note:** we strongly recommend the first option.
 
 Go to your directory:
 
@@ -21,7 +21,7 @@ Copy and rename one of the `coolfluid.conf*` files inside `tools/conf` (see [her
 
 Edit the `CONF_FILE` and set the appropriate values for the COOLFluiD folders (`coolfluid_dir`, `basebuild_dir`, `install_dir`) the main dependencies (`mpi_dir`, `curl_dir`, `boost_dir`, `petsc_dir`, `parmetis_dir`) and for the compilers (`cc`, `cxx`, `fc`) according to your installation paths. 
 
-Note: **if you are a VKI user**, `coolfluid.conf.vki` already contains the right settings for you, except for the COOLFluiD folders which must be set appropriately.
+**Note:** if you are a VKI user, `coolfluid.conf.vki` already contains the right settings for you, except for the COOLFluiD folders which must be set appropriately.
 
 ***
 
@@ -29,7 +29,7 @@ Then build the Makefiles needed by the compilation by running:
 
 `./prepare.pl --config-file=CONF_FILE --build=optim`
 
-Note: if `CONF_FILE` is `"coolfluid.conf"` you can skip `"--config-file=CONF_FILE"`.
+**Note:** if `CONF_FILE` is `"coolfluid.conf"` you can skip `"--config-file=CONF_FILE"`.
 
 If you don't have errors, you should be ready to compile now:
 
