@@ -16,6 +16,7 @@ Go to your directory:
 `cd coolfluid_dir`
 
 ***
+
 Copy and rename one of the `coolfluid.conf*` files inside `tools/conf` (see [here](https://github.com/andrealani/COOLFluiD/blob/master/tools/conf/coolfluid.conf.vki)). For example:
 
 `cp tools/conf/coolfluid.conf.vki CONF_FILE`
@@ -26,11 +27,11 @@ Edit the `CONF_FILE` and set the appropriate values for the COOLFluiD folders (`
 
 ***
 
-COOLFluiD contains more than 100 libraries. If you want to compile them all (and you have at least 15GB of disk space), you can just specify :
+COOLFluiD contains more than 100 libraries. If you want to compile them all, please make sure to have at least 15GB of free disk space and then specify :
 
 `allactive = 1`
 
-inside your `CONF_FILE`. Otherwise, only the libraries to be compiled can be specified in the `CONF_FILE`, after having set `allactive = 0`.
+inside your `CONF_FILE`. Alternatively, you can explicitly specify the libraries that you want to compile inside the `CONF_FILE`, after having set `allactive = 0`.
 
 There are two kind of libraries, _kernel_ or _plugin_, and their actual names are declared into the `CMakeList.txt` file inside the corresponding folder, respectively `src` or `plugins`, as the argument of the macros `CF_ADD_KERNEL_LIBRARY` or `CF_ADD_PLUGIN_LIBRARY`. For example, you can look at how `CF_ADD_KERNEL_LIBRARY ( MathTools )` is used [here] (https://github.com/andrealani/COOLFluiD/blob/master/src/MathTools/CMakeLists.txt) or at `CF_ADD_PLUGIN_LIBRARY ( NavierStokes )`[here]
 (https://github.com/andrealani/COOLFluiD/blob/master/plugins/NavierStokes/CMakeLists.txt).
