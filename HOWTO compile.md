@@ -54,6 +54,16 @@ If you don't have errors, you should be ready to compile now:
 
 `make -jN` (where `N` is the maximum number of cores you can use in your machine).
 
+***
+
 If you have specified a valid `install_dir` inside your `CONF_FILE`, you can install with 
 
 `make install`
+
+In this case, API of the plugins (i.e. header files) can be installed by specifying a comma-separated list of COOLFluiD libraries inside the `CONF_FILE` following the keyword `install_api`. For example:
+
+`install_api = NavierStokes,FiniteVolume,FiniteVolumeNavierStokes,Tecplot,CFmeshFileReader,CFmeshFileWriter`
+
+
+
+
