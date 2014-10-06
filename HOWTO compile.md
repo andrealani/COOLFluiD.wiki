@@ -15,6 +15,7 @@ Go to your directory:
 
 `cd coolfluid_dir`
 
+***
 Copy and rename one of the `coolfluid.conf*` files inside `tools/conf` (see [here](https://github.com/andrealani/COOLFluiD/blob/master/tools/conf/coolfluid.conf.vki)). For example:
 
 `cp tools/conf/coolfluid.conf.vki CONF_FILE`
