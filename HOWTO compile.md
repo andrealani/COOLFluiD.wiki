@@ -36,7 +36,9 @@ The example [coolfluid.conf.minimal]
 
 `lib_LIBRARYNAME = on`
 
-where `LIBRARYNAME` is the actual name of the COOLFluiD library to be activated (`off` is the default).
+where `LIBRARYNAME` is the actual name of the COOLFluiD library to be activated (`off` is the default). Alternatively, one can choose to activate all libraries by setting: 
+
+`allactive = 0`
 
 ***
 
