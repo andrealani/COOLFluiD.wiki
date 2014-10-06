@@ -29,11 +29,18 @@ Edit the `CONF_FILE` and set the appropriate values for the COOLFluiD folders (`
 COOLFluiD contains more than 100 libraries, you don't need to compile them all (unless you really need it and you have at least 15Gb of disk space free). Libraries to be compiled can be specified in the `coolfluid.conf`.
 
 [coolfluid.conf.minimal]
-(https://github.com/andrealani/COOLFluiD/blob/master/tools/conf/coolfluid.conf.minimal) declares the minimum set of libraries to achieve a successful compilation (only the kernel, basically).
+(https://github.com/andrealani/COOLFluiD/blob/master/tools/conf/coolfluid.conf.minimal) shows how to declare the minimum set of libraries to achieve a successful compilation (only the kernel, basically). 
 
+There are two kind of libraries, kernel or plugin, and their actual names are declared into the `CMakeList.txt` file inside the corresponding folder, respectively `src` or `plugins`, as the argument of the cmake macros
+
+`CF_ADD_KERNEL_LIBRARY ( ... )`    for example  `CF_ADD_KERNEL_LIBRARY ( Framework )` [here](https://github.com/andrealani/COOLFluiD/blob/master/src/Framework/CMakeLists.txt)
+
+`CF_ADD_PLUGIN_LIBRARY ( ... )`    for example  `CF_ADD_PLUGIN_LIBRARY ( NavierStokes )`[here]
+(https://github.com/andrealani/COOLFluiD/blob/master/plugins/NavierStokes/CMakeLists.txt)
+
+The keyword `lib_`, followed by the actual name of the COOLFluiD library, can be set to `on` to activate the corresponding library (`off` is the default) inside `coolfluid.conf`.
 
 ***
-
 
 Then build the Makefiles needed by the compilation by running: 
 
