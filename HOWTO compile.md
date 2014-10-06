@@ -21,7 +21,7 @@ Copy and rename one of the `coolfluid.conf*` files inside `tools/conf` (see [her
 
 Edit the `CONF_FILE` and set the appropriate values for `*_dir`,`cc`, `cxx`, `fc`, according to your installation paths.
 
-Note: if you are a VKI user, `coolfluid.conf.vki` already contains the right settings for the compilers  (`cc`, `cxx`, `fc`) and the main dependencies (`mpi_dir`, `curl_dir`, `boost_dir`, `petsc_dir`, `parmetis_dir`).
+Note: **if you are a VKI user**, `coolfluid.conf.vki` already contains the right settings for the compilers  (`cc`,`cxx`,`fc`) and the main dependencies (`mpi_dir`,`curl_dir`,`boost_dir`,`petsc_dir`,`parmetis_dir`).
 
 ***
 
