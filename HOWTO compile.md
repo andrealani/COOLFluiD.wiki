@@ -42,7 +42,7 @@ where `LIBRARYNAME` is the actual name of the COOLFluiD library to be activated 
 
 ***
 
-`Makefiles` needed by the compilation can be built by running: 
+All `Makefiles` needed by the compilation can be built by running: 
 
 `./prepare.pl --config-file=CONF_FILE --build=optim`
 
