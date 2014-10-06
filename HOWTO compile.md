@@ -7,7 +7,9 @@ Note: **if you are a VKI user, you don't need to install dependencies**. You can
 After having dowloaded the source code, for instance using svn as explained [here](https://github.com/andrealani/COOLFluiD/wiki/HOWTO-download-COOLFluiD), go into your COOLFluiD base directory. You will have one of the following two options:
 
 * `coolfluid_dir = YOUR_COOLFluiD/trunk`                (if you work in the trunk)
-* `coolfluid_dir = YOUR_COOLFluiD/branches/YOUR_BRANCH` (if you work in a branch, NOT RECOMMENDED)
+* `coolfluid_dir = YOUR_COOLFluiD/branches/YOUR_BRANCH` (if you work in a branch).
+
+Note: we strongly recommend the first option.
 
 Go to your directory:
 
