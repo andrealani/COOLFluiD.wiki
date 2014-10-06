@@ -35,6 +35,9 @@ Note: `TESTPATH `must be `"./"` if the case file is in the current directory, fo
 
 ***
 
+**NOTE:** **if you are a VKI end-user and not a developer** and you are running the preinstalled version of COOLFluiD, you have to use "`coolfluid-solver`" instead of "`./coolfluid-solver`".
+
+***
 Newcomers to the project can **start by looking at and running some existing cases** from the regression test-suite, for example the following inviscid (Euler) cases taken from `plugins/NavierStokes/testcases`:
 
 * [Jets2D/jets2DFluctSplit.CFcase (2D, RDS, explicit)](https://github.com/andrealani/COOLFluiD/blob/master/plugins/NavierStokes/testcases/Jets2D/jets2DFluctSplit.CFcase)
