@@ -1,3 +1,5 @@
+**Note: this is for VKI users only!**
+
 If you are a student or researcher at the VKI, you can totally skip the installation of dependencies described [here] (https://github.com/andrealani/COOLFluiD/wiki/HOWTO-install--dependencies). You just run: 
 
 `module load cf2-2013.9/openmpi-optim`
