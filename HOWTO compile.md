@@ -1,8 +1,13 @@
-After having installed all dependencies as indicated [here](https://github.com/andrealani/COOLFluiD/wiki/HOWTO-install--dependencies), and after having dowloaded the source code, for instance using svn as explained [here](https://github.com/andrealani/COOLFluiD/wiki/HOWTO-download-COOLFluiD),
-go into your COOLFluiD base directory. You will have one of the following two options:
+Before compiling users need to install all dependencies as indicated [here](https://github.com/andrealani/COOLFluiD/wiki/HOWTO-install--dependencies). Please **stick to the exact package versions** we recommend not to have compilation problems with some library whose API can change, in some case considerably, from  one version to another. 
+
+However, **if you are a VKI user**, you do not need to install dependencies. You can simply [load preinstalled dependencies] (https://github.com/andrealani/COOLFluiD/wiki/HOWTO-load-dependencies).
+
+***
+
+After having dowloaded the source code, for instance using svn as explained [here](https://github.com/andrealani/COOLFluiD/wiki/HOWTO-download-COOLFluiD), go into your COOLFluiD base directory. You will have one of the following two options:
 
 * `coolfluid_dir = YOUR_COOLFluiD/trunk`                (if you work in the trunk)
-* `coolfluid_dir = YOUR_COOLFluiD/branches/YOUR_BRANCH` (if you work in a branch)
+* `coolfluid_dir = YOUR_COOLFluiD/branches/YOUR_BRANCH` (if you work in a branch, NOT RECOMMENDED)
 
 Go to your directory:
 
