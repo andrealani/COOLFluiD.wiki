@@ -42,11 +42,11 @@ where `LIBRARYNAME` is the actual name of the COOLFluiD library to be activated 
 
 ***
 
-Then build the Makefiles needed by the compilation by running: 
+`Makefiles` needed by the compilation can be built by running: 
 
 `./prepare.pl --config-file=CONF_FILE --build=optim`
 
-**NOTE:** if `CONF_FILE` is `"coolfluid.conf"` you can skip `"--config-file=CONF_FILE"`.
+**NOTE:** if the chosen name of `CONF_FILE` is `"coolfluid.conf"` you can skip `"--config-file=CONF_FILE"`.
 
 If you don't have errors, you should be ready to compile now:
 
