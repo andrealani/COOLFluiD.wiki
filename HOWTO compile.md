@@ -31,14 +31,12 @@ COOLFluiD contains more than 100 libraries, you don't need to compile them all (
 [coolfluid.conf.minimal]
 (https://github.com/andrealani/COOLFluiD/blob/master/tools/conf/coolfluid.conf.minimal) shows how to declare the minimum set of libraries to achieve a successful compilation (only the kernel, basically). 
 
-There are two kind of libraries, kernel or plugin, and their actual names are declared into the `CMakeList.txt` file inside the corresponding folder, respectively `src` or `plugins`, as the argument of the cmake macros
+There are two kind of libraries, kernel or plugin, and their actual names are declared into the `CMakeList.txt` file inside the corresponding folder, respectively `src` or `plugins`, as the argument of the cmake macros `CF_ADD_KERNEL_LIBRARY` or `CF_ADD_PLUGIN_LIBRARY`.
 
-`CF_ADD_KERNEL_LIBRARY ( ... )`    for example  `CF_ADD_KERNEL_LIBRARY ( Framework )` [here](https://github.com/andrealani/COOLFluiD/blob/master/src/Framework/CMakeLists.txt)
+For example, look at `CF_ADD_KERNEL_LIBRARY ( Framework )` [here](https://github.com/andrealani/COOLFluiD/blob/master/src/Framework/CMakeLists.txt) or at `CF_ADD_PLUGIN_LIBRARY ( NavierStokes )`[here]
+(https://github.com/andrealani/COOLFluiD/blob/master/plugins/NavierStokes/CMakeLists.txt).
 
-`CF_ADD_PLUGIN_LIBRARY ( ... )`    for example  `CF_ADD_PLUGIN_LIBRARY ( NavierStokes )`[here]
-(https://github.com/andrealani/COOLFluiD/blob/master/plugins/NavierStokes/CMakeLists.txt)
-
-The keyword `lib_`, followed by the actual name of the COOLFluiD library, can be set to `on` to activate the corresponding library (`off` is the default) inside `coolfluid.conf`.
+The keyword `lib_`, followed by the actual name of the COOLFluiD library, can be set to `on` to activate the individual libraries (`off` is the default) inside `coolfluid.conf`.
 
 ***
 
