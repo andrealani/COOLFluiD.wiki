@@ -26,7 +26,7 @@ Edit the `CONF_FILE` and set the appropriate values for the COOLFluiD folders (`
 
 ***
 
-COOLFluiD contains more than 100 libraries, you don't need to compile them all (unless you really need it and you have at least 15Gb of disk space free). Libraries to be compiled can be specified in the `coolfluid.conf`.
+COOLFluiD contains more than 100 libraries, you do not need to compile them all (in case you do, be sure to have at least 15Gb of disk space free). Libraries to be compiled can be specified in the `coolfluid.conf`.
 
 [coolfluid.conf.minimal]
 (https://github.com/andrealani/COOLFluiD/blob/master/tools/conf/coolfluid.conf.minimal) shows how to declare the minimum set of libraries to achieve a successful compilation (only the kernel, basically). 
