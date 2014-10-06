@@ -1,4 +1,4 @@
-**Note: this is for VKI users only!**
+**NOTE: this is for VKI users only!**
 
 If you are a student or researcher at the VKI, you can totally skip the installation of dependencies described [here] (https://github.com/andrealani/COOLFluiD/wiki/HOWTO-install--dependencies). You can just run: 
 
