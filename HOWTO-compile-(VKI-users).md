@@ -6,7 +6,7 @@ before compiling COOLFluiD: this will load all required dependencies and set all
 
 `module load cf2-2013.9/openmpi-optim 2> /dev/null` 
 
-into your `$HOME/.bashrc` or `$HOME/.profile` files, so that you can avoid to type it again everytime you login to a terminal.
+directly into your `$HOME/.bashrc` or `$HOME/.profile` files, so that you can avoid to type it again everytime you login to a terminal.
 
 
 
