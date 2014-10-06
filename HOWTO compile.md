@@ -28,7 +28,7 @@ Edit the `CONF_FILE` and set the appropriate values for the COOLFluiD folders (`
 
 COOLFluiD contains more than 100 libraries, you do not need to compile them all (in case you do, be sure to have at least 15Gb of disk space free). Libraries to be compiled can be specified in the `CONF_FILE`.
 
-There are two kind of libraries, _kernel_ or _plugin_, and their actual names are declared into the `CMakeList.txt` file inside the corresponding folder, respectively `src` or `plugins`, as the argument of the cmake macros `CF_ADD_KERNEL_LIBRARY` or `CF_ADD_PLUGIN_LIBRARY`. For example, you can look at how `CF_ADD_KERNEL_LIBRARY ( MathTools )` is used [here] (https://github.com/andrealani/COOLFluiD/blob/master/src/MathTools/CMakeLists.txt) or at `CF_ADD_PLUGIN_LIBRARY ( NavierStokes )`[here]
+There are two kind of libraries, _kernel_ or _plugin_, and their actual names are declared into the `CMakeList.txt` file inside the corresponding folder, respectively `src` or `plugins`, as the argument of the macros `CF_ADD_KERNEL_LIBRARY` or `CF_ADD_PLUGIN_LIBRARY`. For example, you can look at how `CF_ADD_KERNEL_LIBRARY ( MathTools )` is used [here] (https://github.com/andrealani/COOLFluiD/blob/master/src/MathTools/CMakeLists.txt) or at `CF_ADD_PLUGIN_LIBRARY ( NavierStokes )`[here]
 (https://github.com/andrealani/COOLFluiD/blob/master/plugins/NavierStokes/CMakeLists.txt).
 
 The example [coolfluid.conf.minimal]
