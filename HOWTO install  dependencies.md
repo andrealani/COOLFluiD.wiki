@@ -51,7 +51,7 @@ In particular,
 
 `--install=pack1,pack2` installs the comma-separated packages in the specified order; 
 
-`--with-mpi-dir` specifies the path to an existing MPI installation; 
+`--with-mpi-dir` specifies the path to an **existing** MPI installation; 
 
 `--install-petsc-dir=$petsc_dir` specifies the installation path for PETSc;
 
