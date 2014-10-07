@@ -41,11 +41,16 @@ If one prefers, instead, to choose his/her own installation paths, more availabl
 
 In particular, 
 
-`--install-dir=$opt_install_dir`  gives the installation path for packages not depending on MPI
+`--install-dir=$opt_install_dir`  gives the installation path for packages not depending on MPI;
 
- `--install-mpi-dir=$opt_install_mpi_dir` gives the installation path for packages depending on MPI (e.g. openmpi, parmetis, petsc)
+ `--install-mpi-dir=$opt_install_mpi_dir` gives the installation path for packages depending on MPI (e.g. openmpi, parmetis, petsc);
 
-`--tmp-dir=$opt_tmp_dir` gives the folder where the packages will be compiled before the installation
+`--tmp-dir=$opt_tmp_dir` gives the folder where the packages will be compiled before the installation;
+
+`--install=pack1,pack2` allows to install a comma-separated list of packages (e.g. openmpi,parmetis,petsc) in the specified order. 
+
+
+
 
 
 
