@@ -49,7 +49,7 @@ In particular,
 
 `--install=pack1,pack2` allows to install a comma-separated list of packages (e.g. openmpi,parmetis,petsc) in the specified order. 
 
-
+**NOTE:** once all COOLFluiD dependencies have been installed, the user must set appropriately the `PATH` and `LD_LIBRARY_PATH` variables to point to the right locations.
 
 
 
