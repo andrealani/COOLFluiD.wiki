@@ -49,7 +49,7 @@ In particular,
 
 `--tmp-dir=$opt_tmp_dir` gives the folder where the packages will be compiled before the installation;
 
-`--install=pack1,pack2` installs the comma-separated list of packages in the specified order; 
+`--install=pack1,pack2` installs the comma-separated packages in the specified order; 
 
 `--with-mpi-dir` specifies the path to an existing MPI installation; 
 
