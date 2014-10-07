@@ -9,7 +9,7 @@
 MPI ([openmpi](http://www.open-mpi.org/), [mpich](http://www.mpich.org/), 
 [mvapich](http://mvapich.cse.ohio-state.edu/))
 
-[parmetis (versions: 3.1, 4.0.2)](http://glaros.dtc.umn.edu/gkhome/metis/parmetis/overview)
+[parmetis (versions: 3.1, 4.0.3)](http://glaros.dtc.umn.edu/gkhome/metis/parmetis/overview)
 
 [petsc (versions: 3.3, 3.4.2)](http://www.mcs.anl.gov/petsc/) (optional)
 
