@@ -33,21 +33,27 @@ The exact versions of the above mentioned dependency packages are already availa
 
 `./install-coolfluid-deps.pl`
 
-This will install all default dependencies (cmake, curl, openmpi, boost, parmetis, petsc) in the default location `$HOME/local/coolfluid_deps/$ARCH` (inside `bin`, `lib`, `include` subfolders), after having compiled all packages inside `$HOME/coolfluid_tmp`.
+This will install all default dependencies (cmake, boost, openmpi, parmetis, petsc) in the default location `$HOME/local/coolfluid_deps/$ARCH` (inside `bin`, `lib`, `include` subfolders), after having compiled all packages inside `$HOME/coolfluid_tmp`.
 
-If one prefers, instead, to choose his/her own installation paths, more available command line options are shown by: 
+If one prefers, instead, to choose his/her own installation paths, the corresponding command line options are shown by: 
 
 `./install-coolfluid-deps.pl --help`
 
 In particular, 
 
-`--install-dir=$opt_install_dir`  gives the installation path for packages not depending on MPI;
+`--install-dir=$opt_install_dir` specifies the installation path for packages not depending on MPI;
 
- `--install-mpi-dir=$opt_install_mpi_dir` gives the installation path for packages depending on MPI (e.g. openmpi, parmetis, petsc);
+ `--install-mpi-dir=$opt_install_mpi_dir` specifies the installation path for packages depending on MPI (e.g. openmpi, parmetis, petsc);
 
 `--tmp-dir=$opt_tmp_dir` gives the folder where the packages will be compiled before the installation;
 
-`--install=pack1,pack2` allows to install a comma-separated list of packages (e.g. openmpi,parmetis,petsc) in the specified order. 
+`--install=pack1,pack2` installs a comma-separated list of packages (e.g. openmpi,parmetis,petsc) in the specified order; 
+
+`--with-mpi-dir` specifies the path to an existing MPI installation; 
+
+`install-petsc-dir=$petsc_dir` specifies the installation path for PETSc;
+
+`install-petsc-dir=$parmetis_dir` specifies the installation path for ParMETIS.
 
 ***
 
