@@ -37,7 +37,7 @@ This will install all default dependencies (cmake, boost, openmpi, parmetis, pet
 
 ***
 
-If one prefers to choose some or all installation paths rather than sticking to the defaults, additional command line options must be used as shown by: 
+If one prefers to choose some or all installation paths rather than sticking to the defaults, additional command line options can be used as shown by: 
 
 `./install-coolfluid-deps.pl --help`
 
