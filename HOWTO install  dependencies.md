@@ -26,3 +26,39 @@ COOLFluiD can be compiled
 * on MAC OS X using GNU or Clang compilers.
 
 It used to compile on Windows too, but needs to be verified ...
+
+*** 
+
+The exact versions of the above mentioned dependency packages are already available in the repository itself and will be downloaded together with the code. COOLFluiD also provides a script to ease installation for users. To take profit of this, one can go into `tools/scripts/` and run:
+
+`./install-coolfluid-deps.pl`
+
+This will install all default dependencies (cmake, curl, openmpi, boost, parmetis, petsc) in the default location `$HOME/local/coolfluid_deps/$ARCH` (inside `bin`, `lib`, `include` subfolders), after having compiled all packages inside `$HOME/coolfluid_tmp`.
+
+If one prefers, instead, to choose his/her own installation paths, more available command line options are shown by: 
+
+`./install-coolfluid-deps.pl --help`
+
+In particular, 
+
+`--install-dir=$opt_install_dir`  gives the installation path for packages not depending on MPI
+
+ `--install-mpi-dir=$opt_install_mpi_dir` gives the installation path for packages depending on MPI (e.g. openmpi, parmetis, petsc)
+
+`--tmp-dir=$opt_tmp_dir` gives the folder where the packages will be compiled before the installation
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+ 
+
