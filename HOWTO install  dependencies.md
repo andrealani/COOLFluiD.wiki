@@ -27,7 +27,7 @@ It used to compile on Windows too, but needs to be verified ...
 
 **NOTE:** if you don't want to install all or some of the dependencies, a script is available for automatically install them. 
 
-The exact versions of the above mentioned dependency packages are already available in the repository itself and will be downloaded together with the code. COOLFluiD also provides a script to ease installation for users. To take profit of this, one can go into `tools/scripts/` and run:
+The exact versions of the above mentioned dependency packages are already available in the repository itself and will be downloaded together with the code. COOLFluiD also provides a script to ease installation for users. To take profit of this, one can go into the folder `tools/scripts` and run:
 
 `./install-coolfluid-deps.pl`
 
