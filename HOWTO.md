@@ -1,10 +1,10 @@
 In order to get COOLFluiD to run you should look at the following (in sequence): 
 
+[HOWTO download COOLFluiD](https://github.com/andrealani/COOLFluiD/wiki/HOWTO-download-COOLFluiD)
+
 [HOWTO install dependencies](https://github.com/andrealani/COOLFluiD/wiki/HOWTO-install--dependencies)
 
 [HOWTO load VKI dependencies](https://github.com/andrealani/COOLFluiD/wiki/HOWTO-load-VKI-dependencies)
-
-[HOWTO download COOLFluiD](https://github.com/andrealani/COOLFluiD/wiki/HOWTO-download-COOLFluiD)
 
 [HOWTO compile](https://github.com/andrealani/COOLFluiD/wiki/HOWTO-compile)
 
