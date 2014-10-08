@@ -2,7 +2,7 @@
 
 [Contacts](https://github.com/andrealani/COOLFluiD/wiki/Contacts)
 
-[Von Karman Institute](https://www.vki.ac.be)
+[HOWTO](https://www.vki.ac.be)
 
 [2014 presentation at NASA Ames](http://www.nas.nasa.gov/publications/ams/2014/07-17-14.html)
 
