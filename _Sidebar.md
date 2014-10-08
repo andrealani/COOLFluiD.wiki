@@ -1,8 +1,8 @@
-[Home](https://github.com/andrealani/COOLFluiD/wiki)
-
 [Contacts](https://github.com/andrealani/COOLFluiD/wiki/Contacts)
 
-[HOWTO](https://www.vki.ac.be)
+[Home](https://github.com/andrealani/COOLFluiD/wiki)
+
+[HOWTO](https://github.com/andrealani/COOLFluiD/wiki/HOWTO)
 
 [2014 presentation at NASA Ames](http://www.nas.nasa.gov/publications/ams/2014/07-17-14.html)
 
