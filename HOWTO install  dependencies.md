@@ -17,17 +17,14 @@ MPI ([openmpi](http://www.open-mpi.org/), [mpich](http://www.mpich.org/),
 
 ***
 
-**NOTE:** if you don't want to install all or some of the dependencies, a script is available for automatically install them. Details coming ...
-
-***
-
 COOLFluiD can be compiled 
 * on Linux using GNU or Intel compilers;
 * on MAC OS X using GNU or Clang compilers.
-
-It used to compile on Windows too, but needs to be verified ...
+It used to compile on Windows too, but needs to be verified (volunteers are welcome :)).
 
 *** 
+
+**NOTE:** if you don't want to install all or some of the dependencies, a script is available for automatically install them. 
 
 The exact versions of the above mentioned dependency packages are already available in the repository itself and will be downloaded together with the code. COOLFluiD also provides a script to ease installation for users. To take profit of this, one can go into `tools/scripts/` and run:
 
