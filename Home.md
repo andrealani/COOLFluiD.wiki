@@ -4,7 +4,7 @@ Welcome to the new COOLFluiD wiki!
 
 ***
 
-**COOLFluiD** (Computational Object-Oriented Libraries for Fluid Dynamics) is a component-based framework for scientific high-performance computing, CFD and multi-physics applications, originaly developed at the [VKI](www.vki.ac.be).
+**COOLFluiD** (Computational Object-Oriented Libraries for Fluid Dynamics) is a component- based framework for scientific high-performance computing, CFD and multi-physics applications, originaly developed at the [Von Karman Institute for Fluid Dynamics](www.vki.ac.be).
 
 [Watch 2014 presentation at AMS seminar @NASA Advanced Supercomputing Division](http://www.nas.nasa.gov/publications/ams/2014/07-17-14.html)
 
