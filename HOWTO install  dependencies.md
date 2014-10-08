@@ -20,6 +20,7 @@ MPI ([openmpi](http://www.open-mpi.org/), [mpich](http://www.mpich.org/),
 COOLFluiD can be compiled 
 * on Linux using GNU or Intel compilers;
 * on MAC OS X using GNU or Clang compilers.
+
 It used to compile on Windows too, but needs to be verified (volunteers are welcome :)).
 
 *** 
