@@ -87,7 +87,7 @@ If you don't have errors, you should be ready to compile now:
 
 ### Installation (optional)
 
-If you have specified a valid `install_dir` inside your `coolfluid.conf`, you can install with 
+If you have specified an `install_dir` inside your `coolfluid.conf`, you can install with: 
 
 `make install`
 
