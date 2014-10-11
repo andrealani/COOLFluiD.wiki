@@ -17,6 +17,10 @@ MPI ([openmpi](http://www.open-mpi.org/), [mpich](http://www.mpich.org/),
 
 ***
 
+**REQUIREMENTS:** In order not to have problems with boost, make sure to have the header bzlib.h in your system:  this usually come with the development version of the bzlib library.
+
+***
+
 COOLFluiD can be compiled 
 * on Linux using GNU or Intel compilers;
 * on MAC OS X using GNU or Clang compilers.
@@ -73,6 +77,4 @@ In particular,
 
 
 
-
  
-
