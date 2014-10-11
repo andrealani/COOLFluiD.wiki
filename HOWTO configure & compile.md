@@ -73,6 +73,10 @@ All `Makefiles` needed for the compilation can be automatically built by running
 
 **NOTE:** if you want to use a name for the configuration file different from `"coolfluid.conf"`, you certainly can do that, but you have to add `"--config-file=name_of_your_file"` to the previous `prepare.pl` command. This allows the user to compile using totally different sets of configuration settings, potentially using different dependencies (e.g. different MPI, different versions of the same package) within the same COOLFluiD folder.
 
+***
+
+### Compilation
+
 If you don't have errors, you should be ready to compile now:
 
 `cd basebuild_dir/BUILD_MODE` (see what you specified in `coolfluid.conf` for `"basebuild_dir"`)
@@ -80,6 +84,8 @@ If you don't have errors, you should be ready to compile now:
 `make -jN` (where `N` is the maximum number of cores you can use in your machine).
 
 ***
+
+### Installation (optional)
 
 If you have specified a valid `install_dir` inside your `coolfluid.conf`, you can install with 
 
