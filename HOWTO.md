@@ -6,7 +6,7 @@ In order to get COOLFluiD to run you should look at the following (in sequence):
 
 [HOWTO load VKI dependencies](https://github.com/andrealani/COOLFluiD/wiki/HOWTO-load-VKI-dependencies)
 
-[HOWTO compile](https://github.com/andrealani/COOLFluiD/wiki/HOWTO-compile)
+[HOWTO configure & compile](https://github.com/andrealani/COOLFluiD/wiki/HOWTO-configure-&-compile)
 
 [HOWTO define a testcase](https://github.com/andrealani/COOLFluiD/wiki/HOWTO-define-a-testcase)
 
