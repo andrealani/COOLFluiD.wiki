@@ -19,9 +19,9 @@ Go to your directory:
 
 Copy and rename one of the `coolfluid.conf*` files inside `tools/conf` (see [here](https://github.com/andrealani/COOLFluiD/blob/master/tools/conf/coolfluid.conf.vki)). For example:
 
-`cp tools/conf/coolfluid.conf.vki CONF_FILE`
+`cp tools/conf/coolfluid.conf.vki coolfluid.conf`
 
-Edit the `CONF_FILE` and set the appropriate values for the COOLFluiD folders (`coolfluid_dir`, `basebuild_dir`, `install_dir`) the main dependencies (`mpi_dir`, `curl_dir`, `boost_dir`, `petsc_dir`, `parmetis_dir`) and for the compilers (`cc`, `cxx`, `fc`) according to your installation paths. 
+Edit the `coolfluid.conf` and set the appropriate values for the COOLFluiD folders (`coolfluid_dir`, `basebuild_dir`, `install_dir`) the main dependencies (`mpi_dir`, `curl_dir`, `boost_dir`, `petsc_dir`, `parmetis_dir`) and for the compilers (`cc`, `cxx`, `fc`) according to your installation paths. 
 
 **NOTE:** **if you are a VKI user**, `coolfluid.conf.vki` already contains the right settings for you, except for the COOLFluiD folders which must be set appropriately.
 
@@ -31,7 +31,7 @@ COOLFluiD contains more than 100 libraries. If you want to compile them all, ple
 
 `allactive = 1`
 
-inside your `CONF_FILE`. Alternatively, you can explicitly specify the libraries that you want to compile, after having set:
+inside your `coolfluid.conf`. Alternatively, you can explicitly specify the libraries that you want to compile, after having set:
 
 `allactive = 0`.
 
@@ -67,28 +67,26 @@ where `LIBRARYNAME` is the actual name of the library to be activated (`off` is 
 
 All `Makefiles` needed for the compilation can be automatically built by running: 
 
-`./prepare.pl --config-file=CONF_FILE --build=optim`
+`./prepare.pl --build=optim`
 
-**NOTE:** if the chosen name of `CONF_FILE` is `"coolfluid.conf"` you can skip `"--config-file=CONF_FILE"`.
+**NOTE:** if you want to use a name for the configuration file different from `"coolfluid.conf"`, you certainly can do that, but you have to add `"--config-file=name_of_your_file"` to the previous `prepare.pl` command. This allows the user to compile using totally different sets of configuration settings, potentially using different dependencies (e.g. different MPI, different versions of the same package) within the same COOLFluiD folder.
 
 If you don't have errors, you should be ready to compile now:
 
-`cd basebuild_dir/BUILD_MODE` (see what you specified in `CONF_FILE` for `"basebuild_dir"`)
+`cd basebuild_dir/BUILD_MODE` (see what you specified in `coolfluid.conf` for `"basebuild_dir"`)
 
 `make -jN` (where `N` is the maximum number of cores you can use in your machine).
 
 ***
 
-If you have specified a valid `install_dir` inside your `CONF_FILE`, you can install with 
+If you have specified a valid `install_dir` inside your `coolfluid.conf`, you can install with 
 
 `make install`
 
-In this case, API of the plugins (i.e. header files) will also be installed only if a comma-separated list of COOLFluiD libraries has been declared inside the `CONF_FILE` following the keyword `install_api` (no spaces allowed). For example:
+In this case, API of the plugins (i.e. header files) will also be installed only if a comma-separated list of COOLFluiD libraries has been declared inside the `coolfluid.conf` following the keyword `install_api` (no spaces allowed). For example:
 
 `install_api = NavierStokes,FiniteVolume,FiniteVolumeNavierStokes,Tecplot`
 
 ***
-
-
 
 
