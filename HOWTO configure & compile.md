@@ -9,7 +9,7 @@ After having dowloaded the source code, for instance using svn as explained [her
 * `coolfluid_dir = YOUR_COOLFluiD/trunk`                (if you work in the trunk)
 * `coolfluid_dir = YOUR_COOLFluiD/branches/YOUR_BRANCH` (if you work in a branch).
 
-**NOTE:** we strongly recommend the first option.
+**NOTE:** for the moment, we strongly recommend to work in the trunk, but your are free to create your own branches if you are familiar with that.
 
 Go to your directory:
 
@@ -96,5 +96,4 @@ In this case, API of the plugins (i.e. header files) will also be installed only
 `install_api = NavierStokes,FiniteVolume,FiniteVolumeNavierStokes,Tecplot`
 
 ***
-
 
