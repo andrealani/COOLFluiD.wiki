@@ -17,7 +17,7 @@ MPI ([openmpi](http://www.open-mpi.org/), [mpich](http://www.mpich.org/),
 
 ***
 
-**REQUIREMENTS:** In order not to have problems with `boost` compilation, please make sure to have the header bzlib.h in your system:  this usually come with the development version of the bzlib library.
+**REQUIREMENTS:** In order not to have problems with `boost` compilation, please make sure to have the header `bzlib.h` in your system:  this usually come with `libbz2-dev` library.
 
 ***
 
