@@ -39,7 +39,13 @@ There are two kind of libraries, _kernel_ and _plugin_. Their actual names are d
 (https://github.com/andrealani/COOLFluiD/blob/master/plugins/NavierStokes/CMakeLists.txt).
 
 The example [coolfluid.conf.minimal]
-(https://github.com/andrealani/COOLFluiD/blob/master/tools/conf/coolfluid.conf.minimal) shows how to declare the minimum set of libraries to achieve a successful compilation (only the kernel, basically). More libraries can be specified by adding more lines of the type:
+(https://github.com/andrealani/COOLFluiD/blob/master/tools/conf/coolfluid.conf.minimal) shows how to declare the minimum set of libraries to achieve a successful compilation (only the kernel, basically):
+
+
+
+
+
+More libraries can be specified by adding more lines of the type:
 
 `lib_LIBRARYNAME = on`
 
