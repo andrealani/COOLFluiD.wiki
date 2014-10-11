@@ -9,7 +9,7 @@ After having dowloaded the source code, for instance using svn as explained [her
 * `coolfluid_dir = YOUR_COOLFluiD/trunk`                (if you work in the trunk)
 * `coolfluid_dir = YOUR_COOLFluiD/branches/YOUR_BRANCH` (if you work in a branch).
 
-**NOTE:** for the moment, we strongly recommend to work in the trunk, but your are free to create your own branches if you are familiar with that and you plan to work on a major development that might deeply affect the existing code.
+**NOTE:** for the moment, **we strongly recommend to work in the trunk**, but your are free to create your own branches if you are familiar with that and you plan to work on a major development that might deeply affect the existing code.
 
 Go to your directory:
 
