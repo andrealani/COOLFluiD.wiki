@@ -4,13 +4,13 @@ When the compilation is finished, the executable `coolfluid_solver` is created i
 
 In order to run, you also need to have the file:
 
-`basebuild_dir/BUILD_MODE/src/Solver/coolfluid_solver.xml`
+`basebuild_dir/BUILD_MODE/src/Solver/coolfluid-solver.xml`
 
-Before running a testcase from a generic `TESTDIR` folder, you can create soft links to both files `coolfluid_solver*`:
+Before running a testcase from a generic `TESTDIR` folder, you can create soft links to both files `coolfluid-solver*`:
 
 `cd TESTDIR `
 
-`ln -sf basebuild_dir/BUILD_MODE/src/Solver/coolfluid_solver* .`
+`ln -sf basebuild_dir/BUILD_MODE/src/Solver/coolfluid-solver* .`
 
 ***
 
@@ -25,13 +25,13 @@ and then run `cflink.sh` inside the folder where your testcase is.
 In order to run a testcase named `file.CFcase`, located in `TESTPATH` (full path or relative to 
 `coolfluid_dir`), you must do:
 
-`./coolfluid_solver --scase TESTPATH/file.CFcase`  (serial)
+`./coolfluid-solver --scase TESTPATH/file.CFcase`  (serial)
 
-`mpirun -np NP ./coolfluid_solver --scase TESTPATH/file.CFcase` (parallel).
+`mpirun -np NP ./coolfluid-solver --scase TESTPATH/file.CFcase` (parallel).
 
 Note: `TESTPATH `must be `"./"` if the case file is in the current directory, for example:
 
-`./coolfluid_solver --scase ./file.CFcase`
+`./coolfluid-solver --scase ./file.CFcase`
 
 ***
 
