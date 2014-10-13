@@ -1,4 +1,4 @@
-When the compilation is finished, the executable `coolfluid_solver` is created inside:
+When the compilation is finished, the executable `coolfluid-solver` is created inside:
 
 `basebuild_dir/BUILD_MODE/src/Solver`
 
