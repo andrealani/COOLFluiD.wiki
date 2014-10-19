@@ -61,7 +61,7 @@ In particular,
 
 ***
 
-**NOTE:** once all COOLFluiD dependencies have been installed, the user must set `PATH` and `LD_LIBRARY_PATH` variables to point to the right locations.
+**NOTE:** once all COOLFluiD dependencies have been installed, the user must set `PATH` and `LD_LIBRARY_PATH` (or `DYLD_LIBRARY_PATH` on MAC OS X) variables to point to the right locations.
 
 ***
 
