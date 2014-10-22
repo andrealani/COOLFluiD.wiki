@@ -11,6 +11,8 @@ Welcome to the new COOLFluiD wiki!
 
 ***
 
+### NEWS:
+
 COOLFluiD MHD magnetospheric model has been recently integrated into the first European [Virtual Space Weather Modeling Center (VSWMC)](http://vswmc-main.spaceapplications.com:8080/vswmc-server) together with many other models from all around Europe within a ESA GSTP program.  
 
 ***
