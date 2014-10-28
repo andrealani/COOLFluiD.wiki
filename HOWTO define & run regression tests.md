@@ -34,7 +34,7 @@ In order to apply regression testing on all cases declared inside the correspond
 
 `make test` 
 
-from inside the `basebuild_dir/BUILD_MODE` directory (see [here](https://github.com/andrealani/COOLFluiD/wiki/HOWTO-compile)). 
+from inside the `basebuild_dir/BUILD_MODE` directory (see [here](https://github.com/andrealani/COOLFluiD/wiki/HOWTO-configure-&-compile)). 
 
 ***
 
