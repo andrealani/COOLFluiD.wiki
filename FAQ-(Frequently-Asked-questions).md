@@ -1,1 +1,1 @@
-We will try to gather all the questions of the users.
+We will try to gather all the questions of COOLFluiD users.
