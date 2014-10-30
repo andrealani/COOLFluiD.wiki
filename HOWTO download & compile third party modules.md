@@ -26,7 +26,9 @@ and follow the instructions above.
 
 **NOTE:** Watch out that the COOLFluiD library corresponding to the `Mutation2.0.0` module is called `Mutation2OLD`, therefore, if `allactive = 0`, you must specify 
 
-`lib_Mutation2OLD = on` 
+`lib_Mutation2OLD = on` (F77 files)
+
+`lib_Mutation2OLDI = on` (C++ interface)
 
 explicitly in your `coolfluid.conf` in order to enable its compilation.
 
