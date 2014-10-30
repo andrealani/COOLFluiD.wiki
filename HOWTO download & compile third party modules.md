@@ -24,7 +24,7 @@ To download and compile **Mutation 2.0.0** (the most stable and complete version
 
 (the URL must fit all in one line with no space in between) and follow the instructions above. 
 
-**NOTE:** watch out that the COOLFluiD library corresponding to the `Mutation2.0.0` module is called `Mutation2OLD`, therefore, if `allactive = 0`, you must specify 
+**NOTE:** watch out that the plugin library corresponding to the `Mutation2.0.0` module is called `Mutation2OLD`, therefore, if `allactive = 0`, you must specify 
 
 `lib_Mutation2OLD = on` (F77 files)
 
