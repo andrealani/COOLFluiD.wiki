@@ -24,3 +24,5 @@ To download and compile **Mutation 2.0.0** (the most stable and complete version
 
 and follow the instructions above. 
 
+**NOTE:** watch out that the COOLFluiD library corresponding to the Mutation2.0.0 module is called Mutation2OLD.
+
