@@ -10,5 +10,5 @@ One example of such modules is represented by Mutation plugins (version 2.0.0 is
 
 `extra_mods_url  = https://minarossa.vki.ac.be/svn/coolfluid-plugins/Mutation,https://minarossa.vki.ac.be/svn/coolfluid-plugins/Mutation2.0.0`
 
-In order to access Mutation, you have to register on [https://minarossa.vki.ac.be/](https://minarossa.vki.ac.be/) and then request authorization to andrea.lani@gmail.com
+In order to access Mutation, you have to register on [https://minarossa.vki.ac.be](https://minarossa.vki.ac.be/) and then request authorization to andrea.lani@gmail.com
 
