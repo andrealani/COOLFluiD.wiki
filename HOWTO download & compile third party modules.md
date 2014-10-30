@@ -8,7 +8,7 @@ When running the configuration script, for example
 
 `./prepare.pl --build=optim`
 
-the above specified modules will be downloaded, copied into the `plugins` folder and compiled together with all the rest of the code.
+the above specified modules will be downloaded, copied into the `plugins` folder and compiled together with the rest of the code.
 
 ### Mutation library
 
