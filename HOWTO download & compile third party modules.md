@@ -4,11 +4,7 @@ COOLFluiD offers the possibility of downloading and compiling plugins which are 
 
 `extra_mods_url  = https://path_to_Module1, https://path_to_Module2`
 
-When running the configuration script, for example
-
-`./prepare.pl --build=optim`
-
-the above specified modules will be downloaded, copied into the `plugins` folder and compiled together with all the rest of the code.
+When running the configuration script (for example `./prepare.pl --build=optim`), the above specified modules will be downloaded, copied into the `plugins` folder and compiled together with all the rest of the code.
 
 ### Mutation library
 
