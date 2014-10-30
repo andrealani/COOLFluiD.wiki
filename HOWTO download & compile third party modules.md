@@ -12,7 +12,7 @@ the above specified modules will be downloaded, copied into the `plugins` folder
 
 ### Mutation library
 
-One example of such modules is represented by the `Mutation` F77 library (of which several versions are available but only version 2.0.0 is recommended). The latter computes thermodynamic, chemical, transport and energy transfer properties for arbitrary gas/plasma mixtures. 
+One example of such modules is represented by the `Mutation` library (of which several F77 versions are available but only **version 2.0.0** is recommended). The latter computes thermodynamic, chemical, transport and energy transfer properties for arbitrary gas/plasma mixtures. 
 
 In order to access Mutation, you have first to register on [https://minarossa.vki.ac.be](https://minarossa.vki.ac.be/) and then request authorization to andrea.lani@gmail.com.
 
