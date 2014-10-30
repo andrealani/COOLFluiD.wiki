@@ -8,6 +8,8 @@ In order to get COOLFluiD to run you should look at the following (in sequence):
 
 [HOWTO configure & compile](https://github.com/andrealani/COOLFluiD/wiki/HOWTO-configure-&-compile)
 
+[HOWTO download & compile third-party modules](https://github.com/andrealani/COOLFluiD/wiki/HOWTO-download-&-compile-third-party-modules)
+
 [HOWTO define a testcase](https://github.com/andrealani/COOLFluiD/wiki/HOWTO-define-a-testcase)
 
 [HOWTO run a testcase](https://github.com/andrealani/COOLFluiD/wiki/HOWTO-run-a-testcase)
