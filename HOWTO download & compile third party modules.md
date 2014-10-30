@@ -20,9 +20,9 @@ To download and compile **Mutation 2.0.0** (the most stable and complete version
 
 `extra_mods_list = Mutation2.0.0`
 
-`extra_mods_url=https://minarossa.vki.ac.be/svn/coolfluid-plugins/Mutation2.0.0`
+`extra_mods_url = https://minarossa.vki.ac.be/svn/coolfluid-plugins/Mutation2.0.0`
 
-and follow the instructions above. 
+(the URL must have no space in between) and follow the instructions above. 
 
 **NOTE:** Watch out that the COOLFluiD library corresponding to the `Mutation2.0.0` module is called `Mutation2OLD`, therefore, if `allactive = 0`, you must specify 
 
