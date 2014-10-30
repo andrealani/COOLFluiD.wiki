@@ -16,7 +16,7 @@ One example of such modules is represented by the `Mutation` library (of which s
 
 In order to access Mutation, you have first to register on [https://minarossa.vki.ac.be](https://minarossa.vki.ac.be/) and then request authorization to andrea.lani@gmail.com.
 
-To download and compile Mutation (and link it to the rest of COOLFluiD), you have to set 
+To download and compile Mutation (and link it to the rest of COOLFluiD), you must set: 
 
 `extra_mods_list = Mutation,Mutation2.0.0`
 
