@@ -22,6 +22,10 @@ or
 
 `module load cf2-2014.11/rocks5/solver-openmpi` (on rocks5 cluster)
 
+or
+
+`module load vki/coolfluid/openmpi/1.6.5-solver` (on cvlogin)
+
 and then run `cflink.sh` inside the folder where your testcase is.
 
 ***
