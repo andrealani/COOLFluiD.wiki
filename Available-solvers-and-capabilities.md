@@ -1,7 +1,7 @@
 **Multiple 1D/2D/3D parallel solvers for unstructured grids:**
 * Time Steppers: RK-n, 1- & 3-point Backward Euler, CN, Limited
 * Multiple Space Discretizations: FV, FE, RD, DG, Spectral FV/FD
-* Multiple Linear System Solvers: [PETSc](http://www.mcs.anl.gov/petsc), Trilinos, Pardiso, SAMG
+* Multiple Linear System Solvers: [PETSc](http://www.mcs.anl.gov/petsc), [Trilinos](http://trilinos.org), Pardiso, SAMG
  
 ***
 
