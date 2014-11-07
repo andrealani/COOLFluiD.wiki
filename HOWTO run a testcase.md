@@ -18,6 +18,8 @@ Before running a testcase from a generic `TESTDIR` folder, you can create soft l
 
 `module load cf2-2013.9/solver-openmpi` (on artesla2, arlin*, aglin* machines)
 
+or
+
 `module load cf2-2014.11/rocks5/solver-openmpi` (on rocks5 cluster)
 
 and then run `cflink.sh` inside the folder where your testcase is.
