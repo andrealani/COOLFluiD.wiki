@@ -16,15 +16,15 @@ Before running a testcase from a generic `TESTDIR` folder, you can create soft l
 
 **NOTE:** **if you are a VKI end-user and not a developer** you can use a preinstalled version of `coolfluid-solver`. For doing this, you first need to type:
 
-`module load cf2-2013.9/solver-openmpi` (on artesla2, arlin*, aglin* machines)
+`module load cf2-2013.9/solver-openmpi` (on **artesla2**, **arlin***, **aglin*** machines)
 
 or
 
-`module load cf2-2014.11/rocks5/solver-openmpi` (on rocks5 cluster)
+`module load cf2-2014.11/rocks5/solver-openmpi` (on **rocks5** cluster)
 
 or
 
-`module load vki/coolfluid/openmpi/1.6.5-solver` (on cvlogin)
+`module load vki/coolfluid/openmpi/1.6.5-solver` (on **cvlogin** cluster)
 
 and then run `cflink.sh` inside the folder where your testcase is.
 
