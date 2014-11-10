@@ -30,5 +30,7 @@ To download and compile **Mutation 2.0.0** (the most stable and complete version
 
 `lib_Mutation2OLDI = on` (C++ interface)
 
-explicitly in your `coolfluid.conf` in order to enable its compilation.
+explicitly in your `coolfluid.conf` in order to enable its compilation. Moreover, compilation with FORTRAN must be enabled with:
+
+`nofortran = 0`  (this is the default).
 
