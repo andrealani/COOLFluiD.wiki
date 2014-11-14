@@ -1,4 +1,4 @@
-COOLFluiD has its own file format, named "**CFmesh**", for **parallel I/O** of mesh and solution. Only one CFesh file is needed to start a simulation and only one CFmesh file will be created as output. This means that all info appearing in the file (e.g. counts, IDs) are global. In order to start a simulation from a different format (e.g. CGNS, TECPLOT), suitable converters to the CFmesh format must be implemented (if not available yet).
+COOLFluiD has its own file format, named "**CFmesh**", for **parallel I/O** of mesh and solution. Only one CFmesh file is needed to start a simulation and only one CFmesh file will be created as output. This means that all info appearing in the file (e.g. counts, IDs) are global. In order to start a simulation from a different format (e.g. CGNS, TECPLOT), suitable converters to the CFmesh format must be implemented (if not available yet).
 
 ***
 
