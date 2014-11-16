@@ -1,4 +1,4 @@
-The following indications must be followed only in case you want to run large simulations involving integers potentially **bigger than 2,147,483,647** on 64 bit architectures.
+The following indications must be followed only in case you want to run large simulations involving integers potentially **bigger than 2,147,483,647** on 64 bit architectures. 
 
 ***
 
