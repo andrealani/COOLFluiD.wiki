@@ -10,4 +10,12 @@ The second step consists in adding the following option inside your `coolfluid.c
 
 `with_longint = 1`
 
+and in setting
+
+`petsc_dir = $PETSC_DIR_LONG`
+
+where the actual full path to the PETSc installation directory must be provided instead of `$PETSC_DIR_LONG`.
+
+***
+
 For the rest, you can check [here](https://github.com/andrealani/COOLFluiD/wiki/HOWTO-configure-&-compile) for standard configuration and compilation instructions. 
