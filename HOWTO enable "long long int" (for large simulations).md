@@ -6,8 +6,8 @@ after having chosen actual paths for `$MPI_DIR`, `$TMP_DIR`, `$PETSC_DIR_LONG`.
 
 ***
 
-The second step consists in adding the following option inside your `coolfluid.conf` file:
+The second step consists in adding the following option inside your `coolfluid.conf`:
 
 `with_longint = 1`
 
-Check [here](https://github.com/andrealani/COOLFluiD/wiki/HOWTO-configure-&-compile) for standard configuration and compilation instructions. 
+For the rest, you can check [here](https://github.com/andrealani/COOLFluiD/wiki/HOWTO-configure-&-compile) for standard configuration and compilation instructions. 
