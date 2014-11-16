@@ -1,3 +1,7 @@
+The following indications must be followed in case you want to run large simulations involving integers potentially **bigger than 2,147,483,647** on 64 bit architectures.
+
+***
+
 The first step is to make sure to compile PETSc with the option `--with-64-bit-indices` enabled. In case you want to install it with `tools/scripts/install-coolfluid-deps.pl`, then you must run:
 
 `./install-coolfluid-deps.pl --install=petsc --install-mpi-dir=$MPI_DIR --tmp-dir=$TMP_DIR --install-petsc-dir=$PETSC_DIR_LONG --int64=1`
