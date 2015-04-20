@@ -50,7 +50,9 @@ Then, some global counts follow.
 
 `!NB_NODES_PER_TYPE 3` (list of numbers of nodes per element type)
 
-`!NB_STATES_PER_TYPE 1` (list of numbers of state vectors per element type)
+`!NB_STATES_PER_TYPE 3` (list of numbers of state vectors per element type)
+
+**Note:** In a mesh for cell-centered FVM `!NB_STATES_PER_TYPE 1`.
 
 ***
 
