@@ -40,7 +40,9 @@ Then, some global counts follow.
 
 `!GEOM_POLYORDER 1` (order of the polynomials for the geometric representation)
 
-`!SOL_POLYORDER 1` (order of the polynomials for the solution representation: =0 for cell-centered FVM)
+`!SOL_POLYORDER 1` (order of the polynomials for the solution representation)
+
+**Note 3:** In a mesh for cell-centered FVM `!SOL_POLYORDER 0`.
 
 `!ELEM_TYPES Triag` (list of the element type names: "Line", "Triag", "Quad", "Tetra", "Pyram", "Prism", "Hexa").  
 
