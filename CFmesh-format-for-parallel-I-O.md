@@ -99,7 +99,7 @@ Then, data for Topological Region Sets (TRS) and Topological Regions (TR) are pr
 
 **Note:** in the case of a FVM mesh (as in the example), the single state ID which is provided for boundary faces is the neighboring cell ID.
 
-**Note:** in the case of a FEM mesh, 2 node IDs and 2 state IDs must be provided for each face. For example
+**Note:** in the case of a FEM mesh, 2 node IDs and 2 state IDs must be provided for each face. The previous example becomes:
 
 `2 2 0 159 0 159`
 
