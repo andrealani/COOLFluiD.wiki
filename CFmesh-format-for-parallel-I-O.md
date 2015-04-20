@@ -32,9 +32,9 @@ Then, some global counts follow.
 
 `!NB_ELEM 3178` (number of elements, i.e. cells)
 
-**Note 1:** in a mesh with isoparametric elements (e.g. P1-P1 FEM), `!NB_NODES` = `!NB_STATES`, otherwise (e.g. in FVM), `!NB_NODES` differs from `!NB_STATES`.
+**Note:** in a mesh with isoparametric elements (e.g. P1-P1 FEM), `!NB_NODES` = `!NB_STATES`, otherwise (e.g. in FVM), `!NB_NODES` differs from `!NB_STATES`.
 
-**Note 2:** In a mesh for cell-centered FVM `!NB_STATES` = `!NB_ELEM 3178`.
+**Note:** In a mesh for cell-centered FVM `!NB_STATES` = `!NB_ELEM 3178`.
 
 `!NB_ELEM_TYPES 1` (number of element types:  it is >1 for hybrid 2D and 3D meshes)
 
@@ -42,7 +42,7 @@ Then, some global counts follow.
 
 `!SOL_POLYORDER 1` (order of the polynomials for the solution representation)
 
-**Note 3:** In a mesh for cell-centered FVM `!SOL_POLYORDER 0`.
+**Note:** In a mesh for cell-centered FVM `!SOL_POLYORDER 0`.
 
 `!ELEM_TYPES Triag` (list of the element type names: "Line", "Triag", "Quad", "Tetra", "Pyram", "Prism", "Hexa").  
 
