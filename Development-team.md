@@ -10,6 +10,10 @@ Tamas Banyai
 
 Pedro Duarte Santos
 
+Christos Gkoudesnes
+
+Yana Maneva
+
 Khalil Bensassi
 
 [Jesus Garicano Mena](https://www.linkedin.com/pub/jes%C3%BAs-garicano-mena/23/109/843)
