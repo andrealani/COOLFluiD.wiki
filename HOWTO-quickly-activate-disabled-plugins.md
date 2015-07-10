@@ -8,5 +8,5 @@ Then edit the file `CMakeCache.txt` inside your BUILD folder (e.g. `YOUR_COOLFlu
 
 `CF_COMPILES_Example:UNINITIALIZED=ON`
 
-After that, if you just try to `make`, the selected libraries will also be compiled. 
+After that, when you compile with `make`, the selected libraries will also be compiled. 
 
