@@ -26,6 +26,6 @@ To activate the usage of Mutation++ in COOLFluiD (only LTE models are supported 
 
 `lib_MutationppI = on`
 
-You will then have to reconfigure and compile (check [here](https://github.com/andrealani/COOLFluiD/wiki/HOWTO-configure-&-compile) for instructions) the whole thing, after having removed completely your BUILD (e.g. optim) directory.
+You will then have to reconfigure and compile (check [here](https://github.com/andrealani/COOLFluiD/wiki/HOWTO-configure-&-compile) for detailed instructions) the whole thing, after having removed completely your BUILD (e.g. optim) directory.
 
 An example of testcase using Mutation++ is available [here](https://github.com/andrealani/COOLFluiD/blob/master/plugins/ICP/testcases/Plasmatron/Chamber/restart_chamber_2ndOrder_Mutation%2B%2B.CFcase).
