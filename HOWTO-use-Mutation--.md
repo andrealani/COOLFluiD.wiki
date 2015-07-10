@@ -1,0 +1,33 @@
+Once you have downloaded the version of Mutation++ from somewhere (...), unpack it inside a folder of your choice `(YOUR_DIR)` and install it by doing:
+
+`cd mutation++ ; mkdir build ; cd build ; cmake .. ; make -j8 ; make install`
+
+This by default will install it inside 
+
+`YOUR_DIR/mutation++/install`
+ 
+Then update your .profile or .bashrc by adding:
+
+`export MPP_DATA_DIRECTORY=YOUR_DIR/mutation++/data`
+
+`export PATH=YOUR_DIR/mutation++/install/bin:$PATH`
+
+`export LD_LIBRARY_PATH=YOUR_DIR/mutation++/install/lib:$LD_LIBRARY_PATH`
+
+To activate the usage of Mutation++ in COOLFluiD (only LTE models are supported at the moment), you need to add the following to your `coolfluid.conf`:
+
+`with_mutationpp = 1`
+
+`mutationpp_dir = YOUR_DIR/mutation++`
+
+`mutationpp_includedir = YOUR_DIR/mutation++/install/include/mutation++`
+
+`mutationpp_librarydir = YOUR_DIR/mutation++/install/lib`
+
+`lib_MutationppI = on`
+
+You will then have to reconfigure the whole thing, after having removed completely your BUILD (e.g. optim) directory. 
+
+An example of testcase using Mutation++ is available here:
+
+[example of testcase using Mutation++](https://github.com/andrealani/COOLFluiD/blob/master/plugins/ICP/testcases/Plasmatron/Chamber/restart_chamber_2ndOrder_Mutation%2B%2B.CFcase)
