@@ -1,9 +1,12 @@
-Edit the coolfluid.conf and add all new libraries you want to compile, for example: 
+Edit the `coolfluid.conf` and add all new libraries you want to compile, for example: 
 
-`lib_Example1 = on`
+`lib_Example = on`
 
-`lib_Example2 = on`
+Then edit the file `CMakeCache.txt` inside your BUILD folder (e.g. `YOUR_COOLFluiD/.../optim`) and set manually ON the following variables:
 
-Then edit the file YOUR_BUILD/CMakeCache.txt
+`CF_BUILD_Example:BOOL=ON`
 
+`CF_COMPILES_Example:UNINITIALIZED=ON`
+
+After that, if you just try to `make`, the selected libraries will also be compiled. 
 
