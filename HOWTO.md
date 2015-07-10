@@ -10,7 +10,7 @@ In order to get COOLFluiD to run you should look at the following (in sequence):
 
 [HOWTO download & compile third-party modules](https://github.com/andrealani/COOLFluiD/wiki/HOWTO-download-&-compile-third-party-modules)
 
-[HOWTO use Mutation++](https://github.com/andrealani/COOLFluiD/wiki/HOWTO-use-Mutation--)
+[HOWTO use Mutation++](https://github.com/andrealani/COOLFluiD/wiki/HOWTO-use-Mutationpp)
 
 [HOWTO enable "long long int" for large simulations](https://github.com/andrealani/COOLFluiD/wiki/HOWTO-enable-%22long-long-int%22-%28for-large-simulations%29)
 
