@@ -2,10 +2,8 @@ Once you have downloaded the version of Mutation++ from the [official website] (
 
 `cd mutation++ ; mkdir build ; cd build ; cmake .. ; make -j8 ; make install`
 
-This by default will install it inside 
+This by default will install it inside the folder `YOUR_DIR/mutation++/install`. 
 
-`YOUR_DIR/mutation++/install`
- 
 Then set the following environmental variables (and/or place them directly in your .profile or .bashrc ready for the next use) by adding:
 
 `export MPP_DATA_DIRECTORY=YOUR_DIR/mutation++/data`
