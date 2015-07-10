@@ -14,6 +14,8 @@ In order to get COOLFluiD to run you should look at the following (in sequence):
 
 [HOWTO enable "long long int" for large simulations](https://github.com/andrealani/COOLFluiD/wiki/HOWTO-enable-%22long-long-int%22-%28for-large-simulations%29)
 
+[HOWTO quickly activate disabled plugins](https://github.com/andrealani/COOLFluiD/wiki/HOWTO-quickly-activate-disabled-plugins)
+
 [HOWTO define a testcase](https://github.com/andrealani/COOLFluiD/wiki/HOWTO-define-a-testcase)
 
 [HOWTO run a testcase](https://github.com/andrealani/COOLFluiD/wiki/HOWTO-run-a-testcase)
