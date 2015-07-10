@@ -2,7 +2,7 @@ Edit the `coolfluid.conf` and activate all plugins you want to compile, for exam
 
 `lib_Example = on`
 
-Then edit the file `CMakeCache.txt` inside your BUILD folder (e.g. `YOUR_COOLFluiD/.../optim`) and activate the following variables (previously set to OFF):
+Then edit the file `CMakeCache.txt` inside your BUILD folder (e.g. `YOUR_COOLFluiD/.../optim`) and activate the following corresponding variables (previously set to OFF):
 
 `CF_BUILD_Example:BOOL=ON`
 
