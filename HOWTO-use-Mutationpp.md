@@ -6,7 +6,7 @@ This by default will install it inside
 
 `YOUR_DIR/mutation++/install`
  
-Then update your .profile or .bashrc by adding:
+Then set the following environmental variables (and/or place them directly in your .profile or .bashrc ready for the next use) by adding:
 
 `export MPP_DATA_DIRECTORY=YOUR_DIR/mutation++/data`
 
