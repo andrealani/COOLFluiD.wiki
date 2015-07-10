@@ -1,4 +1,4 @@
-Edit the `coolfluid.conf` and add all new libraries you want to compile, for example: 
+Edit the `coolfluid.conf` and activate all plugins you want to compile, for example: 
 
 `lib_Example = on`
 
