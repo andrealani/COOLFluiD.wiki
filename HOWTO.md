@@ -4,17 +4,17 @@ In order to get COOLFluiD to run you should look at the following (in sequence):
 
 [HOWTO install dependencies](https://github.com/andrealani/COOLFluiD/wiki/HOWTO-install--dependencies)
 
-[HOWTO load VKI dependencies](https://github.com/andrealani/COOLFluiD/wiki/HOWTO-load-VKI-dependencies)(optional)
+[HOWTO load VKI dependencies](https://github.com/andrealani/COOLFluiD/wiki/HOWTO-load-VKI-dependencies)    (optional)
 
 [HOWTO configure & compile](https://github.com/andrealani/COOLFluiD/wiki/HOWTO-configure-&-compile)
 
-[HOWTO download & compile third-party modules](https://github.com/andrealani/COOLFluiD/wiki/HOWTO-download-&-compile-third-party-modules) (optional)
+[HOWTO download & compile third-party modules](https://github.com/andrealani/COOLFluiD/wiki/HOWTO-download-&-compile-third-party-modules)  (optional)
 
-[HOWTO use Mutation++](https://github.com/andrealani/COOLFluiD/wiki/HOWTO-use-Mutationpp)(optional)
+[HOWTO use Mutation++](https://github.com/andrealani/COOLFluiD/wiki/HOWTO-use-Mutationpp)  (optional)
 
-[HOWTO enable "long long int" for large simulations](https://github.com/andrealani/COOLFluiD/wiki/HOWTO-enable-%22long-long-int%22-%28for-large-simulations%29)(optional)
+[HOWTO enable "long long int" for large simulations](https://github.com/andrealani/COOLFluiD/wiki/HOWTO-enable-%22long-long-int%22-%28for-large-simulations%29)  (optional)
 
-[HOWTO quickly activate disabled plugins](https://github.com/andrealani/COOLFluiD/wiki/HOWTO-quickly-activate-disabled-plugins)(optional)
+[HOWTO quickly activate disabled plugins](https://github.com/andrealani/COOLFluiD/wiki/HOWTO-quickly-activate-disabled-plugins)  (optional)
 
 [HOWTO define a testcase](https://github.com/andrealani/COOLFluiD/wiki/HOWTO-define-a-testcase)
 
