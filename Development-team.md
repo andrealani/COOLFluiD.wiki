@@ -20,6 +20,8 @@ Khalil Bensassi
 
 [Martin Vymazal](https://www.vki.ac.be/index.php/departments/ar-department-other-menu-100/people-other-menu-99/266-phd-candidates/407-martin-vymazal)
 
+Zuheyr Alsalihi
+
 **Hall of fame (former core developers):** 
 
 Tiago Quintino (co-initiator)
