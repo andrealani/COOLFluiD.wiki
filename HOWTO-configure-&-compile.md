@@ -25,7 +25,7 @@ Copy and rename one of the `coolfluid.conf*` files inside `tools/conf` (see [her
 
 Edit the `coolfluid.conf` and set the appropriate values for the COOLFluiD folders (`coolfluid_dir`, `basebuild_dir`, `install_dir`) the main dependencies (`mpi_dir`, `curl_dir`, `boost_dir`, `petsc_dir`, `parmetis_dir`) and for the compilers (`cc`, `cxx`, `fc`) according to your installation paths. 
 
-**NOTE:** **if you are have intalled the dependencies as expained [here] (https://github.com/andrealani/COOLFluiD/wiki/HOWTO-install--dependencies), using the ./install-coolfluid-deps.pl sript with default options**. The paths to the dependencies libraries will be as follows:
+**NOTE:** **if you are have installed the dependencies as expained [here] (https://github.com/andrealani/COOLFluiD/wiki/HOWTO-install--dependencies), using the ./install-coolfluid-deps.pl script with default options**. The paths to the dependencies libraries in your `coolfluid.conf` will be as follows (First check that you have access to these directories):
 
 `mpi_dir   = $HOME/local/coolfluid_deps/x86_64`
 
