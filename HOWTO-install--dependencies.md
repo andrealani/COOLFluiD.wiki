@@ -1,6 +1,6 @@
 ### COOLFluiD depends on the following packages:
 
-[boost (versions: 1.42, 1.54)](http://www.boost.org/)
+[boost (versions: 1.42, 1.54, 1.59)](http://www.boost.org/)
 
 [cmake (versions >= 2.83)](http://www.cmake.org/)
 
