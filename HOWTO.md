@@ -6,9 +6,9 @@ In order to get COOLFluiD to run you should look at the following (in sequence):
 
 [HOWTO load VKI dependencies](https://github.com/andrealani/COOLFluiD/wiki/HOWTO-load-VKI-dependencies)    (optional)
 
-[HOWTO configure & compile in VSC cluster (for KU Leuven users)](https://github.com/andrealani/COOLFluiD/wiki/HOWTO-configure-&-compile-in-VSC-%28for-KU-Leuven-users%29)    (optional)
-
 [HOWTO configure & compile](https://github.com/andrealani/COOLFluiD/wiki/HOWTO-configure-&-compile)
+
+[HOWTO configure & compile in VSC cluster (for KU Leuven users)](https://github.com/andrealani/COOLFluiD/wiki/HOWTO-configure-&-compile-in-VSC-%28for-KU-Leuven-users%29)    (optional)
 
 [HOWTO download & compile third-party modules](https://github.com/andrealani/COOLFluiD/wiki/HOWTO-download-&-compile-third-party-modules)  (optional)
 
