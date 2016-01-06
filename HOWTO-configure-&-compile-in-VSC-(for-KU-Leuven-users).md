@@ -59,12 +59,11 @@ For using OpenMPI, continue with the following steps:
 
 ` 15) ParMETIS/4.0.3-foss-2014a`
 
-* **4.4-** Modify the in the `coolfluid.conf`, as explained [here]() with the following paths : 
+* **4.4-** Modify the in the `coolfluid.conf`, as explained [here](https://github.com/andrealani/COOLFluiD/wiki/HOWTO-configure-&-compile), with the following paths : 
 
 ` coolfluid_dir = YOUR_COOLFluiD/trunk` 
 
 ` basebuild_dir = YOUR_COOLFluiD/trunk/OPENMPI` 
-
 
 `# compilers`
 
