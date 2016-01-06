@@ -88,3 +88,11 @@ For using OpenMPI, continue with the following steps:
 `petsc_dir     = /apps/leuven/thinking/2014a/software/PETSc/3.4.2-foss-2014a`
 
 `parmetis_dir = /apps/leuven/thinking/2014a/software/ParMETIS/4.0.3-foss-2014a`
+
+* **4.5-** Prepare the files for compilation, typing in your terminal:
+
+`./prepare.pl --build=optim`
+
+* **4.6-** Type on your terminal `cd YOUR_COOLFluiD/trunk/OPENMPI`
+* **4.7-** Compile typing on your terminal: `make -j32`
+
