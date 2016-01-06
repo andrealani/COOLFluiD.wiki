@@ -59,7 +59,7 @@ For using OpenMPI, continue with the following steps:
 
 ` 15) ParMETIS/4.0.3-foss-2014a`
 
-* **4.4-** Modify the in the `coolfluid.conf`, as explained [here](https://github.com/andrealani/COOLFluiD/wiki/HOWTO-configure-&-compile), with the following paths : 
+* **5.-** Modify the in the `coolfluid.conf`, as explained [here](https://github.com/andrealani/COOLFluiD/wiki/HOWTO-configure-&-compile), with the following paths : 
 
 ` coolfluid_dir = YOUR_COOLFluiD/trunk` 
 
@@ -89,10 +89,8 @@ For using OpenMPI, continue with the following steps:
 
 `parmetis_dir = /apps/leuven/thinking/2014a/software/ParMETIS/4.0.3-foss-2014a`
 
-* **4.5-** Prepare the files for compilation, typing in your terminal:
+* **6.-** Prepare the files for compilation, typing in your terminal: `./prepare.pl --build=optim`
 
-`./prepare.pl --build=optim`
-
-* **4.6-** Type on your terminal `cd YOUR_COOLFluiD/trunk/OPENMPI`
-* **4.7-** Compile typing on your terminal: `make -j32`
+* **7.-** Type on your terminal `cd YOUR_COOLFluiD/trunk/OPENMPI`
+* **8.-** Compile typing on your terminal: `make -j32`
 
