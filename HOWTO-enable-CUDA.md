@@ -28,3 +28,13 @@ The following three lines must appear in `$YOUR_COOLFluiD/coolfluid.conf`, where
 When configuring COOLFluiD, `./prepare.pl --build=cuda` must be used (this automatically sets some tricky compilation flags). 
 
 ***
+
+**NOTE:** For now, only the Finite Volume MHD solver has been fully ported to GPU with CUDA. The following regression testcases use this functionality: 
+
+[MHD nozzle (explicit)](https://github.com/andrealani/COOLFluiD/blob/master/plugins/MHD/testcases/Nozzle/nozzleFVMMHDProjCUDA.CFcase)
+
+[MHD nozzle (implicit)](https://github.com/andrealani/COOLFluiD/blob/master/plugins/MHD/testcases/Nozzle/nozzleFVMMHDProjImplCUDA.CFcase)
+
+
+
+
