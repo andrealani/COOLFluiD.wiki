@@ -1,5 +1,5 @@
 ### Installation of CUDA-enabled PETSc: 
-Edit the file `$COOLFluiD_DIR/tools/scripts/install-coolfluid-deps.pl`, uncomment the line
+Edit the file `$YOUR_COOLFluiD/tools/scripts/install-coolfluid-deps.pl`, uncomment the line
 
 `"petsc"      => [ "3.6.3-dev",'on',  'off', $priority++,  \&install_petsc ],`
 
@@ -8,9 +8,7 @@ and comment the default one:
 `"petsc"      => [ "3.6.3",'on',  'off', $priority++,  \&install_petsc ],`
 
 If you want to try your luck with the latest development version of PETSc, you can download it from 
-[PETSc development](http://www.mcs.anl.gov/petsc/developers/index.html#nightly-tarball),
-
-rename it to `petsc-3.6.3-dev.tar.gz` and copy it inside your `$COOLFluiD_DIR/packages` folder. Otherwise (safe solution), you can just use the version which is already inside that folder.
+[PETSc development](http://www.mcs.anl.gov/petsc/developers/index.html#nightly-tarball), rename it to `petsc-3.6.3-dev.tar.gz` and copy it inside your `$YOUR_COOLFluiD/packages` folder. Otherwise (safe solution), you can just use the version which is already inside that folder.
 
 In order to install an optimized version of the PETSc libraries with CUDA bindings, from inside `tools/scripts`, run:
 
