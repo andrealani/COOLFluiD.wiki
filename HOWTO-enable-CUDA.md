@@ -8,7 +8,7 @@ and comment the default one:
 `"petsc"      => [ "3.6.3",'on',  'off', $priority++,  \&install_petsc ],`
 
 If you want to try your luck with the latest development version of PETSc, you can download it from 
-[PETSc-dev](http://www.mcs.anl.gov/petsc/developers/index.html#nightly-tarball), rename it to `petsc-3.6.3-dev.tar.gz` and copy it inside `$YOUR_COOLFluiD/packages`. Otherwise (safe solution), you can just use the version which is already inside that folder.
+[PETSc](http://www.mcs.anl.gov/petsc/developers/index.html#nightly-tarball), rename it to `petsc-3.6.3-dev.tar.gz` and copy it inside `$YOUR_COOLFluiD/packages`. Otherwise (recommended solution!) you can just use the version which is already inside that folder.
 
 In order to install an optimized version of the PETSc libraries with CUDA bindings, from inside `tools/scripts`, run:
 
