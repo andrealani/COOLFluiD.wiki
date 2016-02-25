@@ -43,7 +43,7 @@ However, any CFcase using `PETSC` and `FiniteVolume` can be easily converted to 
 
 `Simulator.SubSystem.BwdEulerLSS.Data.UseGPU = true`
 
-`Simulator.SubSystem.CellCenterFVM.JacobianSparsity = FVMCellCenteredNoBlock  # this is mandatory`
+`Simulator.SubSystem.CellCenterFVM.JacobianSparsity = FVMCellCenteredNoBlock`
 
 
 
