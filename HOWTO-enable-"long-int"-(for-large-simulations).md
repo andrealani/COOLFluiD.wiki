@@ -12,7 +12,11 @@ after having chosen actual paths for `$MPI_DIR`, `$TMP_DIR`, `$PETSC_DIR_LONG`.
 
 The second step consists in setting the following options inside your `coolfluid.conf`:
 
-`with_longint = 1`
+`with_longint = 1`   (for PETSc version >= 3.6.3)
+
+or 
+
+`with_llongint = 1`  (for PETSc version < 3.6.3)
 
 `petsc_dir = $PETSC_DIR_LONG`
 
