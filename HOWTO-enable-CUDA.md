@@ -29,7 +29,7 @@ When configuring COOLFluiD, `./prepare.pl --build=cuda` must be used (this autom
 
 ***
 
-**NOTE:** For now, only the Finite Volume MHD solver has been fully ported to GPU with CUDA. The following regression testcases show suitable settings examples for a GPU-enabled CFcase: 
+**NOTE:** For now, only the Finite Volume MHD solver has been fully ported to GPU with CUDA. The following regression testcases show examples of how to configure such GPU-enabled solvers: 
 
 [MHD 2D nozzle (explicit)](https://github.com/andrealani/COOLFluiD/blob/master/plugins/MHD/testcases/Nozzle/nozzleFVMMHDProjCUDA.CFcase)
 
