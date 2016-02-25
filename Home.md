@@ -13,7 +13,7 @@ Welcome to the new COOLFluiD wiki!
 
 ### NEWS:
 
-**[25-02-2016]** COOLFluiD works now also with PETSC 3.6.3, including CUDA bindings. 
+**[25-02-2016]** COOLFluiD works now also with PETSc 3.6.3, including CUDA bindings. 
 
 **[01-11-2015]** COOLFluiD Solar is on [Slack] (https://solarcoolfluid.slack.com/messages/general/details).
 
