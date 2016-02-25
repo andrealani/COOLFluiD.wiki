@@ -35,6 +35,16 @@ When configuring COOLFluiD, `./prepare.pl --build=cuda` must be used (this autom
 
 [MHD 2D nozzle (implicit)](https://github.com/andrealani/COOLFluiD/blob/master/plugins/MHD/testcases/Nozzle/nozzleFVMMHDProjImplCUDA.CFcase)
 
+However, any CFcase using `PETSC` and `FiniteVolume` can be easily converted to solve the linear system on GPUs instead of on CPUs, by setting the flag `UseGPU = true` as in the following example:   
+
+`Simulator.SubSystem.LinearSystemSolver = PETSC`
+
+`Simulator.SubSystem.LSSNames = BwdEulerLSS   # alias of PETSC needed for configuration`
+
+`Simulator.SubSystem.BwdEulerLSS.Data.UseGPU = true`
+
+`Simulator.SubSystem.CellCenterFVM.JacobianSparsity = FVMCellCenteredNoBlock  # this is mandatory for GPUs`
+
 
 
 
