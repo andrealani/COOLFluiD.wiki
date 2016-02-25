@@ -14,7 +14,7 @@ In order to get COOLFluiD to run you should look at the following (in sequence):
 
 [HOWTO use Mutation++](https://github.com/andrealani/COOLFluiD/wiki/HOWTO-use-Mutationpp)  (optional)
 
-[HOWTO enable "long long int" for large simulations](https://github.com/andrealani/COOLFluiD/wiki/HOWTO-enable-%22long-long-int%22-%28for-large-simulations%29)  (optional)
+[HOWTO enable "long long int" for large simulations](https://github.com/andrealani/COOLFluiD/wiki/HOWTO-enable-%22long-int%22-%28for-large-simulations%29)  (optional)
 
 [HOWTO quickly activate disabled plugins](https://github.com/andrealani/COOLFluiD/wiki/HOWTO-quickly-activate-disabled-plugins)  (optional)
 
