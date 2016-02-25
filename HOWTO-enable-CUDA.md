@@ -1,4 +1,4 @@
-### Installation of CUDA-enabled PETSc: 
+### Installation of CUDA-enabled PETSc
 
 Edit the file `$YOUR_COOLFluiD/tools/scripts/install-coolfluid-deps.pl`, uncomment the line
 
