@@ -20,7 +20,9 @@ If you want to try your luck with the latest development version of PETSc, you c
 The following three lines must appear in `$YOUR_COOLFluiD/coolfluid.conf`, where `$CUDA_DIR` is substituted with the actual full path to your CUDA installation:
 
 `cudac      = $CUDA_DIR/bin/nvcc`
+
 `cuda_dir   = $CUDA_DIR`
+
 `withcuda   = 1`
 
 When configuring COOLFluiD, `./prepare.pl --build=cuda` must be used (this automatically sets some tricky compilation flags). 
