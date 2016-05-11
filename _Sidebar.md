@@ -14,7 +14,7 @@ Parallel mesh decomposition
 
 ***
 
-![Scalability in large scale simulation](https://github.com/andrealani/COOLFluiD/blob/master/pics/COOLFluiD_scaling.png)
+![Scalability in large scale simulation](https://github.com/andrealani/COOLFluiD/blob/master/pics/CF_Speedup_exp.png)
 
 High-performance computing
 
