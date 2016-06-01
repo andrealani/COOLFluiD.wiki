@@ -17,6 +17,7 @@ Parallel mesh decomposition
 ![Scalability in large scale simulation](https://github.com/andrealani/COOLFluiD/blob/master/pics/speedup_40k.png)
 
 High-performance computing
+(Strong scaling on NASA Pleiades)
 
 ***
 
