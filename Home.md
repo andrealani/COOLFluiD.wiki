@@ -13,7 +13,7 @@ Welcome to the new COOLFluiD wiki!
 
 ### NEWS:
 
-**[07-06-2016]** COOLFluiD contributes to the [NASA Ames Comparative Heliophysics Summer Program](http://vsp.ucar.edu/heliophysics/ames/overview) with the project "Multi-fluid global simulations of the Earth’s magnetosphere with multiple ions" 
+**[07-06-2016]** COOLFluiD contributes to [NASA Ames Comparative Heliophysics Summer Program](http://vsp.ucar.edu/heliophysics/ames/overview) with the project "Multi-fluid global simulations of the Earth’s magnetosphere with multiple ions" 
 
 **[25-05-2016]** COOLFluiD scalability tested on NASA Pleiades up to 40k CPU-cores. 
 
