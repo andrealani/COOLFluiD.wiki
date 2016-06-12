@@ -58,7 +58,7 @@ Newcomers to the project can **start by looking at and running some existing cas
 
 ***
 
-**NOTE:** **if you are using Ubuntu, all testcases will fail. In order to make a testcase run, you have to add 
+**NOTE:** **if you are using Ubuntu**, all testcases will fail. In order to make a testcase run, you have to add 
 
 `libShapeFunctions` to the list of libraries at the beginning of the corresponding .CFcase file after `Simulator.Modules.Libs = `
 
