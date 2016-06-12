@@ -55,3 +55,11 @@ Newcomers to the project can **start by looking at and running some existing cas
 * [Wedge/wedgeFluctSplitHOCRD_Bx_imp.CFcase (2D, 3rd-order CRD, implicit)](https://github.com/andrealani/COOLFluiD/blob/master/plugins/NavierStokes/testcases/Wedge/wedgeFluctSplitHOCRD_Bx_imp.CFcase)
 * [Wedge/wedgeFVM_MeFiAlgo.CFcase (2D, FVM, shock-mesh fitting algorithm)](https://github.com/andrealani/COOLFluiD/blob/master/plugins/NavierStokes/testcases/Wedge/wedgeFVM_MeFiAlgo.CFcase)
 * [Wedge/wedgeFS_SpaceTime.CFcase (2D, space-time RDS, implicit).](https://github.com/andrealani/COOLFluiD/blob/master/plugins/NavierStokes/testcases/Wedge/wedgeFS_SpaceTime.CFcase)
+
+***
+
+**NOTE:** **if you are using Ubuntu, all testcases will fail. In order to make a testcase run, you have to add 
+
+`libShapeFunctions` to the list of libraries at the beginning of the corresponding .CFcase file after `Simulator.Modules.Libs = `
+
+Sorry for the inconvenience, this will be fixed soon...
