@@ -8,6 +8,8 @@ Alejandro Alvarez Laguna
 
 Tamas Banyai
 
+Diamantis Tournas 
+
 Yana Maneva
 
 Nataly Ozak Munoz
