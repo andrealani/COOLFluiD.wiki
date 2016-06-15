@@ -10,6 +10,8 @@ Tamas Banyai
 
 Yana Maneva
 
+Nataly Ozak Munoz
+
 Khalil Bensassi
 
 [Jesus Garicano Mena](https://www.linkedin.com/pub/jes%C3%BAs-garicano-mena/23/109/843)
