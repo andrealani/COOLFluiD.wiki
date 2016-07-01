@@ -10,7 +10,7 @@ The given mesh/solution will be converted and then read as CFmesh file:
 A file named "input.CFmesh" will be read:
 `Simulator.SubSystem.CFmeshFileReader.Data.FileName = input.CFmesh`
 
-Herein, your file is either local (i.e. inside the directory from which you are running or `./`) or the path to it is relative to your COOLFluiD base directory. For instance: `../../RESULTS/input.CFmesh` would mean that `../../` corresponds to your COOLFluiD base directory. 
+Herein, the file path is either local (i.e. inside the directory from which you are running or `./`) or relative to  the COOLFluiD base directory. For instance: `../../RESULTS/input.CFmesh` would mean that `../../` corresponds to the COOLFluiD base directory. 
 
 A given "input.plt" will be converted to "input.CFmesh":
 `Simulator.SubSystem.CFmeshFileReader.convertFrom = Tecplot2CFmesh`
@@ -44,5 +44,15 @@ following option (default value is 8):
 
 ### SOLUTION INTERPOLATION ###
 
-Simulator.SubSystem.CFmeshFileReader.Tecplot2CFmesh.InterpolateFrom = donor.plt
+COOLFluiD allows you to specify a donor TECPLOT solution mesh/file from which the solution will be interpolated onto the target mesh (i.e. the mesh corresponding to the `input.plt` in our example above): 
+`Simulator.SubSystem.CFmeshFileReader.Tecplot2CFmesh.InterpolateFrom = donor.plt`
 
+Also in this case, the file path is either local (`./` can be prepended) or relative to the COOLFluiD base directory.
+The interpolation will be accomplished by self-generating and running a TECPLOT macro (`interpolate.mcr`) that will also create a **.allsurf.plt** file, which includes all the boundary nodes in one single zone. This is needed to ease the node matching between boundaries and full domain within the implemented conversion from TECPLOT to CFmesh format.
+
+An example of usage of interpolation and TECPLOT-to-CFmesh conversion for a 3D MHD case is given in: 
+
+[Example solution interpolation](https://github.com/andrealani/COOLFluiD/blob/master/plugins/MHD/testcases/SolarWind/solarwind_interpolFromTecplot.CFcase)
+
+
+ 
