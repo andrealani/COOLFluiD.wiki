@@ -9,6 +9,7 @@ The given mesh/solution will be converted and then read as CFmesh file:
 
 A file named "input.CFmesh" will be read:
 `Simulator.SubSystem.CFmeshFileReader.Data.FileName = input.CFmesh`
+Herein, your file is either local (in the directory from which you are running) or the path to it is relative to your COOLFluiD base directory. For instance: `../../RESULTS/input.CFmesh` would mean that `../../` corresponds to your COOLFluiD base directory. 
 
 A given "input.plt" will be converted to "input.CFmesh":
 `Simulator.SubSystem.CFmeshFileReader.convertFrom = Tecplot2CFmesh`
