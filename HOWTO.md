@@ -25,3 +25,5 @@ In order to get COOLFluiD to run you should look at the following (in sequence):
 [HOWTO run a testcase](https://github.com/andrealani/COOLFluiD/wiki/HOWTO-run-a-testcase)
 
 [HOWTO define & run regression tests](https://github.com/andrealani/COOLFluiD/wiki/HOWTO-define-&-run-regression-tests)
+
+[HOWTO read from an interpolated TECPLOT file] (https://github.com/andrealani/COOLFluiD/wiki/HOWTO-read-from-an-interpolated-TECPLOT-file)
