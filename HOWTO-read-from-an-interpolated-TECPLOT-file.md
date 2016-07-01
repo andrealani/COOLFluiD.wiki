@@ -44,7 +44,8 @@ following option (default value is 8):
 
 ### SOLUTION INTERPOLATION ###
 
-COOLFluiD allows for specifying a donor TECPLOT solution mesh/file from which the solution will be interpolated onto the target mesh (i.e. the mesh corresponding to the `input.plt` in our example above): 
+COOLFluiD allows for specifying a donor TECPLOT solution mesh/file from which the solution will be interpolated onto the target mesh (i.e. the mesh corresponding to the `input.plt` in our example above) by using the following option: 
+
 `Simulator.SubSystem.CFmeshFileReader.Tecplot2CFmesh.InterpolateFrom = donor.plt`
 
 Also in this case, the file path is either local (`./` can be prepended) or relative to the COOLFluiD base directory.
