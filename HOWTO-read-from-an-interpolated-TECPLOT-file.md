@@ -4,9 +4,9 @@ COOLFluiD allows for starting a simulation from TECPLOT files. To this end, two 
 
 Here is an example of possible settings:
 
-``Simulator.SubSystem.CFmeshFileReader.convertFrom = Tecplot2CFmesh``
-Simulator.SubSystem.CFmeshFileReader.Tecplot2CFmesh.Discontinuous = true
-Simulator.SubSystem.CFmeshFileReader.Tecplot2CFmesh.SolutionOrder = P0
+`Simulator.SubSystem.CFmeshFileReader.convertFrom = Tecplot2CFmesh`
+`Simulator.SubSystem.CFmeshFileReader.Tecplot2CFmesh.Discontinuous = true`
+`Simulator.SubSystem.CFmeshFileReader.Tecplot2CFmesh.SolutionOrder = P0`
 Simulator.SubSystem.CFmeshFileReader.Tecplot2CFmesh.HasBlockFormat = false
 Simulator.SubSystem.CFmeshFileReader.Tecplot2CFmesh.SurfaceTRS = SlipWall SuperInlet SuperOutlet
 Simulator.SubSystem.CFmeshFileReader.Tecplot2CFmesh.ReadVariables = "rho" "u" "v" "w" "Bx" "By" "Bz" "p" "phi"
