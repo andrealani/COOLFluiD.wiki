@@ -36,7 +36,7 @@ The following flag must be set to `true` if only the mesh (no solution) is read:
 `Simulator.SubSystem.CFmeshFileReader.Tecplot2CFmesh.SkipSolution = false`
 
 In general, data inside .plt and .surf.plt must have the same exact precision, since nodes will be matched by position between the two files. The precision of the floating data to be read can be rounded up using the 
-following option:
-`Simulator.SubSystem.CFmeshFileReader.Tecplot2CFmesh.Precision = 9  #default is 8`
+following option (default value is 8):
+`Simulator.SubSystem.CFmeshFileReader.Tecplot2CFmesh.Precision = 9`
 
 `Simulator.SubSystem.CellCenterFVM.Restart = true`
