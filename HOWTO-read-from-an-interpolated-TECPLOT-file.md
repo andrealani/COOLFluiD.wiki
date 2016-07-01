@@ -26,7 +26,7 @@ The names of the boundary zones defined in the .surf.plt file are specified:
 `Simulator.SubSystem.CFmeshFileReader.Tecplot2CFmesh.SurfaceTRS = Wall Inlet Outlet`
 
 The names of the variables to be read in both the .plt and .surf.plt are specified 
-(note that the coordinates `x0`,` x1`, `x2` must not appear explicitly here):  
+(note that the coordinates `"x0"`,`"x1"`, `"x2"` must not appear explicitly here):  
 `Simulator.SubSystem.CFmeshFileReader.Tecplot2CFmesh.ReadVariables = "p" "u" "v" "T"`
 
 The number of element types is given (but only 1 is supported for now):
