@@ -4,7 +4,7 @@ COOLFluiD allows for starting a simulation from TECPLOT files. To this end, two 
 
 Here is an example of possible settings:
 
-<Simulator.SubSystem.CFmeshFileReader.convertFrom = Tecplot2CFmesh>
+``Simulator.SubSystem.CFmeshFileReader.convertFrom = Tecplot2CFmesh``
 Simulator.SubSystem.CFmeshFileReader.Tecplot2CFmesh.Discontinuous = true
 Simulator.SubSystem.CFmeshFileReader.Tecplot2CFmesh.SolutionOrder = P0
 Simulator.SubSystem.CFmeshFileReader.Tecplot2CFmesh.HasBlockFormat = false
