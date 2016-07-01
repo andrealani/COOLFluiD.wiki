@@ -13,16 +13,28 @@ A file named "input.CFmesh" will be read:
 A given "input.plt" will be converted to "input.CFmesh":
 `Simulator.SubSystem.CFmeshFileReader.convertFrom = Tecplot2CFmesh`
 
-`# the following two options define the conversion to a Finite Volume CFmesh format`
+The following two options define the conversion to a Finite Volume CFmesh format:
 `Simulator.SubSystem.CFmeshFileReader.Tecplot2CFmesh.Discontinuous = true`
 `Simulator.SubSystem.CFmeshFileReader.Tecplot2CFmesh.SolutionOrder = P0`
 
+The TECPLOT file is in point-based format:
 `Simulator.SubSystem.CFmeshFileReader.Tecplot2CFmesh.HasBlockFormat = false`
+
+The names of the boundary zones defined in the .surf.plt file are specified:
 `Simulator.SubSystem.CFmeshFileReader.Tecplot2CFmesh.SurfaceTRS = Wall Inlet Outlet`
+
+The names of the variables to be read in both the .plt and .surf.plt are specified 
+(note that the coordinates x0, x1, x2 must not appear explicitly here):  
 `Simulator.SubSystem.CFmeshFileReader.Tecplot2CFmesh.ReadVariables = "p" "u" "v" "T"`
+
+The number of element types is given (but only 1 is supported for now):
 `Simulator.SubSystem.CFmeshFileReader.Tecplot2CFmesh.NbElementTypes = 1`
+
+The following flag must be set to `true` if only the mesh (no solution) is read:
 `Simulator.SubSystem.CFmeshFileReader.Tecplot2CFmesh.SkipSolution = false`
+
+The maximum precision of the floating data to be read can be enforced:
 `Simulator.SubSystem.CFmeshFileReader.Tecplot2CFmesh.Precision = 9`
-`Simulator.SubSystem.CFmeshFileReader.Tecplot2CFmesh.HasAllSurfFile = true`
+
 
 `Simulator.SubSystem.CellCenterFVM.Restart = true`
