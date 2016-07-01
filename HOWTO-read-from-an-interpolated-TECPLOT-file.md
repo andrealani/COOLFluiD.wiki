@@ -42,4 +42,7 @@ In general, data inside .plt and .surf.plt must have the same exact precision, s
 following option (default value is 8):
 `Simulator.SubSystem.CFmeshFileReader.Tecplot2CFmesh.Precision = 9`
 
-### INTERPOLATION ###
+### SOLUTION INTERPOLATION ###
+
+Simulator.SubSystem.CFmeshFileReader.Tecplot2CFmesh.InterpolateFrom = donor.plt
+
