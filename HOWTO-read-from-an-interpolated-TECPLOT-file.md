@@ -50,7 +50,7 @@ COOLFluiD allows you to specify a donor TECPLOT solution mesh/file from which th
 Also in this case, the file path is either local (`./` can be prepended) or relative to the COOLFluiD base directory.
 The interpolation will be accomplished by self-generating and running a TECPLOT macro (`interpolate.mcr`) that will also create a **.allsurf.plt** file, which includes all the boundary nodes in one single zone. This is needed to ease the node matching between boundaries and full domain within the implemented conversion from TECPLOT to CFmesh format.
 
-An example of usage of interpolation and TECPLOT-to-CFmesh conversion is given in this [example for a 3D magnetospheric simulation](https://github.com/andrealani/COOLFluiD/blob/master/plugins/MHD/testcases/SolarWind/solarwind_interpolFromTecplot.CFcase)
+An example of usage of interpolation and TECPLOT-to-CFmesh conversion is given in this [CFcase example for a 3D magnetospheric simulation](https://github.com/andrealani/COOLFluiD/blob/master/plugins/MHD/testcases/SolarWind/solarwind_interpolFromTecplot.CFcase).
 
 
  
