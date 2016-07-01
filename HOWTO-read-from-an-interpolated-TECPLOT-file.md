@@ -2,8 +2,10 @@ COOLFluiD allows for starting a simulation from TECPLOT files. To this end, two 
 * **.plt** file having the mesh and solution for the full domain (for the moment, only one ZONE is supported)
 * **.surf.plt** file having the mesh and solution corresponding to the boundary nodes, divided in multiple zones.
 
-Here is an example of possible settings:
+The following example illustrates the related user-defined settings:
 
+`Simulator.SubSystem.MeshCreator = CFmeshFileReader`
+`Simulator.SubSystem.CFmeshFileReader.Data.FileName = input.CFmesh`
 `Simulator.SubSystem.CFmeshFileReader.convertFrom = Tecplot2CFmesh`
 `Simulator.SubSystem.CFmeshFileReader.Tecplot2CFmesh.Discontinuous = true`
 `Simulator.SubSystem.CFmeshFileReader.Tecplot2CFmesh.SolutionOrder = P0`
