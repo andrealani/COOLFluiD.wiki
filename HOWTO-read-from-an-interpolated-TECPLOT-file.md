@@ -9,7 +9,7 @@ Here is an example of possible settings:
 `Simulator.SubSystem.CFmeshFileReader.Tecplot2CFmesh.SolutionOrder = P0`
 `Simulator.SubSystem.CFmeshFileReader.Tecplot2CFmesh.HasBlockFormat = false`
 `Simulator.SubSystem.CFmeshFileReader.Tecplot2CFmesh.SurfaceTRS = Wall Inlet Outlet`
-`Simulator.SubSystem.CFmeshFileReader.Tecplot2CFmesh.ReadVariables = "p" "u" "v" "w" "T"`
+`Simulator.SubSystem.CFmeshFileReader.Tecplot2CFmesh.ReadVariables = "p" "u" "v" "T"`
 `Simulator.SubSystem.CFmeshFileReader.Tecplot2CFmesh.NbElementTypes = 1`
 `Simulator.SubSystem.CFmeshFileReader.Tecplot2CFmesh.SkipSolution = false`
 `Simulator.SubSystem.CFmeshFileReader.Tecplot2CFmesh.Precision = 9`
