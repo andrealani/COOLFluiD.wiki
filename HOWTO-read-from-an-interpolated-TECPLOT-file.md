@@ -5,11 +5,15 @@ COOLFluiD allows for starting a simulation from TECPLOT files. To this end, two 
 The following example illustrates the related user-defined settings:
 
 `# the given mesh/solution will be converted and then read as CFmesh file`
+
 `Simulator.SubSystem.MeshCreator = CFmeshFileReader`
+
 `# a file named "input.CFmesh" will be read`
+
 `Simulator.SubSystem.CFmeshFileReader.Data.FileName = input.CFmesh`
 
 `# a given "input.plt" will be converted to "input.CFmesh"`
+
 `Simulator.SubSystem.CFmeshFileReader.convertFrom = Tecplot2CFmesh`
 
 `# the following two options define the conversion to a Finite Volume CFmesh format`
