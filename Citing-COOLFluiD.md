@@ -36,8 +36,10 @@ When referring to the **aerothermodynamic Finite Volume solver**:
 * M. Panesi and A. Lani, “Collisional radiative coarse-grain model for ionization in air”, Physics of
 Fluids, 25, 057101, 2013, http://scitation.aip.org/content/aip/journal/pof2/25/5/10.1063/1.4804388.
 
-* G. Degrez, A. Lani, M. Panesi, O. Chazot and H. Deconinck, “Modelling of high-enthalpy, high-
-Mach number flows” , J. Phys. D: App. Phys. 41, 2009, http://iopscience.iop.org/article/10.1088/0022-3727/42/19/194004/meta;jsessionid=19956A7FCE8CC38CEAD889E877730119.c4.iopscience.cld.iop.org.
+* G. Degrez, A. Lani, M. Panesi, O. Chazot and H. Deconinck, “_Modelling of high-enthalpy, high-
+Mach number flows_” , J. Phys. D: App. Phys. 41, 2009, http://iopscience.iop.org/article/10.1088/0022-3727/42/19/194004/meta;jsessionid=19956A7FCE8CC38CEAD889E877730119.c4.iopscience.cld.iop.org.
  
+When referring to the **multi-fluid plasma / Maxwell Finite Volume solver**:
 
-
+* A. Alvarez Laguna, A. Lani, H. Deconinck, N. N. Mansour, S. Poedts, “_A fully-implicit finite volume
+method for multi-fluid reactive and collisional magnetized plasmas on unstructured meshes_”,Vol. 318, 1 Aug 2016, pp. 252–276, http://www.sciencedirect.com/science/article/pii/S0021999116301139.
