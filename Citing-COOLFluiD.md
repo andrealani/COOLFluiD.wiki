@@ -15,5 +15,9 @@ When referring to the Monte-Carlo radiation transport solver, please cite:
 * P. Duarte Santos and A. Lani, “An object-oriented implementation of a parallel Monte Carlo code
 for radiation transport”, Computer Phys. Comm., 202 (5), pp. 233-261, 2016, http://www.sciencedirect.com/science/article/pii/S0010465515004555.
 
+When referring to the Residual Distribution solver. please cite:
 
+*A. Lani, M. Panesi and H. Deconinck, “Conservative Residual Distribution Method For Viscous
+Double Cone Flows In Thermochemical Nonequilibrium”, Commun. Comput. Phys., 13, pp. 479-
+501, 2013, http://journals.cambridge.org/action/displayAbstract?fromPage=online&aid=9676602.
  
