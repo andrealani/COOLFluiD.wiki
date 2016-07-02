@@ -4,13 +4,13 @@ COOLFluiD is the result of many years of hard work and international cross-disci
 
 * A. Lani, T. Quintino, D. Kimpe, H. Deconinck, S. Vandewalle, S. Poedts, "_The COOLFluiD Framework: Design Solutions for High Performance Object Oriented Scientific Computing Software_", http://dx.doi.org/10.1007/11428831_35, Vaidy S. Sunderam, G. Dick van Albada, Peter M. A. Sloot, Jack Dongarra (Eds.): Computational Science - ICCS 2005, 5th International Conference, Atlanta, GA, USA, May 22-25, 2005, Proceedings, Part I. Springer 2005 Lecture Notes in Computer Science ISBN 3-540-26032-3, pp. 279-286.
 
-When referring to the GPU-enabled Finite Volume solver, please cite the following:
+When referring to the GPU-enabled Finite Volume solver, please cite:
  
 * A. Lani, M. S. Yalim and Stefaan Poedts, “_A GPU-enabled Finite Volume solver for global
 magnetospheric simulations on unstructured grids_”, Computer Phys. Comm., 185(10), pp. 2538–
 2557, 2014, http://www.sciencedirect.com/science/article/pii/S0010465514002057.
 
-When referring to the Monte-Carlo radiation transport solver, please cite the following:
+When referring to the Monte-Carlo radiation transport solver, please cite:
 
 * P. Duarte Santos and A. Lani, “An object-oriented implementation of a parallel Monte Carlo code
 for radiation transport”, Computer Phys. Comm., 202 (5), pp. 233-261, 2016, http://www.sciencedirect.com/science/article/pii/S0010465515004555.
