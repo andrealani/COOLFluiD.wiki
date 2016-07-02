@@ -4,6 +4,10 @@ When referring to the platform:
 
 * A. Lani, N. Villedieu, K. Bensassi, L. Kapa, M. Panesi, M. S. Yalim, “_COOLFluiD: an open computational platform for multi-physics simulation_”, 21st AIAA CFD Conference, AIAA 2013-2589, San Diego, Jun 2013, http://arc.aiaa.org/doi/abs/10.2514/6.2013-2589.
 
+* A. Lani, T. Quintino, D. Kimpe, H. Deconinck, S. Vandewalle and S. Poedts, “Reusable Object-
+Oriented Solutions for Numerical Simulation of PDEs in a High Performance Environment”,
+Scientific Programming. ISSN 1058-9244, Vol. 14, N. 2, pp. 111-139, IOS Press, 2006, http://www.hindawi.com/journals/sp/2006/393058/abs.
+
 * A. Lani, T. Quintino, D. Kimpe, H. Deconinck, S. Vandewalle, S. Poedts, "_The COOLFluiD Framework: Design Solutions for High Performance Object Oriented Scientific Computing Software_", http://dx.doi.org/10.1007/11428831_35, Vaidy S. Sunderam, G. Dick van Albada, Peter M. A. Sloot, Jack Dongarra (Eds.): Computational Science - ICCS 2005, 5th International Conference, Atlanta, GA, USA, May 22-25, 2005, Proceedings, Part I. Springer 2005 Lecture Notes in Computer Science ISBN 3-540-26032-3, pp. 279-286.
 
 When referring to the GPU-enabled MHD Finite Volume solver:
