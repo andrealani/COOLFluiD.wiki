@@ -4,3 +4,9 @@ COOLFluiD is the result of many years of hard work and international cross-disci
 
 * A. Lani, T. Quintino, D. Kimpe, H. Deconinck, S. Vandewalle, S. Poedts, "_The COOLFluiD Framework: Design Solutions for High Performance Object Oriented Scientific Computing Software_", http://dx.doi.org/10.1007/11428831_35, Vaidy S. Sunderam, G. Dick van Albada, Peter M. A. Sloot, Jack Dongarra (Eds.): Computational Science - ICCS 2005, 5th International Conference, Atlanta, GA, USA, May 22-25, 2005, Proceedings, Part I. Springer 2005 Lecture Notes in Computer Science ISBN 3-540-26032-3, pp. 279-286.
 
+When referring to the GPU-enabled Finite Volume solver, please cite the following:
+ 
+* A. Lani, M. S. Yalim and Stefaan Poedts, “_A GPU-enabled Finite Volume solver for global
+magnetospheric simulations on unstructured grids_”, Computer Phys. Comm., 185(10), pp. 2538–
+2557, 2014.
+
