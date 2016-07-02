@@ -27,3 +27,9 @@ When referring to the Residual Distribution solver:
 Double Cone Flows In Thermochemical Nonequilibrium”, Commun. Comput. Phys., 13, pp. 479-
 501, 2013, http://journals.cambridge.org/action/displayAbstract?fromPage=online&aid=9676602.
  
+When referring to the aerothermodynamic Finite Volume solver:
+
+* G. Degrez, A. Lani, M. Panesi, O. Chazot and H. Deconinck, “Modelling of high-enthalpy, high-
+Mach number flows” , J. Phys. D: App. Phys. 41, 2009, http://iopscience.iop.org/article/10.1088/0022-3727/42/19/194004/meta;jsessionid=19956A7FCE8CC38CEAD889E877730119.c4.iopscience.cld.iop.org.
+
+
