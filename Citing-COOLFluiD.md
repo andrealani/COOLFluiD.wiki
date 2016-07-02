@@ -17,7 +17,7 @@ for radiation transport”, Computer Phys. Comm., 202 (5), pp. 233-261, 2016, ht
 
 When referring to the Residual Distribution solver. please cite:
 
-*A. Lani, M. Panesi and H. Deconinck, “Conservative Residual Distribution Method For Viscous
+* A. Lani, M. Panesi and H. Deconinck, “Conservative Residual Distribution Method For Viscous
 Double Cone Flows In Thermochemical Nonequilibrium”, Commun. Comput. Phys., 13, pp. 479-
 501, 2013, http://journals.cambridge.org/action/displayAbstract?fromPage=online&aid=9676602.
  
