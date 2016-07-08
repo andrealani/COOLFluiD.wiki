@@ -18,7 +18,7 @@ Khalil Bensassi
 
 [Jesus Garicano Mena](https://www.linkedin.com/pub/jes%C3%BAs-garicano-mena/23/109/843)
 
-Zuheyr Alsalihi
+[Zuheyr Alsalihi](https://www.researchgate.net/profile/Z_Alsalihi)
 
 **Hall of fame (former core developers):** 
 
