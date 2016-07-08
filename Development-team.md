@@ -12,7 +12,7 @@ Diamantis Tournas
 
 [Yana Maneva](http://www.kuleuven.be/wieiswie/en/person/00095283)
 
-Nataly Ozak Munoz
+[Nataly Ozak Munoz](http://www.kuleuven.be/wieiswie/en/person/00105348)
 
 Khalil Bensassi
 
