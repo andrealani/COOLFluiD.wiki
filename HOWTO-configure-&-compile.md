@@ -79,7 +79,7 @@ where `LIBRARYNAME` is the actual name of the library to be activated (`off` is 
 
 ***
 
-**NOTE:** before proceeding with the configuration step, do not forget to set the paths PATH, LD_LIBRARY_PATH (or DYLD_LIBRARY_PATH on Mac OS X) in order to include the new dependencies for COOLFluiD once you have installed them. If your paths are correct than the following commands:
+**NOTE:** **before proceeding with the configuration step**, do not forget to set the paths PATH, LD_LIBRARY_PATH (or DYLD_LIBRARY_PATH on Mac OS X) in order to include the new dependencies for COOLFluiD once you have installed them. If your paths are correct than the following commands:
 
 `which mpirun`
 
@@ -99,7 +99,7 @@ All `Makefiles` needed for the compilation can be automatically built by running
 
 ### Compilation
 
-**NOTE:** before embarking in a full compilation, after the execution of `./prepare.pl --build=optim`, you can check if all the paths to MPI, PETSC, PARMETIS, BOOST have been detected correctly inside the optim/CMakeCache.txt.
+**NOTE:** **before embarking in a full compilation**, after the execution of `./prepare.pl --build=optim`, you can check if all the paths to MPI, PETSC, PARMETIS, BOOST have been detected correctly inside the optim/CMakeCache.txt.
 
 If you don't have errors, you should be ready to compile now:
 
