@@ -93,7 +93,7 @@ All `Makefiles` needed for the compilation can be automatically built by running
 
 `./prepare.pl --build=optim`
 
-**NOTE:** if you want to use a name for the configuration file different from `"coolfluid.conf"`, you certainly can do that, but you have to add `"--config-file=name_of_your_file"` to the previous `prepare.pl` command. This allows the user to compile using totally different sets of configuration settings, potentially using different dependencies (e.g. different MPI, different versions of the same package) within the same COOLFluiD folder.
+**NOTE:** **if you want to use a name for the configuration file different from `"coolfluid.conf"`**, you certainly can do that, but you have to add `"--config-file=name_of_your_file"` to the previous `prepare.pl` command. This allows the user to compile using totally different sets of configuration settings, potentially using different dependencies (e.g. different MPI, different versions of the same package) within the same COOLFluiD folder.
 
 ***
 
