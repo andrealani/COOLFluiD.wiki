@@ -10,7 +10,7 @@ Tamas Banyai
 
 Diamantis Tournas 
 
-Yana Maneva
+[Yana Maneva](http://www.kuleuven.be/wieiswie/en/person/00095283)
 
 Nataly Ozak Munoz
 
