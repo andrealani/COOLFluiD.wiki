@@ -4,7 +4,7 @@
 
 [Marco Panesi](http://aerospace.illinois.edu/directory/profile/mpanesi)
 
-Alejandro Alvarez Laguna
+[Alejandro Alvarez Laguna](http://www.kuleuven.be/wieiswie/en/person/00097139)
 
 Tamas Banyai
 
