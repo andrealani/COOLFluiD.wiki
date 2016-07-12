@@ -16,9 +16,9 @@ before compiling COOLFluiD: this will load all required dependencies and set all
 
 In order to avoid to type the `module load` command again every time you login to a terminal, please consider putting
 
-`module load cf2-2014.11/openmpi-optim 2> /dev/null` (or similar depending on your previous choice)
+`module load cf2-2014.11/openmpi-optim 2> /dev/null` 
 
-directly into your `$HOME/.bashrc` or `$HOME/.profile` files.
+or similar, depending on your previous choice, directly into your `$HOME/.bashrc` or `$HOME/.profile` files.
 
 
 
