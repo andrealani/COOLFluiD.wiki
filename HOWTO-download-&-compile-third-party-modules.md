@@ -1,4 +1,4 @@
-COOLFluiD offers the possibility of downloading and compiling plugins which are hosted in private svn servers. This can be easily achieved by specifying comma-separated module names (e.g. `Module1,Module2`) and comma-separated corresponding URLs inside the `coolfluid.conf` file, as in the following example:
+COOLFluiD offers the possibility of **downloading and compiling plugins which are hosted in private subversion servers**. This can be easily achieved by specifying comma-separated module names (e.g. `Module1,Module2`) and comma-separated corresponding URLs inside the `coolfluid.conf` file, as in the following example:
 
 `extra_mods_list = Module1,Module2`
 
