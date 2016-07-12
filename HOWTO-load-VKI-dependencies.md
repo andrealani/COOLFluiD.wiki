@@ -1,14 +1,24 @@
 **NOTE: this is for VKI users only!**
 
-If you are a student or researcher at the VKI, you can totally skip the installation of dependencies described [here] (https://github.com/andrealani/COOLFluiD/wiki/HOWTO-install--dependencies). You can just run: 
+If you are a student or researcher at the VKI, you can totally skip the installation of dependencies described [here] (https://github.com/andrealani/COOLFluiD/wiki/HOWTO-install--dependencies). You can just load one of the existing installations, such as: 
 
-`module load cf2-2014.11/openmpi-optim`
+`module load cf2-2014.11/openmpi-optim`  (outdated but good to run ICP, for instance)
 
-before compiling COOLFluiD: this will load all required dependencies and set all needed environmental variables (`PATH` and `LD_LIBRARY_PATH`). It is advisable to place: 
+or the most recent:
 
-`module load cf2-2014.11/openmpi-optim 2> /dev/null` 
+`module load cf2-2015.11/openmpi`
 
-directly into your `$HOME/.bashrc` or `$HOME/.profile` files, so that you can avoid to type it again everytime you login to a terminal.
+or in case you want to run MHD simulations on GPUs:
+
+`module load cf2-2015.11/openmpi-cuda`
+
+before compiling COOLFluiD: this will load all required dependencies and set all needed environmental variables (`PATH` and `LD_LIBRARY_PATH`). More choices are available (as shown by `module avail`), but **using the most recent installation is strongly advisable**.
+
+In order to avoid to type the `module load` command again every time you login to a terminal, please consider putting
+
+`module load cf2-2014.11/openmpi-optim 2> /dev/null` (or similar depending on your previous choice)
+
+directly into your `$HOME/.bashrc` or `$HOME/.profile` files.
 
 
 
