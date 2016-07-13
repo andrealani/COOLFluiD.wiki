@@ -33,7 +33,7 @@ It used to compile on Windows too, but needs to be verified ...
 
 COOLFluiD also provides a script (`install-coolfluid-deps.pl`) to ease installation for users. The exact versions of the above mentioned dependency packages, **except for `boost` which is no longer included (!!)**, are already available in the repository itself and will be downloaded together with the code. As far as `boost` is concerned, the installation script will try to download a zipped version from a predefined repository (the latter can easily be changed by the user by editing the installation script if problems arise). In case the latter attempt fails (but it shouldn't if the network connection is working properly and the source repository is alive), the user must place by himself the missing `boost` tar ball inside the folder `packages/`.
     
-In order to use the installation script, the user can go into the folder `tools/scripts` and run:
+In order to use the installation script, the user can go into the folder `tools/scripts/` and run:
 
 `./install-coolfluid-deps.pl`
 
