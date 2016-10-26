@@ -53,5 +53,5 @@ The interpolation will be accomplished by self-generating and running a TECPLOT 
 
 An example of usage of interpolation and TECPLOT-to-CFmesh conversion is given in this [CFcase example for a 3D magnetospheric simulation](https://github.com/andrealani/COOLFluiD/blob/master/plugins/MHD/testcases/SolarWind/solarwind_interpolFromTecplot.CFcase). This testcase defines two SubSystems: SubSystemA converts a given mesh from Gambit to CFmesh format and writes out the corresponding .plt and .surf.plt TECPLOT files; SubSystemB reads in the previously generated TECPLOT files, interpolates (via a TECPLOT macro) from the given solution file (on a coarser mesh) onto the new (finer) mesh and then simulates a solar wind/ Earth magnetosphere interaction starting from the interpolated solution on the finer mesh.  
 
-
+**NOTE**: currently the code assumes that there is a TECPLOT executable named `tec360`. If that's not the case, the easiest fix is to create a soft link to the your tecplot executable with that name.
  
