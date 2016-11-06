@@ -13,6 +13,8 @@ Welcome to the new COOLFluiD wiki!
 
 ### NEWS:
 
+**[06-11-2016]** COOLFluiD works with PARALUTION (only 1-CPU core for now) using the CUDA back-end. The implicit Multi-fluid / Maxwell solver has been partially (i.e. w/o diffusive terms) ported to GPU. Both GPU-enabled PETSc and PARALUTION linear system solvers are usable in combination with it. More testing/optimization is ongoing.
+
 **[01-10-2016]** COOLFluiD works now also with PETSc 3.7.3, including CUDA bindings. 
 
 **[07-06-2016]** COOLFluiD contributes to [NASA Ames Comparative Heliophysics Summer Program](http://vsp.ucar.edu/heliophysics/ames/overview) with the project "Multi-fluid global simulations of the Earth’s magnetosphere with multiple ions". 
