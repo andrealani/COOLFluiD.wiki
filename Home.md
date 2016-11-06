@@ -13,7 +13,7 @@ Welcome to the new COOLFluiD wiki!
 
 ### NEWS:
 
-**[06-11-2016]** COOLFluiD works with [PARALUTION (version 1.1.0)](http://www.paralution.com) using the CUDA back-end (only 1-CPU core for now). The implicit Multi-fluid / Maxwell solver has been partially (i.e. w/o diffusive terms) ported to GPU. Both GPU-enabled PETSc and PARALUTION linear system solvers are usable in combination with it. More testing/optimization is ongoing.
+**[06-11-2016]** COOLFluiD works with [PARALUTION 1.1.0](http://www.paralution.com) using the CUDA back-end (basic single-core version). The implicit Multi-fluid / Maxwell solver has been partially (i.e. w/o diffusive terms) ported to GPU. Both GPU-enabled PETSc and PARALUTION linear system solvers are usable in combination with it. More testing/optimization is ongoing.
 
 **[01-10-2016]** COOLFluiD works now also with PETSc 3.7.3, including CUDA bindings. 
 
