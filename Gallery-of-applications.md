@@ -4,7 +4,7 @@
 
 [Reentry aerothermodynamics](https://github.com/andrealani/COOLFluiD/wiki/Reentry-aerothermodynamics)
 
-[Space Weather modeling](https://github.com/andrealani/COOLFluiD/wiki/Space-Weather-modeling)
+[Space Weather modeling (GPU-enabled)](https://github.com/andrealani/COOLFluiD/wiki/Space-Weather-modeling)
 
 [Mesh r-adaptative simulations] (https://github.com/andrealani/COOLFluiD/wiki/Mesh-r-adaptive-simulations)
 
