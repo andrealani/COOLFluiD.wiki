@@ -5,16 +5,16 @@ Evolution of current sheet during **magnetic reconnection** simulated with chemi
 
 ***
 
-[**WATCH VIDEO:** ionic x-velocity and magnetic field lines during magnetic reconnection.](https://raw.githubusercontent.com/andrealani/COOLFluiD/master/videos/UionsVideo.mp4)
+[**WATCH VIDEO:** Ionic x-velocity and magnetic field lines during magnetic reconnection.](https://raw.githubusercontent.com/andrealani/COOLFluiD/master/videos/UionsVideo.mp4)
 
 *** 
 
-[**WATCH VIDEO:** ionic y-velocity and magnetic field lines during magnetic reconnection.]
+[**WATCH VIDEO:** Ionic y-velocity and magnetic field lines during magnetic reconnection.]
 (https://raw.githubusercontent.com/andrealani/COOLFluiD/master/videos/VionsVideo.mp4)
 
 ***
 
-[**WATCH VIDEO:** neutrals y-velocity during magnetic reconnection.]
+[**WATCH VIDEO:** Neutrals y-velocity during magnetic reconnection.]
 (https://raw.githubusercontent.com/andrealani/COOLFluiD/master/videos/NetralsStreamsVideo.mp4)
 
 ***
