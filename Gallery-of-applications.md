@@ -2,7 +2,7 @@
 
 [High-order methods for aeronautics & aeroacoustics](https://github.com/andrealani/COOLFluiD/wiki/High-order-methods-for-aeronautics-&-aeroacoustics)
 
-[Magnetic reconnection] (https://github.com/andrealani/COOLFluiD/wiki/Magnetic-reconnection)
+[Solar physics] (https://github.com/andrealani/COOLFluiD/wiki/Solar-physics)
 
 [Multi-domain multi-physics](https://github.com/andrealani/COOLFluiD/wiki/Multi-domain-multi-physics)
 
