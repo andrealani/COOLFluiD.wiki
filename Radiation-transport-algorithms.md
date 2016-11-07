@@ -2,7 +2,7 @@
 
 ***
 
-![Radiative heat source computed with COOLFluiD Monte-Carlo radiation transport solver + ESA PARADE library on Fire II configuration using 10,000 photons/cell](https://raw.githubusercontent.com/andrealani/COOLFluiD/master/pics/10000rays.png, https://raw.githubusercontent.com/andrealani/COOLFluiD/master/pics/10000rays.png)
+![Radiative heat source computed with COOLFluiD Monte-Carlo radiation transport solver + ESA PARADE library on Fire II configuration using 10,000 photons/cell](https://raw.githubusercontent.com/andrealani/COOLFluiD/master/pics/10000rays.png)(https://raw.githubusercontent.com/andrealani/COOLFluiD/master/pics/10000rays.png)
 
 ***
 
