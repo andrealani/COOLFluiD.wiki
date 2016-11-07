@@ -8,6 +8,6 @@ For details on the MHD numerical solver see the JCP article [here] (http://www.s
 ![Plasma number density contours in the xz-plane at 3 instants during the 04/06/2000 geomagnetic storm](https://github.com/andrealani/COOLFluiD/blob/master/pics/MHD11c.png)
 
 Plasma number density contours in x-z plane during 04/06/2000 geomagnetic storm (M.S. Yalim).
-This simulation uses real data from ACE satellite and runs on **multiple GPUs** (for details see CPC article [here](http://www.sciencedirect.com/science/article/pii/S0010465514002057)).
+This simulation uses real data from ACE satellite and can run on **multiple GPUs** (for details see CPC article [here](http://www.sciencedirect.com/science/article/pii/S0010465514002057)).
 
 [**WATCH FULL VIDEO here.**] (https://raw.githubusercontent.com/andrealani/COOLFluiD/master/videos/n.mp4)
