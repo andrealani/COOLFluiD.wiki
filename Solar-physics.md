@@ -1,6 +1,6 @@
-![Current sheet evolution during **magnetic reconnection** in chromospheric conditions](https://github.com/andrealani/COOLFluiD/blob/master/pics/currentSheetEvolution.png)
+![Current sheet evolution during magnetic reconnection in chromospheric conditions](https://github.com/andrealani/COOLFluiD/blob/master/pics/currentSheetEvolution.png)
 
-Evolution of current sheet during magnetic reconnection simulated with chemically reacting two-fluid (plasma+neutrals) coupled with Maxwell model by A. Alvarez Laguna. The computational model is explained 
+Evolution of current sheet during **magnetic reconnection** simulated with chemically reacting two-fluid (plasma+neutrals) coupled with Maxwell model by A. Alvarez Laguna. The computational model is explained 
 [here](http://www.wccm-eccm-ecfd2014.org/admin/files/filePaper/p2201.pdf).
 
 ***
@@ -16,6 +16,11 @@ Evolution of current sheet during magnetic reconnection simulated with chemicall
 
 [**WATCH VIDEO:** streamlines of neutrals during magnetic reconnection.]
 (https://raw.githubusercontent.com/andrealani/COOLFluiD/master/videos/NetralsStreamsVideo.mp4)
+
+***
+
+[**WATCH VIDEO:** Current sheet evolution and magnetic field lines during magnetic reconnection with formation of plasmoids.]
+(https://raw.githubusercontent.com/andrealani/COOLFluiD/master/videos/CurrentPlasmoids.mp4)
 
 ***
 
