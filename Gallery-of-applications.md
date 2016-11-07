@@ -1,6 +1,6 @@
 [Experiments and testing facilities] (https://github.com/andrealani/COOLFluiD/wiki/Experiments-and-testing-facilities)
 
-[Solar plasma physics] (https://github.com/andrealani/COOLFluiD/wiki/Solar-physics)
+[Solar plasma physics] (https://github.com/andrealani/COOLFluiD/wiki/Solar-plasma-physics)
 
 [Reentry aerothermodynamics](https://github.com/andrealani/COOLFluiD/wiki/Reentry-aerothermodynamics)
 
