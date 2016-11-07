@@ -1,13 +1,13 @@
 [Experiments and testing facilities] (https://github.com/andrealani/COOLFluiD/wiki/Experiments-and-testing-facilities)
 
-[High-order methods for aeronautics & aeroacoustics](https://github.com/andrealani/COOLFluiD/wiki/High-order-methods-for-aeronautics-&-aeroacoustics)
-
-[Solar physics] (https://github.com/andrealani/COOLFluiD/wiki/Solar-physics)
-
-[Multi-domain multi-physics](https://github.com/andrealani/COOLFluiD/wiki/Multi-domain-multi-physics)
+[Solar plasma physics] (https://github.com/andrealani/COOLFluiD/wiki/Solar-physics)
 
 [Reentry aerothermodynamics](https://github.com/andrealani/COOLFluiD/wiki/Reentry-aerothermodynamics)
 
 [Space Weather modeling](https://github.com/andrealani/COOLFluiD/wiki/Space-Weather-modeling)
 
+[High-order methods for aeronautics & aeroacoustics](https://github.com/andrealani/COOLFluiD/wiki/High-order-methods-for-aeronautics-&-aeroacoustics)
+
 [FEM analysis for industrial problems] (https://github.com/andrealani/COOLFluiD/wiki/FEM-analysis-for-industrial-problems)
+
+[Multi-domain multi-physics](https://github.com/andrealani/COOLFluiD/wiki/Multi-domain-multi-physics)
