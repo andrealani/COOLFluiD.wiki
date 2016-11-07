@@ -19,6 +19,11 @@ Evolution of current sheet during **magnetic reconnection** simulated with chemi
 
 ***
 
+[**WATCH VIDEO:** Current sheet evolution and magnetic field lines during magnetic reconnection.]
+(https://raw.githubusercontent.com/andrealani/COOLFluiD/master/videos/CurrentNoPlasmoids.mp4)
+
+***
+
 [**WATCH VIDEO:** Current sheet evolution and magnetic field lines during magnetic reconnection with formation of **plasmoid instabilities**.]
 (https://raw.githubusercontent.com/andrealani/COOLFluiD/master/videos/CurrentPlasmoids.mp4)
 
