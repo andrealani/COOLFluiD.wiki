@@ -29,5 +29,5 @@ Evolution of current sheet during **magnetic reconnection** simulated with chemi
 
 ***
 
-[**WATCH VIDEO:** Ionic temperature showing **chromospheric heating** through slow magnetosonic waves.]
+[**WATCH VIDEO:** Ionic temperature showing **chromospheric heating** through slow magnetosonic waves propagating from the photosphere.]
 (https://raw.githubusercontent.com/andrealani/COOLFluiD/master/videos/Ti_wavePropagation.mp4)
