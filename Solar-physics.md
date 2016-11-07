@@ -1,4 +1,4 @@
-![Current sheet evolution during magnetic reconnection](https://github.com/andrealani/COOLFluiD/blob/master/pics/currentSheetEvolution.png)
+![Current sheet evolution during magnetic reconnection in chromospheric conditions](https://github.com/andrealani/COOLFluiD/blob/master/pics/currentSheetEvolution.png)
 
 Evolution of current sheet during magnetic reconnection simulated with chemically reacting two-fluid (plasma+neutrals) coupled with Maxwell model by A. Alvarez Laguna. The computational model is explained 
 [here](http://www.wccm-eccm-ecfd2014.org/admin/files/filePaper/p2201.pdf).
