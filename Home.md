@@ -11,6 +11,12 @@ Welcome to the new COOLFluiD wiki!
 
 ***
 
+
+
+COOLFluiD provides a powerful infrastructure for enabling concurrent multi-physics simulations, possibly exploiting multiple MPI communicators, heterogeneous CPU/GPU computing, massively parallel I/O capabilities. 
+
+***
+
 ### NEWS:
 
 **[06-11-2016]** COOLFluiD works with [PARALUTION 1.1.0](http://www.paralution.com) using the CUDA back-end (basic single-core version). The implicit Multi-fluid / Maxwell solver has been partially (i.e. w/o diffusive terms) ported to GPU: either GPU-enabled PETSc or PARALUTION linear system solvers can be used with it. More testing and optimization are ongoing.
@@ -46,12 +52,6 @@ Welcome to the new COOLFluiD wiki!
 * building virtual prototypes and **easily test new algorithms or models**; 
 * **interfacing or coupling other libraries/solvers** to tackle more complex problems;
 * **large scale simulations**.
-
-***
-
-
-
-COOLFluiD provides a powerful infrastructure for developing concurrent multi-physics simulations, using multiple MPI communicators and GPU-enabled solvers. 
 
 ***
 
