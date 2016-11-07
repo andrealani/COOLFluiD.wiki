@@ -1,4 +1,8 @@
-![Radiative wall heat flux computed with Monte-Carlo radiation transport solver on Fire II configuration and compared with flight data.](https://raw.githubusercontent.com/andrealani/COOLFluiD/master/pics/wallUncoupleSameWavs-eps-converted-to.png)
+![Radiative wall heat flux computed with COOLFluiD Monte-Carlo radiation transport solver + ESA PARADE library on Fire II configuration and compared with flight data.](https://raw.githubusercontent.com/andrealani/COOLFluiD/master/pics/wallUncoupleSameWavs-eps-converted-to.png)
+
+***
+
+![Radiative heat source computed with COOLFluiD Monte-Carlo radiation transport solver + ESA PARADE library on Fire II configuration using 10,000 photons/cell](https://raw.githubusercontent.com/andrealani/COOLFluiD/master/pics/10000rays.png, https://raw.githubusercontent.com/andrealani/COOLFluiD/master/pics/10000rays.png)
 
 ***
 
