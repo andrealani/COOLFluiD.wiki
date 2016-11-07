@@ -49,6 +49,12 @@ Welcome to the new COOLFluiD wiki!
 
 ***
 
+
+
+COOLFluiD provides a powerful infrastructure for developing concurrent multi-physics simulations, using multiple MPI communicators and GPU-enabled solvers. 
+
+***
+
 COOLFluiD is developed open-source. **Suggestions and contributions are welcome**.
 
 ***
