@@ -1,4 +1,4 @@
-[**WATCH VIDEO:** Advance ordering algorithm for a Finite Volume / Discrete Ordinate Method (FV/DOM) radiation transport code applied to a NASA Ames Arcjet configuration.]
+[**WATCH VIDEO:** Advance ordering algorithm for a Finite Volume / Discrete Ordinate Method (FV/DOM) radiation transport code applied to a NASA Ames arcjet configuration.]
 (https://raw.githubusercontent.com/andrealani/COOLFluiD/master/videos/3AdvanceOrderArcJet.avi)
 
 ***
