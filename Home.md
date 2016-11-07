@@ -13,7 +13,7 @@ Welcome to the new COOLFluiD wiki!
 
 ![COOLFluiD logo](https://github.com/andrealani/COOLFluiD/blob/master/pics/concurrentGPU_CPU.png)
 
-COOLFluiD provides a powerful infrastructure for enabling concurrent multi-physics simulations, possibly exploiting multiple MPI communicators, heterogeneous CPU/GPU computing, massively parallel I/O capabilities. 
+COOLFluiD provides a powerful infrastructure for enabling **concurrent multi-physics simulations**, possibly exploiting multiple MPI communicators, heterogeneous CPU/GPU computing, massively parallel I/O capabilities, loosely coupled multi-domain simulations. 
 
 ***
 
