@@ -31,7 +31,7 @@ Evolution of current sheet during **magnetic reconnection** simulated with chemi
 
 ![Vertical ionic velocity fluctuations during slow magnetosonic waves propagation through low chromosphere](https://github.com/andrealani/COOLFluiD/blob/master/pics/V1_fluctuations_Yana.png)
 
-Vertical ionic velocity fluctuations during slow magnetosonic waves propagation through low chromosphere.
+Vertical ionic velocity fluctuations during slow magnetosonic waves propagation through low chromosphere by Y. Maneva.
 
 ***
 
