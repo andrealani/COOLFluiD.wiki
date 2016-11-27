@@ -59,14 +59,14 @@ COOLFluiD is developed open-source. **Suggestions and contributions are welcome*
 
 ***
 
+[Gallery of applications](https://github.com/andrealani/COOLFluiD/wiki/Gallery-of-applications)
+
 [Available solvers & capabilities] (https://github.com/andrealani/COOLFluiD/wiki/Available-solvers-and-capabilities)
 
-[Citing COOLFluiD] (https://github.com/andrealani/COOLFluiD/wiki/Citing-COOLFluiD)
-
-[Development team](https://github.com/andrealani/COOLFluiD/wiki/Development-team)
+[HOWTO](https://github.com/andrealani/COOLFluiD/wiki/HOWTO)
 
 [Documentation](https://github.com/andrealani/COOLFluiD/wiki/Documentation)
 
-[Gallery of applications](https://github.com/andrealani/COOLFluiD/wiki/Gallery-of-applications)
+[Development team](https://github.com/andrealani/COOLFluiD/wiki/Development-team)
 
-[HOWTO](https://github.com/andrealani/COOLFluiD/wiki/HOWTO)
+[Citing COOLFluiD] (https://github.com/andrealani/COOLFluiD/wiki/Citing-COOLFluiD)
