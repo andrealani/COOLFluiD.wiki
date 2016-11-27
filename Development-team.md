@@ -1,4 +1,4 @@
-[Andrea Lani (VKI)](https://www.vki.ac.be/index.php/departments/ar-department-other-menu-100/people-other-menu-99/265-research-engineers-and-engineers/388-andrea-lani) [RG profile](https://www.researchgate.net/profile/Andrea_Lani)
+[Andrea Lani (VKI)](https://www.vki.ac.be/index.php/departments/ar-department-other-menu-100/people-other-menu-99/265-research-engineers-and-engineers/388-andrea-lani) [, ResearchGate profile](https://www.researchgate.net/profile/Andrea_Lani)
 
 [Alejandro Alvarez Laguna (VKI / KUL CmPA)](http://www.kuleuven.be/wieiswie/en/person/00097139)
 
