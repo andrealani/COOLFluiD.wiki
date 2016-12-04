@@ -19,7 +19,7 @@ COOLFluiD provides a powerful infrastructure for enabling **concurrent multi-phy
 
 ### NEWS:
 
-**[04/12/2016]** COOLFluiD is now on [Twitter](https://twitter.com/coolfluid).
+**[04/12/2016]** COOLFluiD latest news are now posted on [Twitter](https://twitter.com/coolfluid).
 
 **[06-11-2016]** COOLFluiD works with [PARALUTION 1.1.0](http://www.paralution.com) using the CUDA back-end (basic single-core version). The implicit Multi-fluid / Maxwell solver has been partially (i.e. w/o diffusive terms) ported to GPU: either GPU-enabled PETSc or PARALUTION linear system solvers can be used with it. More testing and optimization are ongoing.
 
