@@ -13,11 +13,19 @@ Welcome to the new COOLFluiD wiki!
 
 ![COOLFluiD logo](https://github.com/andrealani/COOLFluiD/blob/master/pics/concurrentGPU_CPU.png)
 
-COOLFluiD provides a powerful infrastructure for enabling **concurrent multi-physics simulations**, possibly exploiting multiple MPI communicators, heterogeneous CPU/GPU computing, massively parallel I/O capabilities, loosely coupled multi-domain simulations. 
+COOLFluiD provides a powerful infrastructure for enabling **concurrent multi-physics simulations**, possibly exploiting multiple MPI communicators, heterogeneous CPU/GPU computing, massively parallel I/O capabilities, loosely coupled multi-domain simulations.
 
 ***
 
 ### NEWS:
+
+**[10/12/2016]** Three speakers from the COOLFluiD team (Alejandro Alvarez Laguna, Yana Maneva and Nataly Ozak Munzo) will present novel solar plasma simulation results at the [AGU](http://fallmeeting.agu.org/2016) next week:
+
+[Two-fluid simulations of propagation of slow and Alven waves in the partially ionized solar chromosphere] (https://agu.confex.com/agu/fm16/meetingapp.cgi/Paper/174451);
+
+[Three-Fluid collisional and reactive magnetic reconnection with radiative effects in chromospheric conditions](https://agu.confex.com/agu/fm16/meetingapp.cgi/Paper/173769);
+
+[Two-fluid Modeling of Drift Waves in the Solar Atmosphere](https://agu.confex.com/agu/fm16/meetingapp.cgi/Paper/174256).
 
 **[04/12/2016]** COOLFluiD latest news are now posted on [Twitter](https://twitter.com/coolfluid).
 
