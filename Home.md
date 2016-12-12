@@ -19,7 +19,7 @@ COOLFluiD provides a powerful infrastructure for enabling **concurrent multi-phy
 
 ### NEWS:
 
-**[12/12/2016]** COOLFluiD will benefit from [Performance Optimisation & Productivity (POP), A Centre of Excellence in Computing Applications](https://pop-coe.eu) support for optimizing its radiation code.
+**[12/12/2016]** COOLFluiD will benefit from [Performance Optimisation & Productivity (POP), A Centre of Excellence in Computing Applications](https://pop-coe.eu) support for optimizing its massively parallel radiation code based on Finite Volume/Discrete Ordinate Method.
 
 **[10/12/2016]** Three speakers from the COOLFluiD team ([Alejandro Alvarez Laguna](http://www.kuleuven.be/wieiswie/en/person/00097139), [Yana Maneva](http://www.kuleuven.be/wieiswie/en/person/00095283) and [Nataly Ozak Munoz](http://www.kuleuven.be/wieiswie/en/person/00105348)) will present novel solar plasma simulation results at the [AGU](http://fallmeeting.agu.org/2016) next week:
 
