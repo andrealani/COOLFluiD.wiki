@@ -31,7 +31,14 @@ When configuring COOLFluiD, `./prepare.pl --build=cuda` (optimized with debuggin
 
 ***
 
-**NOTE:** For now, only few features have been ported to GPU using CUDA, namely: the Finite Volume MHD (full), Maxwell (only 2D), MultiFluidMHD (2D w/o diffusive terms) and the Finite Volume DOM radiation solvers. The following regression testcases show examples of how to configure such GPU-enabled solvers: 
+**NOTE:** For now, only few features have been ported to GPU using CUDA, namely: 
+
+* the Finite Volume MHD solver (2D/3D);
+* the Finite Volume Maxwell solver (only 2D);
+* the Finite Volume MultiFluidMHD solver (only 2D w/o diffusive terms);
+* the Finite Volume DOM radiation solver. 
+
+The following regression testcases show examples of how to configure such GPU-enabled solvers: 
 
 [MHD 2D nozzle (explicit)](https://github.com/andrealani/COOLFluiD/blob/master/plugins/MHD/testcases/Nozzle/nozzleFVMMHDProjCUDA.CFcase)
 
