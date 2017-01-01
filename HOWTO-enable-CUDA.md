@@ -25,17 +25,21 @@ The following three lines must appear in `$YOUR_COOLFluiD/coolfluid.conf`, where
 
 `withcuda   = 1`
 
-When configuring COOLFluiD, `./prepare.pl --build=cuda` must be used (this automatically sets some tricky compilation flags). 
+When configuring COOLFluiD, `./prepare.pl --build=cuda` (optimized with debugging) or `./prepare.pl --build=cudarelease` (more optimized w/o debugging) must be used. Those configuration modes will automatically set some tricky compilation flags. 
+
+**NOTE:** On MAC OS X, only `./prepare.pl --build=cudarelease` can be used (the other choice will still make the code compile but lead to run-time memory allocation errors).
 
 ***
 
-**NOTE:** For now, only the Finite Volume MHD solver has been fully ported to GPU with CUDA. The following regression testcases show examples of how to configure such GPU-enabled solvers: 
+**NOTE:** For now, only few features have been ported to GPU using CUDA, namely: the Finite Volume MHD (full), Maxwell (only 2D), MultiFluidMHD (2D w/o diffusive terms) and the Finite Volume DOM radiation solvers. The following regression testcases show examples of how to configure such GPU-enabled solvers: 
 
 [MHD 2D nozzle (explicit)](https://github.com/andrealani/COOLFluiD/blob/master/plugins/MHD/testcases/Nozzle/nozzleFVMMHDProjCUDA.CFcase)
 
-[MHD 2D nozzle (implicit)](https://github.com/andrealani/COOLFluiD/blob/master/plugins/MHD/testcases/Nozzle/nozzleFVMMHDProjImplCUDA.CFcase)
+[MHD 2D nozzle (implicit using PETSc)](https://github.com/andrealani/COOLFluiD/blob/master/plugins/MHD/testcases/Nozzle/nozzleFVMMHDProjImplCUDA.CFcase)
 
-Any CFcase using `PETSC` and `FiniteVolume` can be easily converted to solve the linear system on GPUs instead of on CPUs, by setting the flag `UseGPU = true` as in the following example:   
+[MultiFluidMHD 2D shock tube (implicit using PARALUTION)](https://github.com/andrealani/COOLFluiD/blob/master/plugins/MultiFluidMHD/testcases/13_TwoFluidShockTube/2_TwoFluidShock_Drift_MR_1836_rl_100_CUDA.CFcase)
+
+In particular, any CFcase using `PETSC` and `FiniteVolume` can be easily converted to solve the linear system on GPUs instead of on CPUs, by setting the flag `UseGPU = true` as in the following example:   
 
 `Simulator.SubSystem.LinearSystemSolver = PETSC`
 
