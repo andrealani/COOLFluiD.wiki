@@ -36,7 +36,9 @@ When configuring COOLFluiD, `./prepare.pl --build=cuda` (optimized with debuggin
 * the Finite Volume MHD solver (2D/3D);
 * the Finite Volume Maxwell solver (only 2D);
 * the Finite Volume MultiFluidMHD solver (only 2D w/o diffusive terms);
-* the Finite Volume DOM radiation solver. 
+* the Finite Volume DOM radiation solver;
+* the PETSc wrapper;
+* the PARALUTION wrapper. 
 
 The following regression testcases show examples of how to configure such GPU-enabled solvers: 
 
