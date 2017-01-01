@@ -27,7 +27,7 @@ The following three lines must appear in `$YOUR_COOLFluiD/coolfluid.conf`, where
 
 When configuring COOLFluiD, `./prepare.pl --build=cuda` (optimized with debugging) or `./prepare.pl --build=cudarelease` (more optimized w/o debugging) must be used. Those configuration modes will automatically set some tricky compilation flags. 
 
-**NOTE:** On MAC OS X, only `./prepare.pl --build=cudarelease` can be used (the other choice will still make the code compile but lead to run-time memory allocation errors).
+**NOTE:** Only `--build=cudarelease` can be used on MAC OS X, since `--build=cuda` will allow for compiling the code but lead to run-time errors at the first memory allocation on device. This issue is due to the assertion definition which is enabled only in debugging mode.
 
 ***
 
