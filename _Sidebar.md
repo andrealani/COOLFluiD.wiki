@@ -2,6 +2,8 @@
 
 [Home](https://github.com/andrealani/COOLFluiD/wiki)
 
+[Gallery](https://github.com/andrealani/COOLFluiD/wiki/Gallery-of-applications)
+
 [HOWTO](https://github.com/andrealani/COOLFluiD/wiki/HOWTO)
 
 [2014 presentation at NASA Ames](http://www.nas.nasa.gov/publications/ams/2014/07-17-14.html)
