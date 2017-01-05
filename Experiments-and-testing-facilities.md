@@ -1,4 +1,4 @@
-![First unsteady simulation ever of the plasma flow inside the NASA Electric Arc Shock Tube (EAST) in thermochemical nonequilibrium](https://github.com/andrealani/COOLFluiD/blob/master/videos/east.mp4d)
+[First unsteady simulation ever of the plasma flow inside the NASA Electric Arc Shock Tube (EAST) in thermochemical nonequilibrium](https://github.com/andrealani/COOLFluiD/blob/master/videos/east.mp4d)
 
 ***
 
