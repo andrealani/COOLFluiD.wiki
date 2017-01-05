@@ -1,3 +1,7 @@
+![First unsteady simulation ever of the plasma flow inside the NASA Electric Arc Shock Tube (EAST) in thermochemical nonequilibrium](https://github.com/andrealani/COOLFluiD/blob/master/videos/east.mp4d)
+
+***
+
 ![Heat flux on double cone (NATO RTO AVT 136): computations vs experiments](https://github.com/andrealani/COOLFluiD/blob/master/pics/dconeh.png)
 
 Heat flux on double cone (NATO RTO AVT 136): computations vs experiments by A. Lani.
