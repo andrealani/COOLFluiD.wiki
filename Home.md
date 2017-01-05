@@ -37,19 +37,19 @@ COOLFluiD provides a powerful infrastructure for enabling **concurrent multi-phy
 
 **[04/12/2016]** COOLFluiD latest news are now posted on [Twitter](https://twitter.com/coolfluid).
 
-**[06-11-2016]** COOLFluiD works with [PARALUTION 1.1.0](http://www.paralution.com) using the CUDA back-end (basic single-core version). The implicit Multi-fluid / Maxwell solver has been partially (i.e. w/o diffusive terms) ported to GPU: either GPU-enabled PETSc or PARALUTION linear system solvers can be used with it. More testing and optimization are ongoing.
+**[06/11/2016]** COOLFluiD works with [PARALUTION 1.1.0](http://www.paralution.com) using the CUDA back-end (basic single-core version). The implicit Multi-fluid / Maxwell solver has been partially (i.e. w/o diffusive terms) ported to GPU: either GPU-enabled PETSc or PARALUTION linear system solvers can be used with it. More testing and optimization are ongoing.
 
-**[01-10-2016]** COOLFluiD works now also with PETSc 3.7.3, including CUDA bindings. 
+**[01/10/2016]** COOLFluiD works now also with PETSc 3.7.3, including CUDA bindings. 
 
-**[07-06-2016]** COOLFluiD contributes to [NASA Ames Comparative Heliophysics Summer Program](http://vsp.ucar.edu/heliophysics/ames/overview) with the project "Multi-fluid global simulations of the Earth’s magnetosphere with multiple ions". 
+**[07/06/2016]** COOLFluiD contributes to [NASA Ames Comparative Heliophysics Summer Program](http://vsp.ucar.edu/heliophysics/ames/overview) with the project "Multi-fluid global simulations of the Earth’s magnetosphere with multiple ions". 
 
-**[25-05-2016]** COOLFluiD scalability tested on NASA Pleiades up to 40k CPU-cores. 
+**[25/05/2016]** COOLFluiD scalability tested on NASA Pleiades up to 40k CPU-cores. 
 
-**[25-02-2016]** COOLFluiD works now also with PETSc 3.6.3, including CUDA bindings. 
+**[25/02/2016]** COOLFluiD works now also with PETSc 3.6.3, including CUDA bindings. 
 
-**[01-11-2015]** COOLFluiD Solar is on [Slack] (https://solarcoolfluid.slack.com/messages/general/details).
+**[01/11/2015]** COOLFluiD Solar is on [Slack] (https://solarcoolfluid.slack.com/messages/general/details).
 
-**[22-10-2014]** COOLFluiD MHD magnetospheric model has been recently integrated into the first European [Virtual Space Weather Modeling Center (VSWMC)](http://spaceweather.hpc.kuleuven.be/vswmc-server) together with many other models from all around Europe within a ESA GSTP program.  
+**[22/10/2014]** COOLFluiD MHD magnetospheric model has been recently integrated into the first European [Virtual Space Weather Modeling Center (VSWMC)](http://spaceweather.hpc.kuleuven.be/vswmc-server) together with many other models from all around Europe within a ESA GSTP program.  
 
 ***
 
