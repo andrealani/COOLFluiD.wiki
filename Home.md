@@ -19,7 +19,7 @@ COOLFluiD provides a powerful infrastructure for enabling **concurrent multi-phy
 
 ### NEWS:
 
-**[04/01/2017]** Happy New Year picture: the first unsteady simulation of the complex thermochemical nonequilibrium plasma flow (with **shock speed up to 10 Km/s**) inside the **NASA Electric Arc Shock Tube (EAST)** facility with COOLFluiD aerothermodynamic solver and the PLATO library (by Alessandro Munafo' at UIUC).
+**[04/01/2017]** Happy New Year picture: the first unsteady simulation of the complex thermochemical nonequilibrium plasma flow (with **shock speed up to 10 Km/s**) inside the **NASA Electric Arc Shock Tube (EAST)** facility with COOLFluiD aerothermodynamic solver and the PLATO thermochemical library (by Alessandro Munafo' at UIUC).
 
 [**Full video available here** (courtesy of Dr. Khalil Bensassi and many thanks to the NAS team at NASA Ames for the visualization).](https://github.com/andrealani/COOLFluiD/blob/master/videos/east.mp4)
 
