@@ -19,6 +19,10 @@ COOLFluiD provides a powerful infrastructure for enabling **concurrent multi-phy
 
 ### NEWS:
 
+**[04/01/2017]** Happy New Year picture: the first unsteady simulation of the complex plasma flow inside the NASA Electric Arc Shock Tube (EAST) facility with the COOLFluiD aerothermodynamic solver, using a 2-temperature thermochemical nonequilibrium model (courtesy of Dr. Khalil Bensassi from NASA Ames).
+
+![EAST](https://github.com/andrealani/COOLFluiD/blob/master/pics/east.png)
+
 **[12/12/2016]** COOLFluiD will benefit from [Performance Optimisation & Productivity (POP), A Centre of Excellence in Computing Applications](https://pop-coe.eu) support for optimizing its massively parallel radiation code based on Finite Volume/Discrete Ordinate Method.
 
 **[10/12/2016]** Three speakers from the COOLFluiD team ([Alejandro Alvarez Laguna](http://www.kuleuven.be/wieiswie/en/person/00097139), [Yana Maneva](http://www.kuleuven.be/wieiswie/en/person/00095283) and [Nataly Ozak Munoz](http://www.kuleuven.be/wieiswie/en/person/00105348)) will present novel solar plasma simulation results at the [AGU](http://fallmeeting.agu.org/2016) next week:
