@@ -2,7 +2,7 @@
 
 First unsteady simulation of the complex thermochemical nonequilibrium plasma flow (with shock speed up to 10 Km/s) inside the NASA Electric Arc Shock Tube (EAST) facility with COOLFluiD aerothermodynamic solver and the PLATO thermochemical library (by Alessandro Munafo' at UIUC).
 
-[**WATCH VIDEO** here, courtesy of Khalil Bensassi and NAS team @NASA Ames.](https://github.com/andrealani/COOLFluiD/blob/master/videos/east.mp4)
+[**WATCH FULL VIDEO** here, courtesy of Khalil Bensassi and NAS team @NASA Ames.](https://github.com/andrealani/COOLFluiD/blob/master/videos/east.mp4)
 
 ***
 
