@@ -27,5 +27,3 @@ In order to get COOLFluiD to run you should look at the following:
 [HOWTO define & run regression tests](https://github.com/andrealani/COOLFluiD/wiki/HOWTO-define-&-run-regression-tests)
 
 [HOWTO read from an interpolated TECPLOT file] (https://github.com/andrealani/COOLFluiD/wiki/HOWTO-read-from-an-interpolated-TECPLOT-file)
-
-<a href="http://s07.flagcounter.com/more/Vd"><img src="http://s07.flagcounter.com/count/Vd/bg_FFFFFF/txt_000000/border_CCCCCC/columns_5/maxflags_60/viewers_0/labels_1/pageviews_1/flags_0/percent_0/" alt="Flag Counter" border="0"></a>
