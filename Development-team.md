@@ -10,7 +10,7 @@
 
 [Jesus Garicano Mena (UPM)](https://www.linkedin.com/pub/jes%C3%BAs-garicano-mena/23/109/843)
 
-Isaac Alonso (ULL)
+[Isaac Alonso (ULL)](https://www.researchgate.net/profile/Isaac_Alonso3)
 
 Javier Martinez (VKI)
 
