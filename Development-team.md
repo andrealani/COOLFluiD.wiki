@@ -14,7 +14,7 @@
 
 [Javier Martinez (VKI)](https://www.linkedin.com/in/javier-martinez-martinez-en/en)
 
-Claudio Lisco (VKI)
+[Claudio Lisco (VKI)](https://www.linkedin.com/in/claudio-lisco-379324101)
 
 [Ray Vandenhoeck (KUL)](https://www.linkedin.com/in/ray-vandenhoeck-59555b92)
 
