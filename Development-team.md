@@ -18,7 +18,7 @@ Claudio Lisco (VKI)
 
 [Ray Vandenhoeck (KUL)](https://www.linkedin.com/in/ray-vandenhoeck-59555b92)
 
-Alexander Papen (KUL)
+[Alexander Papen (KUL)](https://www.linkedin.com/in/alexander-papen-050158b3)
 
 Firas Ben Ameur (VKI / ULB)
 
