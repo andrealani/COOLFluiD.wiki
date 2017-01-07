@@ -1,3 +1,5 @@
+<a href="http://s07.flagcounter.com/more/Vd"><img src="http://s07.flagcounter.com/count/Vd/bg_FFFFFF/txt_000000/border_CCCCCC/columns_5/maxflags_60/viewers_0/labels_1/pageviews_1/flags_0/percent_0/" alt="Flag Counter" border="0"></a>
+
 [Experiments and testing facilities] (https://github.com/andrealani/COOLFluiD/wiki/Experiments-and-testing-facilities)
 
 [Solar plasma physics] (https://github.com/andrealani/COOLFluiD/wiki/Solar-plasma-physics)
