@@ -16,7 +16,7 @@
 
 Claudio Lisco (VKI)
 
-Ray Vandenhoeck (KUL)
+[Ray Vandenhoeck (KUL)](https://www.linkedin.com/in/ray-vandenhoeck-59555b92)
 
 Alexander Papen (KUL)
 
