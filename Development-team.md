@@ -12,7 +12,7 @@
 
 [Isaac Alonso (ULL)](https://www.researchgate.net/profile/Isaac_Alonso3)
 
-Javier Martinez (VKI)
+[Javier Martinez (VKI)](https://www.linkedin.com/in/javier-martinez-martinez-en/en)
 
 Claudio Lisco (VKI)
 
