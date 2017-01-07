@@ -20,7 +20,7 @@ Claudio Lisco (VKI)
 
 [Alexander Papen (KUL)](https://www.linkedin.com/in/alexander-papen-050158b3)
 
-Firas Ben Ameur (VKI / ULB)
+[Firas Ben Ameur (VKI / ULB)](https://www.linkedin.com/in/firas-ben-ameur-b45a9b75)
 
 [Lilla Koloszar (VKI)](https://www.vki.ac.be/index.php/departments/ar-department-other-menu-100/people-other-menu-99/265-research-engineers-and-engineers/387-lilla-kapa-koloszar)
 
