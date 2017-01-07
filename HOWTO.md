@@ -1,4 +1,4 @@
-In order to get COOLFluiD to run you should look at the following (in sequence): 
+In order to get COOLFluiD to run you should look at the following: 
 
 [HOWTO download COOLFluiD](https://github.com/andrealani/COOLFluiD/wiki/HOWTO-download-COOLFluiD)
 
