@@ -6,11 +6,15 @@ In order to run, you also need to have the file:
 
 `basebuild_dir/BUILD_MODE/src/Solver/coolfluid-solver.xml`
 
-Before running a testcase from a generic `TESTDIR` folder, you can create soft links to both files `coolfluid-solver*`:
+Before running a testcase from a generic `TESTDIR` folder, outside your COOLFluiD folder, you can create soft links to both files `coolfluid-solver*`:
 
 `cd TESTDIR `
 
 `ln -sf basebuild_dir/BUILD_MODE/src/Solver/coolfluid-solver* .`
+
+and then make sure that the .CFcase files you are trying to run specifies the following working path:
+
+`Simulator.Paths.WorkingDir = ./`
 
 ***
 
