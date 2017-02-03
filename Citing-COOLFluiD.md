@@ -42,4 +42,4 @@ Mach number flows_” , J. Phys. D: App. Phys. 41, 2009, http://iopscience.iop.o
 When referring to the **multi-fluid plasma / Maxwell Finite Volume solver**:
 
 * A. Alvarez Laguna, A. Lani, H. Deconinck, N. N. Mansour, S. Poedts, “_A fully-implicit finite volume
-method for multi-fluid reactive and collisional magnetized plasmas on unstructured meshes_”,Vol. 318, 1 Aug 2016, pp. 252–276, http://www.sciencedirect.com/science/article/pii/S0021999116301139.
+method for multi-fluid reactive and collisional magnetized plasmas on unstructured meshes_”, J. Comput. Phys., Vol. 318, 1 Aug 2016, pp. 252–276, http://www.sciencedirect.com/science/article/pii/S0021999116301139.
