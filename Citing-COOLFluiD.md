@@ -43,3 +43,5 @@ When referring to the **multi-fluid plasma / Maxwell Finite Volume solver**:
 
 * A. Alvarez Laguna, A. Lani, H. Deconinck, N. N. Mansour, S. Poedts, “_A fully-implicit finite volume
 method for multi-fluid reactive and collisional magnetized plasmas on unstructured meshes_”, J. Comput. Phys., Vol. 318, 1 Aug 2016, pp. 252–276, http://www.sciencedirect.com/science/article/pii/S0021999116301139.
+
+* Yana G. Maneva, Alejandro A. Laguna, Andrea Lani, Stefaan Poedts, "_Multifluid modeling of magnetosonic wave propagation in the solar chromosphere - effects of impact ionization and radiative recombination_", ApJ, Vol. 836, N. 2, http://iopscience.iop.org/article/10.3847/1538-4357/aa5b83/meta.
