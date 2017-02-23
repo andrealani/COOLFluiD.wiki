@@ -32,7 +32,7 @@ COOLFluiD provides a powerful infrastructure for enabling **concurrent multi-phy
 
 ### NEWS:
 
-**[23/02/2017]** COOLFluiD has been awarded 1/2 million CPU/hr through a **PRACE HPC Preparatory Access** (Type C call). The goal will be to port the code on both CRAY ([Hazel Hen, Gauss/HLRS](http://www.gauss-centre.eu/gauss-centre/EN/AboutGCS/Locations/HLRS/hlrs_node.html)) and IBM Blue Gene/Q (Juqueen, Gauss/JSC) systems, to optimize its parallel partitioning and I/O in order to scale on >100k cores.
+**[23/02/2017]** COOLFluiD has been awarded 1/2 million CPU/hr through a **PRACE HPC Preparatory Access** (Type C call). The goal will be to port the code on both CRAY ([Hazel Hen, Gauss/HLRS](http://www.gauss-centre.eu/gauss-centre/EN/AboutGCS/Locations/HLRS/hlrs_node.html)) and IBM Blue Gene/Q ([Juqueen, Gauss/JSC](http://www.gauss-centre.eu/gauss-centre/EN/AboutGCS/Locations/JSC/juqueen.html?nn=1404732)) systems, to optimize its parallel partitioning and I/O in order to scale on >100k cores.
 
 **[04/01/2017]** Happy New Year picture: the first unsteady simulation of the complex thermochemical nonequilibrium plasma flow (with **shock speed up to 10 Km/s**) inside the **NASA Electric Arc Shock Tube (EAST)** facility with COOLFluiD aerothermodynamic solver and the PLATO thermochemical library (by Alessandro Munafo' at UIUC).
 
