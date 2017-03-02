@@ -34,5 +34,3 @@ Chemically reacting flows and plasma
 Complex all-speed flow simulations
 
 ***
-
-
