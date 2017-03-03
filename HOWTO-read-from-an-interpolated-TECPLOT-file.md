@@ -32,11 +32,12 @@ The names of the variables to be read in both the .plt and .surf.plt are specifi
 The number of element types is given (but only 1 is supported for now):
 `Simulator.SubSystem.CFmeshFileReader.Tecplot2CFmesh.NbElementTypes = 1`
 
-The following flag used be set to `true` if only the mesh (no solution) is read:
-`Simulator.SubSystem.CFmeshFileReader.Tecplot2CFmesh.SkipSolution = false`
-However, this is not the case anymore. This flag does not exists. When the user specifies 
-`ReadVariables`, it is assumed that those will be read. However, as before, this is not enough to actually
-reuse those variables: the flag corresponding to a restart has to be activated for the corresponding solver. For instance, in the case of Finite Volume you have to set:
+The flag option `SkipSolution` used be set to `true` if only the mesh (no solution) was 
+to be read. However, **this flag does not exists anymore**. When the user specifies a list of 
+variables for `ReadVariables`, it is assumed that those will be read. However, as before, 
+this is not enough to actually restart the simulation from those variables: the flag 
+corresponding to a restart mode must be activated for the corresponding solver. 
+For instance, in the case of Finite Volume you have to set:
 `Simulator.SubSystem.CellCenterFVM.Restart = true`
 
 In general, data inside .plt and .surf.plt must have the same exact precision, since nodes will be matched by position between the two files. The precision of the floating data to be read can be rounded up using the 
