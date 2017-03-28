@@ -83,7 +83,7 @@ COOLFluiD is developed open-source. **Suggestions and contributions are welcome*
 
 [Gallery of applications](https://github.com/andrealani/COOLFluiD/wiki/Gallery-of-applications)
 
-[Available solvers & capabilities] (https://github.com/andrealani/COOLFluiD/wiki/Available-solvers-and-capabilities)
+[Available solvers / capabilities] (https://github.com/andrealani/COOLFluiD/wiki/Available-solvers-and-capabilities)
 
 [HOWTO](https://github.com/andrealani/COOLFluiD/wiki/HOWTO)
 
