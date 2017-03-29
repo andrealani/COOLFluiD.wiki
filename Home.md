@@ -91,4 +91,4 @@ COOLFluiD is developed open-source. **Suggestions and contributions are welcome*
 
 [Development team](https://github.com/andrealani/COOLFluiD/wiki/Development-team)
 
-[Citing COOLFluiD] (https://github.com/andrealani/COOLFluiD/wiki/Citing-COOLFluiD)
+[Citing COOLFluiD](https://github.com/andrealani/COOLFluiD/wiki/Citing-COOLFluiD)
