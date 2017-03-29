@@ -33,7 +33,7 @@ COOLFluiD provides a powerful infrastructure for enabling **concurrent multi-phy
 
 **[10/12/2016]** Three speakers from the COOLFluiD team ([Alejandro Alvarez Laguna](http://www.kuleuven.be/wieiswie/en/person/00097139), [Yana Maneva](http://www.kuleuven.be/wieiswie/en/person/00095283) and [Nataly Ozak Munoz](http://www.kuleuven.be/wieiswie/en/person/00105348)) will present novel solar plasma simulation results at the [AGU](http://fallmeeting.agu.org/2016) next week:
 
-* [Two-fluid simulations of propagation of slow and Alven waves in the partially ionized solar chromosphere] (https://agu.confex.com/agu/fm16/meetingapp.cgi/Paper/174451);
+* [Two-fluid simulations of propagation of slow and Alven waves in the partially ionized solar chromosphere](https://agu.confex.com/agu/fm16/meetingapp.cgi/Paper/174451);
 
 * [Three-Fluid collisional and reactive magnetic reconnection with radiative effects in chromospheric conditions](https://agu.confex.com/agu/fm16/meetingapp.cgi/Paper/173769);
 
