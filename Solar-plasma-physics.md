@@ -9,8 +9,7 @@ Evolution of current sheet during **magnetic reconnection** simulated with chemi
 
 *** 
 
-[**WATCH VIDEO:** Ionic y-velocity and magnetic field lines during magnetic reconnection.]
-(https://raw.githubusercontent.com/andrealani/COOLFluiD/master/videos/VionsVideo.mp4)
+[**WATCH VIDEO:** Ionic y-velocity and magnetic field lines during magnetic reconnection.](https://raw.githubusercontent.com/andrealani/COOLFluiD/master/videos/VionsVideo.mp4)
 
 ***
 
@@ -19,13 +18,11 @@ Evolution of current sheet during **magnetic reconnection** simulated with chemi
 
 ***
 
-[**WATCH VIDEO:** Current sheet evolution and magnetic field lines during magnetic reconnection.]
-(https://raw.githubusercontent.com/andrealani/COOLFluiD/master/videos/CurrentNoPlasmoids.mp4)
+[**WATCH VIDEO:** Current sheet evolution and magnetic field lines during magnetic reconnection.](https://raw.githubusercontent.com/andrealani/COOLFluiD/master/videos/CurrentNoPlasmoids.mp4)
 
 ***
 
-[**WATCH VIDEO:** Current sheet evolution and magnetic field lines during magnetic reconnection with formation of **plasmoid instabilities**.]
-(https://raw.githubusercontent.com/andrealani/COOLFluiD/master/videos/CurrentPlasmoids.mp4)
+[**WATCH VIDEO:** Current sheet evolution and magnetic field lines during magnetic reconnection with formation of **plasmoid instabilities**.](https://raw.githubusercontent.com/andrealani/COOLFluiD/master/videos/CurrentPlasmoids.mp4)
 
 ***
 
@@ -35,5 +32,4 @@ Vertical velocity fluctuations of neutrals during fast magnetosonic waves propag
 
 ***
 
-[**WATCH VIDEO:** Ionic temperature showing **chromospheric heating** through slow magnetosonic waves propagating from the photosphere.]
-(https://raw.githubusercontent.com/andrealani/COOLFluiD/master/videos/Ti_wavePropagation.mp4)
+[**WATCH VIDEO:** Ionic temperature showing **chromospheric heating** through slow magnetosonic waves propagating from the photosphere.](https://raw.githubusercontent.com/andrealani/COOLFluiD/master/videos/Ti_wavePropagation.mp4)
