@@ -13,8 +13,7 @@ Evolution of current sheet during **magnetic reconnection** simulated with chemi
 
 ***
 
-[**WATCH VIDEO:** Neutrals y-velocity during magnetic reconnection.]
-(https://raw.githubusercontent.com/andrealani/COOLFluiD/master/videos/NetralsStreamsVideo.mp4)
+[**WATCH VIDEO:** Neutrals y-velocity during magnetic reconnection.](https://raw.githubusercontent.com/andrealani/COOLFluiD/master/videos/NetralsStreamsVideo.mp4)
 
 ***
 
