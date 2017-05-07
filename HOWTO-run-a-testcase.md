@@ -1,16 +1,16 @@
 When the compilation is finished, the executable `coolfluid-solver` is created inside:
 
-`basebuild_dir/BUILD_MODE/src/Solver`
+`basebuild_dir/BUILD_MODE/apps/Solver`
 
 In order to run, you also need to have the file:
 
-`basebuild_dir/BUILD_MODE/src/Solver/coolfluid-solver.xml`
+`basebuild_dir/BUILD_MODE/apps/Solver/coolfluid-solver.xml`
 
 Before running a testcase from a generic `TESTDIR` folder, outside your COOLFluiD folder, you can create soft links to both files `coolfluid-solver*`:
 
 `cd TESTDIR `
 
-`ln -sf basebuild_dir/BUILD_MODE/src/Solver/coolfluid-solver* .`
+`ln -sf basebuild_dir/BUILD_MODE/apps/Solver/coolfluid-solver* .`
 
 and then make sure that the .CFcase files you are trying to run specifies the following working path:
 
@@ -62,7 +62,7 @@ Newcomers to the project can **start by looking at and running some existing cas
 
 ***
 
-**NOTE:** **if you are using Ubuntu, all testcases will fail**. In order to make a testcase run, you have to manually modify the corresponding .CFcase file by adding:  
+**NOTE:** **if you are using Ubuntu, all testcases may fail**. If this happens, in order to make a testcase run, you have to manually modify the corresponding .CFcase file by adding:  
 
 `libShapeFunctions` to the module list at the beginning, right after `Simulator.Modules.Libs = `
 
