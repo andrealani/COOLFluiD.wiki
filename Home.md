@@ -21,6 +21,8 @@ COOLFluiD provides a powerful infrastructure for enabling **concurrent multi-phy
 
 ### NEWS:
 
+**[29/06/2017]** A new unstructured solver based on the Flux Reconstruction method has been developed in collaboration with KU Leuven. The code is fully implicit, parallel, works for 2D and 3D (only quads and hexahedra are supported for the moment), Euler and Navier-Stokes, P1 up to P5 (solution), P1-P2 (geometry). This represents the basic kernel for future developments, particularly targeted towards high-order high-speed flows and plasma simulations.       
+
 **[23/02/2017]** COOLFluiD has been awarded 1/2 million CPU-hours through a [PRACE HPC Preparatory Access (Type C)](http://www.prace-ri.eu/prace-preparatory-access) call. The goal will be to port the code on both CRAY ([Hazel Hen, Gauss/HLRS, 185,088 CPU-cores #14 in Top500](http://www.gauss-centre.eu/gauss-centre/EN/AboutGCS/Locations/HLRS/hlrs_node.html)) and IBM Blue Gene/Q ([JUQUEEN, Gauss/JSC, 458,752 CPU-cores #19 in Top500](http://www.gauss-centre.eu/gauss-centre/EN/AboutGCS/Locations/JSC/juqueen.html?nn=1404732)) systems, to optimize its parallel partitioning and I/O in order to scale on >100k cores.
 
 **[04/01/2017]** Happy New Year picture: the first unsteady simulation of the complex thermochemical nonequilibrium plasma flow (with **shock speed up to 10 Km/s**) inside the **NASA Electric Arc Shock Tube (EAST)** facility with COOLFluiD aerothermodynamic solver and the PLATO thermochemical library (by Alessandro Munafo' at UIUC).
