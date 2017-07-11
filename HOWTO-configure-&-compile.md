@@ -25,7 +25,7 @@ Copy and rename one of the `coolfluid.conf*` files inside `tools/conf` (see [her
 
 Edit the `coolfluid.conf` and set the appropriate values for the COOLFluiD folders (`coolfluid_dir`, `basebuild_dir`, `install_dir`) the main dependencies (`mpi_dir`, `curl_dir`, `boost_dir`, `petsc_dir`, `parmetis_dir`) and for the compilers (`cc`, `cxx`, `fc`) according to your installation paths. 
 
-**NOTE:** **if you are have installed the dependencies as expained [here] (https://github.com/andrealani/COOLFluiD/wiki/HOWTO-install--dependencies), using the ./install-coolfluid-deps.pl script with default options**. The paths to the dependencies libraries in your `coolfluid.conf` will be as follows (First check that you have access to these directories):
+**NOTE:** **if you are have installed the dependencies as expained [here](https://github.com/andrealani/COOLFluiD/wiki/HOWTO-install--dependencies), using the ./install-coolfluid-deps.pl script with default options**. The paths to the dependencies libraries in your `coolfluid.conf` will be as follows (First check that you have access to these directories):
 
 `mpi_dir   = $HOME/local/coolfluid_deps/x86_64`
 
@@ -49,11 +49,9 @@ inside your `coolfluid.conf`. Alternatively, you can explicitly specify the libr
 
 `allactive = 0`.
 
-There are two kind of libraries, _kernel_ and _plugin_. Their actual names are declared into the `CMakeList.txt` file inside the corresponding folder (respectively `src` or `plugins`), as the argument of the macros `CF_ADD_KERNEL_LIBRARY` or `CF_ADD_PLUGIN_LIBRARY`. For example, you can look at how `CF_ADD_KERNEL_LIBRARY ( MathTools )` is used [here] (https://github.com/andrealani/COOLFluiD/blob/master/src/MathTools/CMakeLists.txt) or at `CF_ADD_PLUGIN_LIBRARY ( NavierStokes )`[here]
-(https://github.com/andrealani/COOLFluiD/blob/master/plugins/NavierStokes/CMakeLists.txt).
+There are two kind of libraries, _kernel_ and _plugin_. Their actual names are declared into the `CMakeList.txt` file inside the corresponding folder (respectively `src` or `plugins`), as the argument of the macros `CF_ADD_KERNEL_LIBRARY` or `CF_ADD_PLUGIN_LIBRARY`. For example, you can look at how `CF_ADD_KERNEL_LIBRARY ( MathTools )` is used [here](https://github.com/andrealani/COOLFluiD/blob/master/src/MathTools/CMakeLists.txt) or at `CF_ADD_PLUGIN_LIBRARY ( NavierStokes )`[here](https://github.com/andrealani/COOLFluiD/blob/master/plugins/NavierStokes/CMakeLists.txt).
 
-The example [coolfluid.conf.minimal]
-(https://github.com/andrealani/COOLFluiD/blob/master/tools/conf/coolfluid.conf.minimal) shows how to declare the minimum set of libraries to achieve a successful compilation (only the kernel, basically):
+The example [coolfluid.conf.minimal](https://github.com/andrealani/COOLFluiD/blob/master/tools/conf/coolfluid.conf.minimal) shows how to declare the minimum set of libraries to achieve a successful compilation (only the kernel, basically):
 
 `lib_Common = on`
 
