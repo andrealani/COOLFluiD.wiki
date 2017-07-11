@@ -13,7 +13,7 @@ MPI ([openmpi](http://www.open-mpi.org/), [mpich](http://www.mpich.org/),
 
 [petsc (versions: 3.3, 3.4.2, 3.6.3)](http://www.mcs.anl.gov/petsc/) (optional)
 
-[trilinos] (http://trilinos.org/) (optional)
+[trilinos](http://trilinos.org/) (optional)
 
 ***
 
