@@ -53,7 +53,7 @@ COOLFluiD provides a powerful infrastructure for enabling **concurrent multi-phy
 
 **[25/02/2016]** COOLFluiD works now also with PETSc 3.6.3, including CUDA bindings. 
 
-**[01/11/2015]** COOLFluiD Solar is on [Slack] (https://solarcoolfluid.slack.com/messages/general/details).
+**[01/11/2015]** COOLFluiD Solar is on [Slack](https://solarcoolfluid.slack.com/messages/general/details).
 
 **[22/10/2014]** COOLFluiD MHD magnetospheric model has been recently integrated into the first European [Virtual Space Weather Modeling Center (VSWMC)](http://spaceweather.hpc.kuleuven.be/vswmc-server) together with many other models from all around Europe within a ESA GSTP program.  
 
