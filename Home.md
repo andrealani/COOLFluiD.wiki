@@ -26,7 +26,7 @@ COOLFluiD provides a powerful infrastructure for enabling **concurrent multi-phy
 * a significant memory optimization for the reading algorithm;
 * a fix in the parallel reading algorithm affecting the collective reading of boundary connectivity data;
 * an algorithm to select a user-defined number of writing processes (aggregators) in each node;
-* a fix for the mesh extruder allowing for creating arbitrarily large 3D grids (tested up to 3 billion cells).
+* a fix for the parallel mesh extruder, now able to create arbitrarily large 3D grids (tested up to 3 billion cells so far).
 
 **[29/06/2017]** A new unstructured solver based on the **Flux Reconstruction** method has been developed in collaboration with KU Leuven. The code is steady, fully implicit, parallel, works for 2D and 3D (only quads and hexahedra are supported for the moment), Euler and Navier-Stokes, **P1-P2-P3-P4-P5 (solution), P1-P2 (geometry)** and can export the solution in both TECPLOT and Paraview. This represents the basic kernel for massive future developments, particularly targeted towards steady and unsteady high-order high-speed flows and plasma simulations.       
 
