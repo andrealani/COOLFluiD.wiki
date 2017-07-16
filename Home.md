@@ -21,6 +21,14 @@ COOLFluiD provides a powerful infrastructure for enabling **concurrent multi-phy
 
 ### NEWS:
 
+**[16/07/2017]** The implicit multi-fluid/Maxwell plasma solver has been successfully run on up to 60,000 cores on the XC40 Hazel Hen system at HLRS and up to 16,000 cores on the Blue Gene/Q JUQUEEN at JSC. Those runs also include parallel I/O. In order to achieve this, many code improvements have been implemented, including:
+* a more straightforward and efficient parallel synchronization algorithm for non-updatable DOFs;
+* a significant memory optimization for the reading algorithm;
+* a fix in the parallel reading algorithm affecting the collective reading of boundary connectivity data;
+* an algorithm to select a user-defined number of writing processes (aggregators) in each node;
+* a fix for the mesh extruder allowing for creating arbitrarily large 3D grids (tested up to 3 billion cells).
+
+
 **[29/06/2017]** A new unstructured solver based on the **Flux Reconstruction** method has been developed in collaboration with KU Leuven. The code is steady, fully implicit, parallel, works for 2D and 3D (only quads and hexahedra are supported for the moment), Euler and Navier-Stokes, **P1-P2-P3-P4-P5 (solution), P1-P2 (geometry)** and can export the solution in both TECPLOT and Paraview. This represents the basic kernel for massive future developments, particularly targeted towards steady and unsteady high-order high-speed flows and plasma simulations.       
 
 **[23/02/2017]** COOLFluiD has been awarded 1/2 million CPU-hours through a [PRACE HPC Preparatory Access (Type C)](http://www.prace-ri.eu/prace-preparatory-access) call. The goal will be to port the code on both CRAY ([Hazel Hen, Gauss/HLRS, 185,088 CPU-cores #14 in Top500](http://www.gauss-centre.eu/gauss-centre/EN/AboutGCS/Locations/HLRS/hlrs_node.html)) and IBM Blue Gene/Q ([JUQUEEN, Gauss/JSC, 458,752 CPU-cores #19 in Top500](http://www.gauss-centre.eu/gauss-centre/EN/AboutGCS/Locations/JSC/juqueen.html?nn=1404732)) systems, to optimize its parallel partitioning and I/O in order to scale on >100k cores.
