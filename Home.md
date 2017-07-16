@@ -21,12 +21,13 @@ COOLFluiD provides a powerful infrastructure for enabling **concurrent multi-phy
 
 ### NEWS:
 
-**[16/07/2017]** The implicit multi-fluid/Maxwell plasma solver has been successfully run on up to **60,000 cores on the XC40 Hazel Hen system at HLRS** and up to **16,000 cores on the Blue Gene/Q JUQUEEN at JSC**. Those runs also include parallel I/O. In order to achieve this, many code improvements have been implemented, including:
+**[16/07/2017]** Within the PRACE preparatory access project, the implicit multi-fluid/Maxwell plasma solver has been successfully run on up to **60,000 cores on the XC40 Hazel Hen system at HLRS** and up to **16,000 cores on the Blue Gene/Q JUQUEEN at JSC**. Those runs also include parallel I/O. In order to achieve this, many code improvements have been implemented, including:
 * a more straightforward and efficient parallel synchronization algorithm for non-updatable DOFs;
 * a significant memory optimization for the reading algorithm;
 * a fix in the parallel reading algorithm affecting the collective reading of boundary connectivity data;
 * an algorithm to select a user-defined number of writing processes (aggregators) in each node;
-* a fix for the parallel mesh extruder, now able to create arbitrarily large 3D grids (tested up to 3 billion cells so far).
+* a fix for the parallel mesh extruder, now able to create arbitrarily large 3D grids (tested up to 3 billion cells so far);
+* a mechanism to bypass the self-registration of polymorphic objects for compilers (like IBM's) that seem not to support it. 
 
 **[29/06/2017]** A new unstructured solver based on the **Flux Reconstruction** method has been developed in collaboration with KU Leuven. The code is steady, fully implicit, parallel, works for 2D and 3D (only quads and hexahedra are supported for the moment), Euler and Navier-Stokes, **P1-P2-P3-P4-P5 (solution), P1-P2 (geometry)** and can export the solution in both TECPLOT and Paraview. This represents the basic kernel for massive future developments, particularly targeted towards steady and unsteady high-order high-speed flows and plasma simulations.       
 
