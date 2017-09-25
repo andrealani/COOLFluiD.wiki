@@ -1,6 +1,6 @@
 ### COOLFluiD depends on the following packages:
 
-[boost (versions: 1.42, 1.54, 1.59)](http://www.boost.org/)
+[boost (versions: 1.42, 1.47, 1.54, 1.55, 1.59, 1.60)](http://www.boost.org/)
 
 [cmake (versions >= 2.83)](http://www.cmake.org/)
 
@@ -11,7 +11,7 @@ MPI ([openmpi](http://www.open-mpi.org/), [mpich](http://www.mpich.org/),
 
 [parmetis (versions: 3.1, 4.0.3)](http://glaros.dtc.umn.edu/gkhome/metis/parmetis/overview)
 
-[petsc (versions: 3.3, 3.4.2, 3.6.3)](http://www.mcs.anl.gov/petsc/) (optional)
+[petsc (versions: 3.3, 3.4.2, 3.6.3, 3.7.3, 3.7.6)](http://www.mcs.anl.gov/petsc/) (optional)
 
 [trilinos](http://trilinos.org/) (optional)
 
