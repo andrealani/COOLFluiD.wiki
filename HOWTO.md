@@ -10,7 +10,7 @@ In order to get COOLFluiD to run you should look at the following:
 
 [HOWTO enable "long int" for large simulations](https://github.com/andrealani/COOLFluiD/wiki/HOWTO-enable-%22long-int%22-%28for-large-simulations%29)  (optional)
 
-[HOWTO enable CUDA](https://github.com/andrealani/COOLFluiD/wiki/HOWTO-enable-CUDA)
+[HOWTO enable CUDA](https://github.com/andrealani/COOLFluiD/wiki/HOWTO-enable-CUDA) (optional)
 
 [HOWTO download & compile third-party modules](https://github.com/andrealani/COOLFluiD/wiki/HOWTO-download-&-compile-third-party-modules)  (optional)
 
