@@ -6,17 +6,17 @@ In order to get COOLFluiD to run you should look at the following:
 
 [HOWTO load VKI dependencies](https://github.com/andrealani/COOLFluiD/wiki/HOWTO-load-VKI-dependencies)    (optional)
 
-[HOWTO configure & compile](https://github.com/andrealani/COOLFluiD/wiki/HOWTO-configure-&-compile)
-
-[HOWTO configure & compile in VSC cluster (for KU Leuven users)](https://github.com/andrealani/COOLFluiD/wiki/HOWTO-configure-&-compile-in-VSC-%28for-KU-Leuven-users%29)    (optional)
-
-[HOWTO download & compile third-party modules](https://github.com/andrealani/COOLFluiD/wiki/HOWTO-download-&-compile-third-party-modules)  (optional)
-
 [HOWTO use Mutation++](https://github.com/andrealani/COOLFluiD/wiki/HOWTO-use-Mutationpp)  (optional)
 
 [HOWTO enable "long int" for large simulations](https://github.com/andrealani/COOLFluiD/wiki/HOWTO-enable-%22long-int%22-%28for-large-simulations%29)  (optional)
 
 [HOWTO enable CUDA](https://github.com/andrealani/COOLFluiD/wiki/HOWTO-enable-CUDA)
+
+[HOWTO download & compile third-party modules](https://github.com/andrealani/COOLFluiD/wiki/HOWTO-download-&-compile-third-party-modules)  (optional)
+
+[HOWTO configure & compile](https://github.com/andrealani/COOLFluiD/wiki/HOWTO-configure-&-compile)
+
+[HOWTO configure & compile in VSC cluster (for KU Leuven users)](https://github.com/andrealani/COOLFluiD/wiki/HOWTO-configure-&-compile-in-VSC-%28for-KU-Leuven-users%29)    (optional)
 
 [HOWTO quickly activate disabled plugins](https://github.com/andrealani/COOLFluiD/wiki/HOWTO-quickly-activate-disabled-plugins)  (optional)
 
