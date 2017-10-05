@@ -7,16 +7,25 @@ COOLFluiD already depends on a few packages, whose main ones are reviewed [here]
 
 There are plenty of examples one can look at, but for illustrative purposes we will look at the **Mutation++** example.
 
-1) We create some new variables (e.g. flags, paths) inside `prepare.pl` and set default values if possible.
-* `my @libraries = (..., "mutationpp", ...)`;
-* `'with_mutationpp' => 0,` : this activation flag will control whether the library is activated or not
-* `'mutationpp_dir'       => "",`: this gives the root path of the library
-* `'mutationpp_librarydir' => "/usr/lib64",`: this gives the library path
-* `'mutationpp_includedir' => "/usr/include",`: this gives the include path
-* `my @dep_variables = ( ..., "mutationpp_librarydir", "mutationpp_includedir")`.
+## `prepare.pl` modifications:
 
-We mapped the activation flag to an environmental variable to be used later inside the cmake system:
-* `setup_option('with_mutationpp', 'CF_ENABLE_MUTATIONPP');`
+We add the new package to the list of dependency libraries: 
+
+`my @libraries = (..., "mutationpp", ...)`.
+
+We create new variables (e.g. flags, paths) and set default values inside `my %default_options = (...)`:
+* `'with_mutationpp' => 0,` : this flag controls whether the library is activated;
+* `'mutationpp_dir'       => "",`: this string gives the root path of the library;
+* `'mutationpp_librarydir' => "/usr/lib64",`: this string gives the library path;
+* `'mutationpp_includedir' => "/usr/include",`: this tring gives the include path.
+
+We map library and include paths to cmake environmental variables by declaring them as: 
+
+`my @dep_variables = ( ..., "mutationpp_librarydir", "mutationpp_includedir")`.
+
+We directly map the activation flag to an environmental variable to be used later by cmake:
+
+`setup_option('with_mutationpp', 'CF_ENABLE_MUTATIONPP');`
 
 
 
