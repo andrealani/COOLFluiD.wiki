@@ -23,7 +23,7 @@ We map library and include paths to cmake environmental variables by declaring t
 
 `my @dep_variables = ( ..., "mutationpp_librarydir", "mutationpp_includedir")`.
 
-We directly map the activation flag to an environmental variable to be used later by cmake:
+We directly map the activation flag to an environmental variable to be used later:
 
 `setup_option('with_mutationpp', 'CF_ENABLE_MUTATIONPP');`
 
