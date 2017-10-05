@@ -13,7 +13,7 @@ There are plenty of examples one can look at, but for illustrative purposes we w
 * `'mutationpp_dir'       => "",`: this gives the root path of the library
 * `'mutationpp_librarydir' => "/usr/lib64",`: this gives the library path
 * `'mutationpp_includedir' => "/usr/include",`: this gives the include path
-* `my @dep_variables = ( ..., "mutationpp_librarydir", "mutationpp_includedir", ... )`.
+* `my @dep_variables = ( ..., "mutationpp_librarydir", "mutationpp_includedir")`.
 
 We mapped the activation flag to an environmental variable to be used later inside the cmake system:
 * `setup_option('with_mutationpp', 'CF_ENABLE_MUTATIONPP');`
