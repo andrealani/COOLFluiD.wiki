@@ -5,7 +5,7 @@ COOLFluiD already depends on a few packages, whose main ones are reviewed [here]
 3) module (kernel or plugin) `CMakeLists.txt`: binding to library and include paths must be created;
 4) `coolfluid.conf`: you have to set the new variables to the corresponding values.
 
-There are plenty of examples one can look at, but for illustrative purposes we will look at the **Mutation++** example.
+There are plenty of examples one can look at, but for illustrative purposes we will analyze in details the **Mutation++** example.
 
 ## 1) `prepare.pl` modifications
 
