@@ -9,7 +9,12 @@ The interactive file is optional.
 
 ***
 
-When meshes are generated in formats different from CFmesh, COOLFluiD relies on converter plugins to translate them into the desired format. For the moment, converters from **Gmsh**, **TECPLOT** (only 3D), **ANSYS GAMBIT neutral** (.neu), **CGNS** formats, plus a few legacy ones (THOR, DPL, FAST) are available.
+When meshes are generated in formats different from CFmesh, COOLFluiD relies on converter plugins to translate them into the desired format. For the moment, converters from:
++ **Gmsh**
++ **TECPLOT**
++ **ANSYS GAMBIT neutral** (.neu)
++ a few legacy ones (CGNS, THOR, DPL, FAST) are available.
+
 Implementing new converters while looking at existing examples is rather straightforward and other formats can therefore be easily supported.
 
 
