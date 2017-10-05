@@ -5,4 +5,6 @@ COOLFluiD already depends on a few packages, whose main ones are reviewed [here]
 3) if a module (kernel or plugin) depends on the new package, the corresponding CMakeLists.txt must be modified; 
 4) `coolfluid.conf`: you have to set the new variables to the corresponding values.
 
-There are plenty of examples one can look at, but for illustrative purposes we look at the **Mutation++** example.
+There are plenty of examples one can look at, but for illustrative purposes we will look at the **Mutation++** example.
+
+1) 
