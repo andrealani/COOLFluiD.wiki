@@ -38,7 +38,9 @@ Inside the root `CMakeLists.txt`, we introduce some conditional behavior dependi
 `ADD_DEFINITIONS  ( -DCF_HAVE_MUTATIONPP )`
 `ENDIF()`
 
-In particular, we define an environmental variable `CF_HAVE_MUTATIONPP` that will be visible inside other cmake files and, if needed, inside the C++ code itself. A `cmake/FindMutationpp.cmake` needs to be implemented: this wil set the environmental variables `MUTATIONPP_INCLUDE_DIR`, `MUTATIONPP_LIBRARY` and `CF_HAVE_MUTATIONPP`, starting from the user-defined `MUTATIONPP_HOME`, `MUTATIONPP_LIBRARYDIR` and `MUTATIONPP_INCLUDEDIR`. 
+In particular, we define an environmental variable `CF_HAVE_MUTATIONPP` that will be visible inside other cmake files and, if needed, inside the C++ code itself. 
+
+A `cmake/FindMutationpp.cmake` needs to be implemented: this wil set the environmental variables `MUTATIONPP_INCLUDE_DIR`, `MUTATIONPP_LIBRARY` and `CF_HAVE_MUTATIONPP`, starting from the user-defined `MUTATIONPP_HOME`, `MUTATIONPP_LIBRARYDIR` and `MUTATIONPP_INCLUDEDIR`. 
 
 
 
