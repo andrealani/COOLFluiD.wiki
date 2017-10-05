@@ -13,7 +13,7 @@ We add the new package to the list of dependency libraries:
 
 `my @libraries = (..., "mutationpp", ...)`.
 
-We create some new variables (e.g. flags, paths) and set default values inside `my %default_options = (...)`:
+We create some new variables (e.g. flags, include and library paths) and set default values inside `my %default_options = (...)`:
 * `'with_mutationpp' => 0,` : this flag controls whether the library is activated;
 * `'mutationpp_dir'       => "",`: this string gives the root path of the library;
 * `'mutationpp_librarydir' => "/usr/lib64",`: this string gives the library path;
