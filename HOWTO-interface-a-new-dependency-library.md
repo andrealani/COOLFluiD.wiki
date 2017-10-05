@@ -7,7 +7,7 @@ COOLFluiD already depends on a few packages, whose main ones are reviewed [here]
 
 There are plenty of examples one can look at, but for illustrative purposes we will look at the **Mutation++** example.
 
-# 1) `prepare.pl` modifications:
+### 1) `prepare.pl` modifications:
 
 We add the new package to the list of dependency libraries: 
 
