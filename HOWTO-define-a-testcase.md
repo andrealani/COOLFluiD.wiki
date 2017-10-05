@@ -14,9 +14,7 @@ When meshes are available in formats different from CFmesh (e.g. as written by m
 * **ANSYS GAMBIT neutral** (.neu): mesh only;
 * a few legacy formats (e.g. THOR, DPL, FAST) are available;
 * **TECPLOT** (.plt for full domain, .surf.plt for boundaries): mesh with or w/o solution. 
-
-**NOTE:** An additional file .allsurf.plt is needed if boundary node precision in .plt doesn't match .surf.plt; 
-* a few legacy ones (e.g. THOR, DPL, FAST) are available.
+**NOTE:** An additional file .allsurf.plt is needed if boundary node precision in .plt doesn't match .surf.plt. 
 
 Implementing new converters while looking at existing examples is rather straightforward and, therefore, other formats can be easily supported.
 
