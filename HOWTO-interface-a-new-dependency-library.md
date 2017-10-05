@@ -7,7 +7,7 @@ COOLFluiD already depends on a few packages, whose main ones are reviewed [here]
 
 There are plenty of examples one can look at, but for illustrative purposes we will look at the **Mutation++** example.
 
-## 1) `prepare.pl` modifications:
+## 1) `prepare.pl` modifications
 
 We add the new package to the list of dependency libraries:
 
@@ -29,7 +29,7 @@ We directly map the activation flag to an environmental variable to be used late
 
 `setup_option('with_mutationpp', 'CF_ENABLE_MUTATIONPP');`
 
-## 2) cmake-based build system modifications:
+## 2) cmake-based build system modifications
 
 Inside the root `CMakeLists.txt`, we introduce some conditional behavior depending on the library activation flag:
 
