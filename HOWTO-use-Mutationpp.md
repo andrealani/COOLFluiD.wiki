@@ -29,5 +29,5 @@ You will then have to reconfigure and compile (check [here](https://github.com/a
 An example of COOLFluiD testcase using Mutation++ is available [here](https://github.com/andrealani/COOLFluiD/blob/master/plugins/ICP/testcases/Plasmatron/Chamber/restart_chamber_2ndOrder_Mutation%2B%2B.CFcase).
 
 **NOTE**: the old stable version of Mutation++ (available from [here](https://www.mutationpp.org)) is outdated and it won't compile with the current version of COOLFluiD. In order to compile, **you need to manually modify**:
-1) the function `MutationLibrarypp::setup() and substitute `m_gasMixture->mixtureHMass(T0)` with  `m_gasMixture->mixtureHMass()`;
+1) the function `MutationLibrarypp::setup() and substitute `m_gasMixture->mixtureHMass(T0)` with `m_gasMixture->mixtureHMass()`;
 2) the function `MutationLibrarypp::sigma()` inside the file [MutationLibrarypp.cxx](https://github.com/andrealani/COOLFluiD/blob/master/plugins/MutationppI/MutationLibrarypp.cxx) and substitute `m_gasMixture->electricConductivity()` with `m_gasMixture->sigma()`.
