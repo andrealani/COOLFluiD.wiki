@@ -1,4 +1,4 @@
-Once you have downloaded the latest release version of Mutation++ from the [official website](https://www.mutationpp.org), unpack it inside a folder of your choice `(YOUR_DIR)` and install it by doing:
+Once you have downloaded the latest release version of Mutation++ from the [official website](https://sync.vki.ac.be/mpp/mutationpp)(https://www.mutationpp.org), unpack it inside a folder of your choice `(YOUR_DIR)` and install it by doing:
 
 `cd mutation++ ; mkdir build ; cd build ; cmake .. ; make -j8 ; make install`
 
@@ -28,5 +28,4 @@ You will then have to reconfigure and compile (check [here](https://github.com/a
 
 An example of COOLFluiD testcase using Mutation++ is available [here](https://github.com/andrealani/COOLFluiD/blob/master/plugins/ICP/testcases/Plasmatron/Chamber/restart_chamber_2ndOrder_Mutation%2B%2B.CFcase).
 
-**NOTE**: this version of Mutation++ (directly available from the given website) is outdated and it won't compile with the current version of COOLFluiD. In order to compile, **you need to manually modify** the function 
-`MutationLibrarypp::sigma()` inside the file [MutationLibrarypp.cxx](https://github.com/andrealani/COOLFluiD/blob/master/plugins/MutationppI/MutationLibrarypp.cxx) and substitute `m_gasMixture->electricConductivity()` with `m_gasMixture->sigma()`.
+**NOTE**: the old version of Mutation++ (available from [here](https://www.mutationpp.org)) is outdated and it won't compile with the current version of COOLFluiD. In order to compile, **you need to manually modify** the function `MutationLibrarypp::sigma()` inside the file [MutationLibrarypp.cxx](https://github.com/andrealani/COOLFluiD/blob/master/plugins/MutationppI/MutationLibrarypp.cxx) and substitute `m_gasMixture->electricConductivity()` with `m_gasMixture->sigma()`. 
