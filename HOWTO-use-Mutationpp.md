@@ -1,4 +1,4 @@
-Once you have downloaded the latest release version of Mutation++ from the [official website](https://sync.vki.ac.be/mpp/mutationpp)(https://www.mutationpp.org), unpack it inside a folder of your choice `(YOUR_DIR)` and install it by doing:
+Once you have downloaded the latest release version of Mutation++ from the [official website](https://sync.vki.ac.be/mpp/mutationpp), unpack it inside a folder of your choice `(YOUR_DIR)` and install it by doing:
 
 `cd mutation++ ; mkdir build ; cd build ; cmake .. ; make -j8 ; make install`
 
