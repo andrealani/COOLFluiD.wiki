@@ -19,9 +19,9 @@ Go to your directory:
 
 ### Configuration
 
-Copy and rename one of the `coolfluid.conf*` files inside `tools/conf` (see [here](https://github.com/andrealani/COOLFluiD/blob/master/tools/conf/coolfluid.conf.vki)). For example:
+Copy and rename one of the `coolfluid.conf*` files inside `tools/conf` (see [here](https://github.com/andrealani/COOLFluiD/blob/master/tools/conf/coolfluid.conf.vki.example)). For example:
 
-`cp tools/conf/coolfluid.conf.vki coolfluid.conf`
+`cp tools/conf/coolfluid.conf.vki.example coolfluid.conf`
 
 Edit the `coolfluid.conf` and set the appropriate values for the COOLFluiD folders (`coolfluid_dir`, `basebuild_dir`, `install_dir`) the main dependencies (`mpi_dir`, `curl_dir`, `boost_dir`, `petsc_dir`, `parmetis_dir`) and for the compilers (`cc`, `cxx`, `fc`) according to your installation paths. 
 
