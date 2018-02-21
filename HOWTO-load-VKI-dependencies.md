@@ -18,9 +18,10 @@ or similar, depending on your previous choice, directly into your `$HOME/.bashrc
 
 **If you want to use the pre-installed version of COOLFluiD**, instead of compiling your own version, you can load:
 
-`module load cf2-2015.11/f27/solver-openmpi`  (on machines with Fedora 27)
+`module load cf2-2015.11/solver-openmpi-long`  (on machines with Fedora 20, with corresponding coolfluid.conf in
+/software/alternate/coolfluid/cf2/2015.11/trunk/coolfluid.conf.openmpi)
 
-`module load cf2-2015.11/solver-openmpi-long`  (on machines with Fedora 20)
-
+`module load cf2-2015.11/f27/solver-openmpi`  (on machines with Fedora 27, with corresponding coolfluid.conf in
+/software/alternate/coolfluid/cf2/2015.11/trunk/coolfluid.conf.openmpi.f27)
 
 
