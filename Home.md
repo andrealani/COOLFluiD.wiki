@@ -21,6 +21,8 @@ COOLFluiD provides a powerful infrastructure for enabling **concurrent multi-phy
 
 ### NEWS:
 
+**[18/05/2018]** COOLFluiD was included as a case study example in the latest [PRACE annual report](http://www.prace-ri.eu/IMG/pdf/Prace-Annual-Report2017_LOWRES.pdf) 
+
 **[27/10/2017]** A week-long detailed COOLFluiD training has been given to [Roketsan](http://www.roketsan.com.tr/en/) CFD engineers during the week 23rd-27th October. 
 
 **[16/07/2017]** Within the PRACE preparatory access project [OPTIMAS](https://www.vki.ac.be/index.php/news-topmenu-238/249-latest/554-optimized-multi-fluid-plasma-solver-optimas-project-accepted-by-prace-hpc), the time-accurate, implicit, multi-fluid/Maxwell plasma Finite Volume solver has been successfully run on up to **60,000 cores on the XC40 Hazel Hen system at HLRS** and up to **16,000 cores on the Blue Gene/Q JUQUEEN at JSC**. Those runs also include parallel I/O. In order to achieve this, many code improvements have been implemented, including:
