@@ -21,7 +21,7 @@ COOLFluiD provides a powerful infrastructure for enabling **concurrent multi-phy
 
 ### NEWS:
 
-**[18/05/2018]** COOLFluiD was included as a case study example in the latest [PRACE annual report](http://www.prace-ri.eu/IMG/pdf/Prace-Annual-Report2017_LOWRES.pdf) 
+**[18/05/2018]** COOLFluiD was included as a case study example in the latest [PRACE annual report](http://www.prace-ri.eu/IMG/pdf/Prace-Annual-Report2017_LOWRES.pdf). 
 
 **[27/10/2017]** A week-long detailed COOLFluiD training has been given to [Roketsan](http://www.roketsan.com.tr/en/) CFD engineers during the week 23rd-27th October. 
 
