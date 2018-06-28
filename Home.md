@@ -21,7 +21,7 @@ COOLFluiD provides a powerful infrastructure for enabling **concurrent multi-phy
 
 ### NEWS:
 
-**15/06/2018** Many congratulations to **Sahadeo Ramjatan** who has won the third place in the **Outstanding Student Oral Presentation** competition at the [15th International Planetary Probe Workshop (IPPW-2018)](https://www.colorado.edu/event/ippw2018/program). Sahadeo (now PhD student at the University of Minnesota) presented his work on _Blackout Analysis of Martian Reentry Missions_ where all CFD simulations of hypersonic chemical nonequilibrium flows over Martian reentry capsules have been performed with the COOLFluiD-ATD solver.
+**[15/06/2018]** Many congratulations to **Sahadeo Ramjatan** who has won the third place in the **Outstanding Student Oral Presentation** competition at the [15th International Planetary Probe Workshop (IPPW-2018)](https://www.colorado.edu/event/ippw2018/program). Sahadeo (now PhD student at the University of Minnesota) presented his work on _Blackout Analysis of Martian Reentry Missions_ where all CFD simulations of hypersonic chemical nonequilibrium flows over Martian reentry capsules have been performed with the COOLFluiD-ATD solver.
 
 **[18/05/2018]** COOLFluiD was included as a case study example in the latest [PRACE annual report](http://www.prace-ri.eu/IMG/pdf/Prace-Annual-Report2017_LOWRES.pdf). 
 
