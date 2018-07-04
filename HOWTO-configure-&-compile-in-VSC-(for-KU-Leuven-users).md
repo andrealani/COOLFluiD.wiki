@@ -1,9 +1,9 @@
 If you are going to use CoolFluid in the [VSC cluster](https://www.vscentrum.be/cluster-doc/account-request) with your KU Leuven account, you don't need to install all the dependencies since they are already installed. That means that you DO NOT need to follow all the steps explained [here](https://github.com/andrealani/COOLFluiD/wiki/HOWTO-install--dependencies/). Instead, you want to follow the steps below:
 
 * **1.-** Make sure you have an VSC account and you can access it from your terminal. (Check this [link](https://www.vscentrum.be/cluster-doc/account-request) if you don't have an account yet)
-* **2.-** If you haven't done it, download coolfluid as explained [here](https://github.com/andrealani/COOLFluiD/wiki/HOWTO-download-COOLFluiD).
+* **2.-** If you haven't done it, download COOLFluiD as explained [here](https://github.com/andrealani/COOLFluiD/wiki/HOWTO-download-COOLFluiD).
 * **3.-** Go to your directory: `cd YOUR_COOLFluiD`.
-* **4.-** Edit the file `tools/conf/VSC/install_COOLFluiD.sh`and set the variables: 
+* **4.-** (OPTIONAL) Edit the file `tools/conf/VSC/install_COOLFluiD.sh`and set the variables: 
 
 `TOP_DIR`: your data directory where COOLFluiD is downloaded (default: `${VSD_DATA}/temp`);
 
