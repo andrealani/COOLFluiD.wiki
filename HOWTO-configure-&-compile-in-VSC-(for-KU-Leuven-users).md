@@ -6,5 +6,5 @@ If you are going to use CoolFluid in the [VSC cluster](https://www.vscentrum.be/
 * **4.-** Copy the configuration file for VSC: `cp conf/VSC/COOLFluid_VSC.conf .` 
 * **5.-** Edit the file `conf/VSC/install_COOLFluiD.sh`and set the variables: `TOP_DIR` and `COOLFLUID_TOP_DIR`
 * **6.-** Make the installation script executable: `chmod u+x conf/VSC/install_COOLFluiD.sh`
-* **7.-** Run the script `install_COOLFluiD.sh` and normally configuration and compilation should be accomplished.
+* **7.-** Run the script `install_COOLFluiD.sh` to configure and compile COOLFluiD.
 
