@@ -10,7 +10,7 @@ If you are going to use CoolFluid in the [VSC cluster](https://www.vscentrum.be/
 
 `COOLFLUID_TOP_DIR`: your COOLFluiD folder where the github code has been downloaded (default: `${TOP_DIR}/YOUR_COOLFluiD`).
 
-* **6.-** Make the installation script executable: `chmod u+x conf/VSC/install_COOLFluiD.sh`
+* **6.-** Make the installation script runnable: `chmod u+x conf/VSC/install_COOLFluiD.sh`
 * **7.-** Run `conf/VSC/install_COOLFluiD.sh` in order to configure and compile COOLFluiD.
 
 If you experience problems, before contacting VSC system support, please contact andrea.lani@gmail.com or  andrea.lani@kuleuven.be.
