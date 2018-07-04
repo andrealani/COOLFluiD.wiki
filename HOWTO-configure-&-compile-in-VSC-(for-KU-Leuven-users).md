@@ -4,6 +4,7 @@ If you are going to use CoolFluid in the [VSC cluster](https://www.vscentrum.be/
 * **2.-** If you haven't done it, download coolfluid as explained [here](https://github.com/andrealani/COOLFluiD/wiki/HOWTO-download-COOLFluiD).
 * **3.-** Go to your directory: `cd YOUR_COOLFluiD/trunk`
 
+
 For using OpenMPI, continue with the following steps:
 * **4.-** Configure your bashrc as follows: 
 * **4.1-** On your terminal type:  `vim ~/.bashrc`
