@@ -4,7 +4,12 @@ If you are going to use CoolFluid in the [VSC cluster](https://www.vscentrum.be/
 * **2.-** If you haven't done it, download coolfluid as explained [here](https://github.com/andrealani/COOLFluiD/wiki/HOWTO-download-COOLFluiD).
 * **3.-** Go to your directory: `cd YOUR_COOLFluiD`
 * **4.-** Copy the configuration file for VSC: `cp conf/VSC/COOLFluid_VSC.conf .` 
-* **5.-** Edit the file `conf/VSC/install_COOLFluiD.sh`and set the variables: `TOP_DIR` and `COOLFLUID_TOP_DIR`
+* **5.-** Edit the file `conf/VSC/install_COOLFluiD.sh`and set the variables: 
+
+`TOP_DIR`: your data directory where COOLFluiD is downloaded (default: `${VSD_DATA}/temp`);
+
+`COOLFLUID_TOP_DIR`: your COOLFluiD folder where the github code has been downloaded (default: `${TOP_DIR}/YOUR_COOLFluiD`).
+
 * **6.-** Make the installation script executable: `chmod u+x conf/VSC/install_COOLFluiD.sh`
 * **7.-** Run the script `./install_COOLFluiD.sh` to configure and compile COOLFluiD.
 
