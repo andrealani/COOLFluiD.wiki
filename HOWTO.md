@@ -16,7 +16,7 @@ In order to get COOLFluiD to run you should look at the following:
 
 [HOWTO configure & compile](https://github.com/andrealani/COOLFluiD/wiki/HOWTO-configure-&-compile)
 
-[HOWTO configure & compile in VSC cluster (for KU Leuven users)](https://github.com/andrealani/COOLFluiD/wiki/HOWTO-configure-&-compile-in-VSC-%28for-KU-Leuven-users%29)    (optional)
+[HOWTO install COOLFluiD on VSC cluster (for KU Leuven users)](https://github.com/andrealani/COOLFluiD/wiki/HOWTO-install-COOLFluiD-on-VSC-(for-KU-Leuven-users)) (optional)
 
 [HOWTO quickly activate disabled plugins](https://github.com/andrealani/COOLFluiD/wiki/HOWTO-quickly-activate-disabled-plugins)  (optional)
 
