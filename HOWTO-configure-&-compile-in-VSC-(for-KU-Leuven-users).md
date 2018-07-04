@@ -13,6 +13,6 @@ If you are going to use CoolFluid in the [VSC cluster](https://www.vscentrum.be/
 * **6.-** Make the installation script executable: `chmod u+x conf/VSC/install_COOLFluiD.sh`
 * **7.-** Run `conf/VSC/install_COOLFluiD.sh` in order to configure and compile COOLFluiD.
 
-If you experience problems, please contact `andrea.lani@kuleuven.be`. 
+If you experience problems, please contact andrea.lani@kuleuven.be. 
 
 
