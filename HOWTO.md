@@ -18,6 +18,8 @@ In order to get COOLFluiD to run you should look at the following:
 
 [HOWTO install on VSC cluster (for KU Leuven users)](https://github.com/andrealani/COOLFluiD/wiki/HOWTO-install-on-VSC-(for-KU-Leuven-users)) (optional)
 
+[HOWTO install on Genius cluster (for KU Leuven users)](https://github.com/andrealani/COOLFluiD/wiki/HOWTO-install-on-Genius-(for-KU-Leuven-users)) (optional)
+
 [HOWTO quickly activate disabled plugins](https://github.com/andrealani/COOLFluiD/wiki/HOWTO-quickly-activate-disabled-plugins)  (optional)
 
 [HOWTO define a testcase](https://github.com/andrealani/COOLFluiD/wiki/HOWTO-define-a-testcase)
