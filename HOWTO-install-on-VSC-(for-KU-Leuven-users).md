@@ -2,7 +2,7 @@ If you are going to use CoolFluid in the [VSC cluster](https://www.vscentrum.be/
 
 * **1.-** Make sure you have an VSC account and you can access it from your terminal. (Check this [link](https://www.vscentrum.be/cluster-doc/account-request) if you don't have an account yet)
 * **2.-** Run `wget https://raw.githubusercontent.com/andrealani/COOLFluiD/master/tools/conf/VSC/install_COOLFluiD.sh`
-* **3.-** (OPTIONAL) Edit the file `install_COOLFluiD.sh`that you have just downloaded and set the variables: 
+* **3.-** (OPTIONAL) Edit the file `install_COOLFluiD.sh` and set the variables: 
 
 `TOP_DIR`: your data directory where COOLFluiD is downloaded (default: `${VSC_DATA}`);
 
