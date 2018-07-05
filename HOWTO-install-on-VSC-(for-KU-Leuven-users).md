@@ -11,7 +11,7 @@ If you are going to use COOLFluiD in the [VSC cluster](https://www.vscentrum.be/
 * **4.-** Make the installation script runnable: `chmod u+x install_COOLFluiD.sh`
 * **5.-** Run `./install_COOLFluiD.sh` to download, configure, compile and install COOLFluiD.
 
-Normally, **the installation should work out-of-the-box without step (4)**, since the default settings are good enough. 
+Normally, **the installation should work out-of-the-box without step (3)**, since the default settings are good enough. 
 If you experience problems, before contacting VSC system support, please contact andrea.lani@gmail.com or  andrea.lani@kuleuven.be.
 
 
