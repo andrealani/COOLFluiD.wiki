@@ -10,11 +10,19 @@ If you are going to use a **GPU-enabled version of COOLFluiD** on Genius in the 
 * **4.-** Make the installation script runnable: `chmod u+x install_COOLFluiD.sh`
 * **5.-** Run:
 
- `./install_COOLFluiD.sh DEBUG` (with debugging, development version)
+ `./install_COOLFluiD.sh DEBUG_CUDA` (with debugging, development version, with CUDA)
 
 or 
 
-`./install_COOLFluiD.sh OPTIM` (w/o debugging, production runs)
+`./install_COOLFluiD.sh OPTIM_CUDA` (w/o debugging, production runs, with CUDA)
+
+or
+
+`./install_COOLFluiD.sh DEBUG_NOCUDA` (with debugging, development version, w/o CUDA)
+
+or
+
+`./install_COOLFluiD.sh OPTIM_NOCUDA` (w/o debugging, production runs, w/o CUDA)
 
 to download, configure, compile and install COOLFluiD.
 
