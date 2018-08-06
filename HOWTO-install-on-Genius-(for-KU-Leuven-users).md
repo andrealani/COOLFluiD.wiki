@@ -31,7 +31,7 @@ to download, configure, compile and install COOLFluiD.
 Normally, **the installation should work out-of-the-box without step (3)**, since the default settings are good enough. 
 If you experience problems, before contacting VSC system support, please contact andrea.lani@gmail.com or  andrea.lani@kuleuven.be.
 
-In order to run on a cluster node, you will have to load the following modules, either inside your PBS script or in your `.bashrc`:
+In order to run on a cluster node in production (fully optimized) mode, you will have to load the following modules, either inside your PBS script or in your `.bashrc`:
 
 `module load CMake/3.10.2-GCCcore-6.4.0`
 
