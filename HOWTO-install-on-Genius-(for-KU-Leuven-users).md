@@ -24,7 +24,9 @@ or
 
 `./install_COOLFluiD.sh OPTIM_NOCUDA --download=1` (w/o debugging, production runs, w/o CUDA)
 
-to download, configure, compile and install COOLFluiD. If you don't want to download COOLFluiD but just recompile it, use `--download=0` instead of `--download=1` in the previous command.
+to download, configure, compile and install COOLFluiD. 
+
+**NOTE:** If you don't want to download COOLFluiD but just recompile it, use `--download=0` instead of `--download=1` in the previous command.
 
 Normally, **the installation should work out-of-the-box without step (3)**, since the default settings are good enough. 
 If you experience problems, before contacting VSC system support, please contact andrea.lani@gmail.com or  andrea.lani@kuleuven.be.
