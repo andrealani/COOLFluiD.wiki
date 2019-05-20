@@ -54,7 +54,7 @@ The following regression testcases show examples of how to configure such GPU-en
 
 [MHD 2D nozzle (implicit using PETSc)](https://github.com/andrealani/COOLFluiD/blob/master/plugins/MHD/testcases/Nozzle/nozzleFVMMHDProjImplCUDA.CFcase)
 
-[MultiFluidMHD 2D shock tube (implicit using PARALUTION)](https://github.com/andrealani/COOLFluiD/blob/master/plugins/MultiFluidMHD/testcases/13_TwoFluidShockTube/2_TwoFluidShock_Drift_MR_1836_rl_100_CUDA.CFcase)
+[MultiFluidMHD 2D circular polarized waves (implicit using PARALUTION)](https://github.com/andrealani/COOLFluiD/blob/master/plugins/MultiFluidMHD/testcases/15_PolarizedWaves/circularPolarized_64x32_PARALUTION.CFcase)
 
 In particular, any CFcase using `PETSC` and `FiniteVolume` can be easily converted to solve the linear system on GPUs instead of on CPUs, by setting the flag `UseGPU = true` as in the following example:   
 
