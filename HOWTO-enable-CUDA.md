@@ -29,7 +29,7 @@ When configuring COOLFluiD, `./prepare.pl --build=cuda` (optimized with debuggin
 
 PARALUTION is a very powerful linear system solver package specifically designed for GPU architectures. Unfortunately, the free version only supports running on one GPU. In our case, PARALUTION has shown a much better performance than PETSc concerning the CUDA implementation of GMRES and ILU preconditioner.   
 
-In order to use PARALUTION, you have to first download it from [PARALUTION website](https://www.paralution.com/download/), install it following the instructions and then add the following two lines in `$YOUR_COOLFluiD/coolfluid.conf`:
+In order to use PARALUTION, you have to first download it from [PARALUTION website](https://www.paralution.com/download/), install it and then add the following two lines in `$YOUR_COOLFluiD/coolfluid.conf`:
 
 `with_paralution = 1`
 
