@@ -22,7 +22,7 @@ or
 
 or
 
-`./install_COOLFluiD.sh OPTIM_NOCUDA --download=1` (w/o debugging, production runs, w/o CUDA)
+`./install_COOLFluiD.sh OPTIM_NOCUDA --download=2` (w/o debugging, production runs, w/o CUDA)
 
 to download, configure, compile and install COOLFluiD. 
 
