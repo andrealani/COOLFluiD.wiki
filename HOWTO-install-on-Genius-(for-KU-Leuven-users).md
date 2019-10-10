@@ -26,7 +26,7 @@ or
 
 to download, configure, compile and install COOLFluiD. 
 
-**NOTE:** If you don't want to download COOLFluiD but just recompile it, use `--download=0` (only update, no reconfiguration via prepare.pl) or `--download=1` (update and reconfiguration via prepare.pl) instead of `--download=2` in the previous command.
+**NOTE:** If you don't want to download COOLFluiD but just recompile it, use `--download=0` (only update, no configuration via `prepare.pl`) or `--download=1` (update and configuration via `prepare.pl`) instead of `--download=2` in the previous command.
 
 Normally, **the installation should work out-of-the-box without step (3)**, since the default settings are good enough. 
 If you experience problems, before contacting VSC system support, please contact andrea.lani@gmail.com or  andrea.lani@kuleuven.be.
