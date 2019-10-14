@@ -21,7 +21,7 @@ COOLFluiD provides a powerful infrastructure for enabling **concurrent multi-phy
 
 ### NEWS:
 
-**[14/10/2019]**The COOLFluiD team and the Center for mathematical Plasma Astrophysics (CmPA) are looking for a 2-year postdoc in computational plasma modeling (solar corona). Details will follow soon. If interested please contact andrea.lani@kuleuven.be.  
+**[14/10/2019]** The COOLFluiD team and the Center for mathematical Plasma Astrophysics (CmPA) are looking for a 2-year postdoc in computational plasma modeling (solar corona). Details will follow soon. If interested please contact andrea.lani@kuleuven.be.  
 
 **[15/06/2018]** Many congratulations to **Sahadeo Ramjatan** who has won the third place in the **Outstanding Student Oral Presentation** competition at the [15th International Planetary Probe Workshop (IPPW-2018)](https://www.colorado.edu/event/ippw2018/program). Sahadeo (now PhD student at the University of Minnesota) presented his work on _Blackout Analysis of Martian Reentry Missions_ where all CFD simulations of hypersonic chemical nonequilibrium flows over Martian reentry capsules have been performed with the COOLFluiD-ATD solver.
 
