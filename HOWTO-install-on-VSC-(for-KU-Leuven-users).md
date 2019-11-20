@@ -9,7 +9,11 @@ If you are going to use COOLFluiD in the [VSC cluster](https://www.vscentrum.be/
 `COOLFLUID_TOP_DIR`: the folder where COOLFluiD source code has been downloaded from github (default: `${TOP_DIR}/COOLFluiD_VSC`).
 
 * **4.-** Make the installation script runnable: `chmod u+x install_COOLFluiD.sh`
-* **5.-** Run `./install_COOLFluiD.sh` to download, configure, compile and install COOLFluiD.
+* **5.-** Run 
+
+ `./install_COOLFluiD.sh --download=2` to download, configure, compile and install COOLFluiD. 
+
+**NOTE:** If you don't want to download COOLFluiD but just recompile it, use `--download=0` (only update, no configuration via `prepare.pl`) or `--download=1` (update and configuration via `prepare.pl`) instead of `--download=2` in the previous command.
 
 Normally, **the installation should work out-of-the-box without step (3)**, since the default settings are good enough. 
 If you experience problems, before contacting VSC system support, please contact andrea.lani@gmail.com or  andrea.lani@kuleuven.be.
