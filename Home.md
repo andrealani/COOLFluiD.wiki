@@ -21,6 +21,8 @@ COOLFluiD provides a powerful infrastructure for enabling **concurrent multi-phy
 
 ### NEWS:
 
+**[28/02/2020]** The COOLFluiD team is involved (with numerical modeling/simulations) in a prestigious Future Emerging Technologies (FET) project from the EU Horizon2020 program, titled **MHD Enhanced Entry System for Space Transportation (MEESST)**, aiming at developing a magnetic shielding technology for next-generation spacecrafts. MEESST will help mitigating surface thermal loads and radio communication blackout during re-entry phases in planetary atmospheres by prototyping an innovative MHD-enabling system based on the latest superconducting technology. Andrea Lani (COOLFluiD's project manager) is the PI of the 3-year project (~3.5 million euros). 
+
 **[14/10/2019]** The COOLFluiD team and the Center for mathematical Plasma Astrophysics (CmPA) are urgently looking for a **postdoc in computational modeling of magnetized plasmas** to develop new generation global solar corona models. Keywords for the position in question: MHD, multi-fluid models, Finite Volume, C/C++, python, Paraview/Tecplot, Gmsh, parallel computing. The corresponding **2-year research project is funded by the US Air Force**. 
 The application page is [here](https://www.kuleuven.be/personeel/jobsite/jobs/55444795). If you need more details, you can contact andrea.lani@kuleuven.be.  
 
