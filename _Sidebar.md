@@ -6,6 +6,8 @@
 
 [HOWTO](https://github.com/andrealani/COOLFluiD/wiki/HOWTO)
 
+[2019 NASA Ames presentation](https://www.nas.nasa.gov/publications/ams/2019/10-29-19.html)
+
 [2014 NASA Ames presentation](http://www.nas.nasa.gov/publications/ams/2014/07-17-14.html)
 
 ***
