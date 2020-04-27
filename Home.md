@@ -23,6 +23,8 @@ COOLFluiD provides a powerful infrastructure for enabling **concurrent multi-phy
 
 ### NEWS:
 
+**[27/04/2020]** **Job opening**: we are currently looking for a **doctoral student** with relevant numerical expertise and solid coding skills in C++ for further developing multi-fluid/Maxwell models for simulating solar atmosphere phenomena within KU Leuven's TRACESpace project. The position will start on the 1st October 2020. Details are available [here](https://www.kuleuven.be/personeel/jobsite/jobs/55641739). 
+
 **[18/03/2020]** **Job opening**: we are currently looking for a qualified **postdoctoral researcher** with solid CFD expertise in the modeling of hypersonic, chemically reacting flows and, ideally, Maxwell equations to join our team and contribute to the MEESST project. The position will start on the 1st October 2020. Details are available [here](https://www.cfd-online.com/Jobs/showjob.php?record_id=16511). 
 
 **[28/02/2020]** The COOLFluiD team is involved (with numerical modeling/simulations) in a prestigious Future Emerging Technologies (FET) project from the EU Horizon2020 program, titled **MHD Enhanced Entry System for Space Transportation (MEESST)**, aiming at developing a magnetic shielding technology for next-generation spacecrafts. MEESST will help mitigating surface thermal loads and radio communication blackout during re-entry phases in planetary atmospheres by prototyping an innovative MHD-enabling system based on the latest superconducting technology. Andrea Lani (COOLFluiD's project manager) is the PI of the 3-year project (~3.5 million euros). 
