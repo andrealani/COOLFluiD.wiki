@@ -30,7 +30,7 @@ to download, configure, compile and install COOLFluiD.
 
 Normally, **the installation should work out-of-the-box without step (3)**, since the default settings are good enough. 
 
-Sometimes the downloading of COOLFluiD is slower than usual (connection issues?) and timed out on VSC. In this case only part of the source code is downloaded, and often the .conf file needed for the installation is not there yet, giving you an error when trying to configure/compile. In this case, please do: 
+**NOTE:** Sometimes the downloading of COOLFluiD is slower than usual (connection issues?) and timed out on VSC. In this case only part of the source code is downloaded, and often the .conf file needed for the installation is not there yet, giving you an error when trying to configure/compile. In this case, please do: 
 
 `svn cleanup COOLFluiD_Genius ; ./install_COOLFluiD.sh DEBUG_CUDA --download=0` (in here use the same *CUDA as before)
 
