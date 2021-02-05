@@ -31,3 +31,5 @@ In order to get COOLFluiD to run you should look at the following:
 [HOWTO interface a new dependency library](https://github.com/andrealani/COOLFluiD/wiki/HOWTO-interface-a-new-dependency-library)
 
 [HOWTO read from an interpolated TECPLOT file](https://github.com/andrealani/COOLFluiD/wiki/HOWTO-read-from-an-interpolated-TECPLOT-file)
+
+[HOWTO troubleshooting](https://github.com/andrealani/COOLFluiD/wiki/HOWTO-Troubleshooting)
