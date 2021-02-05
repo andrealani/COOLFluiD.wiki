@@ -1,0 +1,1 @@
+[Michaela's troubleshooting for COOLFluiD installation](https://brchnelova.blogspot.com/2021/02/some-coolfluid-good-to-know.html)
