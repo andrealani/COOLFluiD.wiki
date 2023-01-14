@@ -23,6 +23,8 @@ COOLFluiD provides a powerful infrastructure for enabling **concurrent multi-phy
 
 ### NEWS:
 
+**[14/01/2023]** **Job opening**: we are currently looking for a **postdoctoral fellow** with relevant numerical expertise with high-order methods (preferably Flux Reconstruction, but also DG, Spectral FD/FV) and solid coding skills in C++ for further developing our Flux Reconstruction solver for 3D hypersonic flows, including thermo-chemical nonequilibrium and laminar-to-turbulence transition modelling. Applications are welcome till 5/31/2023. Details are available [here](https://www.kuleuven.be/personeel/jobsite/jobs/60184052). 
+
 **[27/04/2020]** **Job opening**: we are currently looking for a **doctoral student** with relevant numerical expertise and solid coding skills in C++ for further developing multi-fluid/Maxwell models for simulating solar atmosphere phenomena within KU Leuven's TRACESpace project. The position will start on the 1st October 2020. Details are available [here](https://www.kuleuven.be/personeel/jobsite/jobs/55641739). 
 
 **[18/03/2020]** **Job opening**: we are currently looking for a qualified **postdoctoral researcher** with solid CFD expertise in the modeling of hypersonic, chemically reacting flows and, ideally, Maxwell equations to join our team and contribute to the MEESST project. The position will start on the 1st October 2020. Details are available [here](https://www.cfd-online.com/Jobs/showjob.php?record_id=16511). 
