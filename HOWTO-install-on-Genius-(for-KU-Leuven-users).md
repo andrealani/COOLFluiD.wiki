@@ -7,6 +7,9 @@ If you are going to use a **GPU-enabled version of COOLFluiD** on Genius in the 
 
 `COOLFLUID_TOP_DIR`: the folder where COOLFluiD source code has been downloaded from github (default: `${TOP_DIR}/COOLFluiD_Genius`).
 
+If only need to compile COCONUT (saving lot of disk space), please uncomment the following line (it appears twice in the script):  
+`# export CONF_FILE="COCONUT_Genius_nocuda.conf"`
+
 * **4.-** Make the installation script runnable: `chmod u+x install_COOLFluiD.sh`
 * **5.-** Run:
 
