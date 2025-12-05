@@ -12,7 +12,7 @@ If you are going to use a **GPU-enabled version of COOLFluiD** on Genius in the 
 
 If you don't need the full COOLFluiD, **this will save you lot of unnecessary disk space**!!!
 
-* **4.-** Make the installation script runnable: `chmod u+x install_COOLFluiD.sh`
+* **4.-** Make the installation script runnable: `dos2unix install_COOLFluiD.sh ; chmod u+x install_COOLFluiD.sh`
 * **5.-** Run:
 
  `./install_COOLFluiD.sh DEBUG_CUDA --download=2` (with debugging, development version, with CUDA)
