@@ -1,4 +1,4 @@
-If you are a svn user, you can simply run:
+You can run:
 
 `git clone https://github.com/andrealani/COOLFluiD.git YOUR_COOLFLUID`
 
